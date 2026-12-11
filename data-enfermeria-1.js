@@ -195,6 +195,24 @@ window.NURSING_1 = [
               "a": 1,
               "why": "Los pulgares y las puntas de los dedos son las zonas que más se olvidan; por eso la técnica de 11 pasos les dedica pasos específicos."
             }
+          },
+          {
+            "type": "tf",
+            "q": "Las uñas largas y las joyas en las manos aumentan el riesgo de transmitir microorganismos, por eso deben evitarse en la atención de pacientes.",
+            "a": true,
+            "why": "Las uñas largas y los anillos acumulan microorganismos y dificultan una buena higiene de manos, así que en la atención directa se llevan las uñas cortas y sin joyas.",
+            "ex": "Ejemplo: retirarse los anillos y cortarse las uñas antes del turno reduce el riesgo de llevar gérmenes de un paciente a otro.",
+            "extra": {
+              "q": "¿Qué se debe hacer con las manos visiblemente sucias?",
+              "opts": [
+                "Friccionarlas con alcohol",
+                "Lavarlas con agua y jabón",
+                "Ponerse guantes y seguir",
+                "No hacer nada"
+              ],
+              "a": 1,
+              "why": "Con las manos visiblemente sucias o después de ir al baño, el lavado con agua y jabón es obligatorio: el alcohol no quita la suciedad."
+            }
           }
         ]
       },
@@ -388,6 +406,30 @@ window.NURSING_1 = [
               ],
               "a": 2,
               "why": "Se considera fiebre una temperatura de 38 °C o más. La temperatura normal es de 36.5 a 37.5 °C."
+            }
+          },
+          {
+            "type": "mc",
+            "q": "¿Qué signo vital cambia PRIMERO cuando un paciente empieza a deteriorarse?",
+            "opts": [
+              "La presión arterial",
+              "La frecuencia cardiaca",
+              "La frecuencia respiratoria",
+              "La temperatura"
+            ],
+            "a": 2,
+            "why": "La frecuencia respiratoria es el signo más sensible y suele ser el primero que cambia ante hipoxia, dolor, fiebre o acidosis, incluso antes de que baje la presión.",
+            "ex": "Ejemplo: una frecuencia respiratoria de 26 por minuto en reposo es una alarma, aunque la presión arterial todavía esté normal.",
+            "extra": {
+              "q": "¿La saturación de oxígeno por sí sola descarta un problema respiratorio?",
+              "opts": [
+                "Sí, si está normal no hay problema",
+                "No, debe valorarse junto con la frecuencia respiratoria y el estado del paciente",
+                "Solo si el paciente no tiene fiebre",
+                "Solo en adultos mayores"
+              ],
+              "a": 1,
+              "why": "Una SpO2 normal no descarta un problema respiratorio: hay que valorar la frecuencia respiratoria, el esfuerzo para respirar y cómo se ve el paciente."
             }
           }
         ]
@@ -590,6 +632,24 @@ window.NURSING_1 = [
               "a": 1,
               "why": "El gasto cardiaco es el volumen de sangre que el corazón bombea por minuto: frecuencia cardiaca por volumen de cada latido."
             }
+          },
+          {
+            "type": "tf",
+            "q": "El ventrículo izquierdo impulsa la sangre a todo el cuerpo, por eso su pared es la más gruesa del corazón.",
+            "a": true,
+            "why": "El ventrículo izquierdo debe vencer la resistencia de todo el cuerpo, así que su músculo es el más grueso; el ventrículo derecho solo impulsa sangre a los pulmones, que están cerca.",
+            "ex": "Ejemplo: en la hipertensión sostenida, el ventrículo izquierdo se engrosa (hipertrofia) por el esfuerzo extra.",
+            "extra": {
+              "q": "¿Qué válvula está entre la aurícula izquierda y el ventrículo izquierdo?",
+              "opts": [
+                "Tricúspide",
+                "Pulmonar",
+                "Mitral",
+                "Aórtica"
+              ],
+              "a": 2,
+              "why": "La válvula mitral está entre la aurícula izquierda y el ventrículo izquierdo; la tricúspide está del lado derecho."
+            }
           }
         ]
       },
@@ -782,6 +842,30 @@ window.NURSING_1 = [
               ],
               "a": 1,
               "why": "La atelectasia es el colapso de una zona del pulmón: los alvéolos se quedan sin aire y no participan en el intercambio gaseoso."
+            }
+          },
+          {
+            "type": "mc",
+            "q": "¿Qué volumen de aire mueve una persona sana en cada respiración tranquila?",
+            "opts": [
+              "100 mL",
+              "500 mL",
+              "1500 mL",
+              "3000 mL"
+            ],
+            "a": 1,
+            "why": "El volumen corriente en reposo es de aproximadamente 500 mL en el adulto: es el aire que entra y sale en cada respiración tranquila.",
+            "ex": "Ejemplo: si la frecuencia respiratoria es de 16 por minuto, el volumen minuto es de unos 8 litros.",
+            "extra": {
+              "q": "¿Cuál es el músculo principal de la inspiración?",
+              "opts": [
+                "El diafragma",
+                "El esternocleidomastoideo",
+                "Los intercostales externos",
+                "El dorsal ancho"
+              ],
+              "a": 0,
+              "why": "El diafragma es el músculo principal de la inspiración: al contraerse baja y el aire entra a los pulmones."
             }
           }
         ]
@@ -984,6 +1068,30 @@ window.NURSING_1 = [
               "a": 1,
               "why": "La cetoacidosis diabética es una complicación aguda con hiperglucemia, deshidratación, náuseas, dolor abdominal y respiración rápida y profunda, que requiere atención urgente."
             }
+          },
+          {
+            "type": "mc",
+            "q": "¿Qué órgano produce la insulina?",
+            "opts": [
+              "El hígado",
+              "El páncreas",
+              "El riñón",
+              "El bazo"
+            ],
+            "a": 1,
+            "why": "La insulina se produce en las células beta de los islotes del páncreas; cuando faltan o no funcionan bien, sube la glucosa en sangre.",
+            "ex": "Ejemplo: en la diabetes tipo 1, el sistema inmune destruye esas células y la persona necesita insulina.",
+            "extra": {
+              "q": "¿La diabetes tipo 2 siempre necesita insulina desde el diagnóstico?",
+              "opts": [
+                "Sí, desde el primer día",
+                "No, muchas personas se controlan primero con alimentación, ejercicio y medicamentos orales",
+                "Solo si es mayor de 60 años",
+                "Solo en el embarazo"
+              ],
+              "a": 1,
+              "why": "En la diabetes tipo 2, muchas personas se controlan al inicio con alimentación, ejercicio y medicamentos orales; la insulina se usa cuando eso ya no alcanza."
+            }
           }
         ]
       },
@@ -1176,6 +1284,24 @@ window.NURSING_1 = [
               ],
               "a": 1,
               "why": "La hipertensión es uno de los principales factores de riesgo de evento vascular cerebral, por daño y ruptura o bloqueo de las arterias cerebrales."
+            }
+          },
+          {
+            "type": "tf",
+            "q": "Reducir el consumo de sal ayuda a bajar la presión arterial porque el sodio retiene agua y aumenta el volumen de sangre.",
+            "a": true,
+            "why": "El sodio retiene agua en el cuerpo y eso aumenta el volumen de sangre y la presión; por eso reducir la sal es parte del cuidado de la hipertensión.",
+            "ex": "Ejemplo: evitar los alimentos procesados con mucha sal, como embutidos y botanas, ayuda a controlar la presión.",
+            "extra": {
+              "q": "¿Qué órgano regula la presión arterial a largo plazo mediante el sistema renina-angiotensina?",
+              "opts": [
+                "El corazón",
+                "El riñón",
+                "El hígado",
+                "El pulmón"
+              ],
+              "a": 1,
+              "why": "El riñón regula la presión a largo plazo controlando el agua, la sal y el sistema renina-angiotensina."
             }
           }
         ]
@@ -1381,6 +1507,24 @@ window.NURSING_1 = [
               "a": 1,
               "why": "El registro debe hacerse inmediatamente después de administrar, para que nadie duplique la dosis ni se pierda la información."
             }
+          },
+          {
+            "type": "tf",
+            "q": "Si un paciente se niega a tomar un medicamento, la enfermera debe documentar la negativa y avisar al médico, no obligarlo ni omitirlo en silencio.",
+            "a": true,
+            "why": "El paciente tiene derecho a rechazar un medicamento; la negativa se documenta con la hora y el motivo, y se avisa al médico para que decida qué hacer.",
+            "ex": "Ejemplo: anotar \"paciente rechaza la dosis de las 8:00, se avisa al médico\" y no dejar el espacio en blanco.",
+            "extra": {
+              "q": "¿Cuál de estos NO es uno de los 10 correctos?",
+              "opts": [
+                "Paciente correcto",
+                "Dosis correcta",
+                "Hora correcta",
+                "Precio correcto"
+              ],
+              "a": 3,
+              "why": "El precio no es uno de los 10 correctos; los correctos incluyen paciente, medicamento, dosis, vía, hora y registro, entre otros."
+            }
           }
         ]
       },
@@ -1572,6 +1716,30 @@ window.NURSING_1 = [
               ],
               "a": 0,
               "why": "Los antibióticos alteran la flora normal y favorecen la diarrea por Clostridioides difficile y las candidiasis."
+            }
+          },
+          {
+            "type": "mc",
+            "q": "¿Por qué los antibióticos no sirven contra la gripe común?",
+            "opts": [
+              "Porque la gripe la causa un virus",
+              "Porque son muy caros",
+              "Porque dan alergia",
+              "Porque se toman con agua"
+            ],
+            "a": 0,
+            "why": "Los antibióticos actúan contra las bacterias, no contra los virus; la gripe y el resfriado común son causados por virus.",
+            "ex": "Ejemplo: tomar un antibiótico para un resfriado no lo cura y además favorece que aparezcan bacterias resistentes.",
+            "extra": {
+              "q": "¿Es seguro compartir antibióticos con un familiar que tiene síntomas parecidos?",
+              "opts": [
+                "Sí, si los síntomas son iguales",
+                "No, cada tratamiento es personal y debe indicarlo el médico",
+                "Solo si es la mitad de la dosis",
+                "Solo por un día"
+              ],
+              "a": 1,
+              "why": "Compartir antibióticos es peligroso: cada persona necesita su propia indicación, su dosis y su duración completa."
             }
           }
         ]
@@ -1773,6 +1941,24 @@ window.NURSING_1 = [
               "a": 1,
               "why": "El oxígeno no es inflamable por sí mismo, pero hace que todo arda más rápido y con más fuerza. Nunca fumes cerca del oxígeno."
             }
+          },
+          {
+            "type": "tf",
+            "q": "La cánula nasal es cómoda para el paciente y permite comer y hablar, pero solo aporta concentraciones bajas de oxígeno.",
+            "a": true,
+            "why": "La cánula nasal aporta de 1 a 6 litros por minuto (una concentración baja, de alrededor de 24 a 44%) y deja la boca libre, así que el paciente puede comer, hablar y toser.",
+            "ex": "Ejemplo: es ideal para pacientes estables que solo necesitan un poco de oxígeno extra.",
+            "extra": {
+              "q": "¿Qué se debe revisar en la piel cuando un paciente usa cánula nasal?",
+              "opts": [
+                "Las orejas y la nariz, donde las puntas pueden presionar",
+                "Solo los pies",
+                "Solo la espalda",
+                "Nada, la cánula no daña la piel"
+              ],
+              "a": 0,
+              "why": "Las puntas de la cánula y el tubo pueden presionar las orejas y las narinas y causar lesiones; hay que revisarlas y protegerlas."
+            }
           }
         ]
       },
@@ -1970,6 +2156,30 @@ window.NURSING_1 = [
               ],
               "a": 2,
               "why": "El tejido de granulación sano es rojo rosado y húmedo: es tejido nuevo con muchos vasos sanguíneos."
+            }
+          },
+          {
+            "type": "mc",
+            "q": "¿Qué significa que una herida cicatrice por segunda intención?",
+            "opts": [
+              "Que se cierra sola desde el fondo, con tejido nuevo",
+              "Que se sutura de inmediato",
+              "Que se deja abierta para siempre",
+              "Que se cubre con un injerto"
+            ],
+            "a": 0,
+            "why": "En la cicatrización por segunda intención los bordes están separados y la herida se llena desde el fondo con tejido de granulación; tarda más que una herida suturada.",
+            "ex": "Ejemplo: las úlceras y las heridas infectadas que no se pueden suturar cierran por segunda intención.",
+            "extra": {
+              "q": "¿Cómo se ve el tejido de granulación sano?",
+              "opts": [
+                "Negro y seco",
+                "Rojo y húmedo",
+                "Amarillo y con pus",
+                "Blanco y frío"
+              ],
+              "a": 1,
+              "why": "El tejido de granulación sano se ve rojo, húmedo y con pequeños gránulos: es señal de que la herida está cicatrizando."
             }
           }
         ]
@@ -2171,6 +2381,24 @@ window.NURSING_1 = [
               "a": 1,
               "why": "La altura uterina es la distancia del pubis al fondo del útero; su crecimiento refleja el crecimiento del feto."
             }
+          },
+          {
+            "type": "tf",
+            "q": "La preeclampsia se sospecha cuando la presión arterial sube y aparece proteína en la orina después de la semana 20 del embarazo.",
+            "a": true,
+            "why": "La preeclampsia se sospecha con presión de 140/90 o más y proteína en la orina después de las 20 semanas; es una urgencia que requiere atención inmediata.",
+            "ex": "Ejemplo: cefalea intensa, visión borrosa y presión alta en una embarazada son signos de alarma: avisar de inmediato.",
+            "extra": {
+              "q": "¿Cuál de estos es un cambio normal del embarazo?",
+              "opts": [
+                "Náuseas en el primer trimestre",
+                "Sangrado abundante",
+                "Dolor abdominal intenso",
+                "Fiebre"
+              ],
+              "a": 0,
+              "why": "Las náuseas en el primer trimestre son frecuentes y normales; el sangrado abundante, el dolor intenso y la fiebre son signos de alarma."
+            }
           }
         ]
       },
@@ -2367,6 +2595,24 @@ window.NURSING_1 = [
               ],
               "a": 1,
               "why": "La depresión posparto es una tristeza profunda y persistente después del parto, con ansiedad, agotamiento y dificultad para cuidar al bebé, que requiere valoración y tratamiento."
+            }
+          },
+          {
+            "type": "tf",
+            "q": "Durante el puerperio, los loquios con mal olor y la fiebre son signos de alarma que pueden indicar infección.",
+            "a": true,
+            "why": "Los loquios fétidos con fiebre pueden indicar una infección puerperal, que requiere valoración y tratamiento pronto.",
+            "ex": "Ejemplo: vigilar la cantidad, el olor y el color de los loquios en cada turno y avisar si huelen mal o hay fiebre.",
+            "extra": {
+              "q": "¿Qué se vigila en el útero después del parto?",
+              "opts": [
+                "Que se contraiga y vaya bajando (involución)",
+                "Que crezca",
+                "Que no se toque",
+                "Que se llene de aire"
+              ],
+              "a": 0,
+              "why": "Después del parto el útero debe contraerse y bajar poco a poco (involución); si queda blando y alto, hay riesgo de sangrado."
             }
           }
         ]
@@ -2569,6 +2815,30 @@ window.NURSING_1 = [
               "a": 1,
               "why": "La succión débil, el letargo y la dificultad respiratoria son signos de alarma que requieren valoración inmediata."
             }
+          },
+          {
+            "type": "mc",
+            "q": "¿Por qué el recién nacido pierde calor con facilidad?",
+            "opts": [
+              "Porque tiene mucha superficie corporal en relación con su peso y poca grasa",
+              "Porque llora mucho",
+              "Porque no come",
+              "Porque duerme mucho"
+            ],
+            "a": 0,
+            "why": "El recién nacido tiene mucha superficie en relación con su peso y poca grasa que lo aísle, así que pierde calor por evaporación, conducción, convección y radiación.",
+            "ex": "Ejemplo: secarlo de inmediato al nacer y ponerlo en contacto piel con piel con su madre lo mantiene caliente.",
+            "extra": {
+              "q": "¿Cómo se cuida el cordón umbilical?",
+              "opts": [
+                "Se mantiene seco y limpio, sin cubrirlo con pomadas",
+                "Se cubre con pomada antibiótica siempre",
+                "Se moja con agua todos los días",
+                "Se retira a las 24 horas"
+              ],
+              "a": 0,
+              "why": "El cordón se mantiene seco y limpio para que se caiga solo; no se le ponen pomadas ni se cubre, según el protocolo de la institución."
+            }
           }
         ]
       },
@@ -2761,6 +3031,24 @@ window.NURSING_1 = [
               ],
               "a": 1,
               "why": "La mejoría se ve en que el niño orina más, recupera el peso, está más animado y tiene la boca húmeda."
+            }
+          },
+          {
+            "type": "tf",
+            "q": "En un niño con diarrea, las bebidas azucaradas y los refrescos no sirven para rehidratar porque tienen mucha azúcar y poca sal.",
+            "a": true,
+            "why": "Los refrescos y jugos azucarados no reponen los electrolitos perdidos y pueden empeorar la diarrea; lo correcto son las sales de rehidratación oral.",
+            "ex": "Ejemplo: ofrecer suero oral en sorbos pequeños y frecuentes, y mantener la lactancia materna.",
+            "extra": {
+              "q": "¿Cuál es un signo temprano de deshidratación en un lactante?",
+              "opts": [
+                "Menos pañales mojados",
+                "Fiebre alta",
+                "Tos",
+                "Sarpullido"
+              ],
+              "a": 0,
+              "why": "Orinar menos (menos pañales mojados) es uno de los primeros signos de deshidratación en el lactante, antes de que se hundan los ojos o la fontanela."
             }
           }
         ]
@@ -2966,6 +3254,24 @@ window.NURSING_1 = [
               "a": 1,
               "why": "La hipotensión ortostática es la caída de la presión arterial al ponerse de pie, con mareo y riesgo de caída; en el adulto mayor los barorreceptores responden más lento."
             }
+          },
+          {
+            "type": "tf",
+            "q": "Los zapatos cerrados, con suela antideslizante y tacón bajo, reducen el riesgo de caídas en el adulto mayor.",
+            "a": true,
+            "why": "El calzado adecuado da estabilidad al caminar; las pantuflas sueltas, los tacones y andar descalzo aumentan el riesgo de tropezar y caer.",
+            "ex": "Ejemplo: revisar el calzado del paciente al ingresarlo y pedirle a la familia zapatos cerrados y antideslizantes.",
+            "extra": {
+              "q": "¿Qué tipo de medicamento aumenta el riesgo de caídas?",
+              "opts": [
+                "Los sedantes e hipnóticos",
+                "Las vitaminas",
+                "Los antiácidos",
+                "Los laxantes suaves"
+              ],
+              "a": 0,
+              "why": "Los sedantes, los hipnóticos y algunos medicamentos para dormir causan somnolencia y mareo, y aumentan el riesgo de caídas."
+            }
           }
         ]
       },
@@ -3160,6 +3466,30 @@ window.NURSING_1 = [
               ],
               "a": 1,
               "why": "En el Alzheimer disminuye la acetilcolina, un neurotransmisor esencial para la memoria y el aprendizaje."
+            }
+          },
+          {
+            "type": "mc",
+            "q": "¿Qué debe hacer la enfermera si una persona con demencia dice que quiere \"ir a su casa\" aunque ya está en ella?",
+            "opts": [
+              "Corregirla con firmeza",
+              "Distraerla y acompañarla con calma, validando su emoción",
+              "Ignorarla",
+              "Sujetarla a la cama"
+            ],
+            "a": 1,
+            "why": "Discutir la realidad aumenta la angustia de la persona con demencia; validar su emoción y distraerla con calma la tranquiliza sin confrontarla.",
+            "ex": "Ejemplo: \"vamos a tomar un té mientras esperamos\" y acompañarla a caminar un poco.",
+            "extra": {
+              "q": "En la demencia, ¿qué memoria se pierde primero?",
+              "opts": [
+                "La memoria reciente",
+                "La memoria antigua",
+                "La memoria de la infancia",
+                "Todas al mismo tiempo"
+              ],
+              "a": 0,
+              "why": "En la demencia se pierde primero la memoria reciente (lo que pasó hoy o ayer) y se conservan más tiempo los recuerdos antiguos."
             }
           }
         ]

@@ -1,4 +1,6 @@
-/* Enfermería + English v3.0 — motor de la app.
+/* Enfermería + English v4.0 Fase 1 — motor de la app.
+   Fase 1: migración de la v1 corregida, borrado definitivo, importación
+   validada con esquema v4 y exámenes con conteo real.
    Los datos viven en data-enfermeria-1.js, data-enfermeria-2.js y
    data-ingles.js. Si un archivo falta o viene vacío, la sección
    muestra "Contenido en preparación" y la app sigue funcionando. */
@@ -7,6 +9,11 @@
 
 var KEY_V3 = 'enfermeria-english-progress-v3';
 var KEY_V1 = 'enfermeria-english-progress-v1';
+/* La clave de progreso NO cambia en la v4.0: se conserva la clave de la v3
+   para no arriesgar los datos guardados. La versión del formato viaja
+   dentro del JSON (campo schema). */
+var KEY_BORRADO = 'enfermeria-english-progress-v3-borrado';
+var ESQUEMA = 4;
 
 var NURSING = [];
 try { NURSING = (window.NURSING_1 || []).concat(window.NURSING_2 || []); } catch (e) { NURSING = []; }
@@ -43,9 +50,9 @@ function normalizarTexto(s) {
     .replace(/[.,;:!?¿¡]+$/g, '').replace(/\s+/g, ' ').trim();
 }
 
-/* ---------- progreso v3 ---------- */
+/* ---------- progreso (clave v3, formato esquema 4) ---------- */
 function progresoVacio() {
-  return { lessons: {}, quizzes: {}, cards: {}, exams: [], days: {}, timeMin: 0, goal: { type: 'lessons', value: 2 }, wrong: [], legacy: {} };
+  return { schema: ESQUEMA, lessons: {}, quizzes: {}, cards: {}, exams: [], days: {}, timeMin: 0, goal: { type: 'lessons', value: 2 }, wrong: [], legacy: {}, migracion: null };
 }
 function cargarProgreso() {
   try {
@@ -58,12 +65,14 @@ function cargarProgreso() {
     p.timeMin = typeof p.timeMin === 'number' ? p.timeMin : 0;
     p.goal = p.goal || { type: 'lessons', value: 2 };
     p.wrong = Array.isArray(p.wrong) ? p.wrong : []; p.legacy = p.legacy || {};
+    p.schema = (typeof p.schema === 'number' && p.schema >= 3) ? p.schema : 3;
+    p.migracion = (p.migracion && typeof p.migracion === 'object') ? p.migracion : null;
     return p;
   } catch (e) { return progresoVacio(); }
 }
 var progreso = cargarProgreso();
 function guardarProgreso() {
-  try { localStorage.setItem(KEY_V3, JSON.stringify(progreso)); } catch (e) {}
+  try { progreso.schema = ESQUEMA; localStorage.setItem(KEY_V3, JSON.stringify(progreso)); } catch (e) {}
 }
 
 function todosLosIdsLeccion() {
@@ -78,39 +87,121 @@ function todosLosIdsLeccion() {
   return ids;
 }
 
-/* Migración v1 -> v3. La clave v1 NUNCA se borra. */
-function migrarV1() {
+/* Migración v1 -> v4 (Fase 1). La clave v1 NUNCA se borra.
+   Formatos REALES de la v1 (verificados contra el código de la v1):
+   - lessons: { "pae": true, "a1-1": true, "med-1": true } (identificadores pelados)
+   - quizzes: { "quiz-pae": 4 } (número = aciertos, de 5 preguntas)
+   - cards: { "nur-higiene": { known, review, seen: { "0": true } },
+              "en-A1": {...}, "en-MED": {...} }
+   Cambios de identificador v1 -> v4: a1-1 -> a1-l1, a1-2 -> a1-l2,
+   a2-1 -> a2-l1, a2-2 -> a2-l2, b1-1 -> b1-l1, b1-2 -> b1-l2,
+   b2-1 -> b2-l1, b2-2 -> b2-l2, c1-1 -> c1-l1, c1-2 -> c1-l2,
+   med-1 -> med-l1 y med-l2 (esa lección se dividió en dos),
+   med-2 -> med-l4. Las lecciones de enfermería conservan su identificador.
+   Las tarjetas de inglés de la v1 NO se migran a los mazos: los mazos de
+   la v4 tienen tarjetas nuevas y no coinciden con las de la v1; se
+   reportan en el resumen visible de la pantalla de Progreso, no se esconden.
+   La migración solo se ejecuta una vez con la lógica corregida: si la v3
+   ya migró (con la lógica anterior, incompleta), la v4 vuelve a migrar
+   para completar lo que faltó, sin sobrescribir el progreso actual. */
+var MAPA_IDS_V1 = {
+  'a1-1': ['a1-l1'], 'a1-2': ['a1-l2'], 'a2-1': ['a2-l1'], 'a2-2': ['a2-l2'],
+  'b1-1': ['b1-l1'], 'b1-2': ['b1-l2'], 'b2-1': ['b2-l1'], 'b2-2': ['b2-l2'],
+  'c1-1': ['c1-l1'], 'c1-2': ['c1-l2'],
+  'med-1': ['med-l1', 'med-l2'], 'med-2': ['med-l4']
+};
+function mapearIdV1(id) {
+  if (!id) { return []; }
+  if (MAPA_IDS_V1[id]) { return MAPA_IDS_V1[id].slice(); }
+  if (todosLosIdsLeccion()[id]) { return [id]; }
+  return [];
+}
+function resumenMigracionVacio() {
+  return { fecha: hoyISO(), lecciones: 0, puntajes: 0, tarjetas: 0, noMigrados: [] };
+}
+function migrarV1(forzar) {
   var raw = null;
   try { raw = localStorage.getItem(KEY_V1); } catch (e) { raw = null; }
-  if (!raw) { return; }
+  if (!raw) { return null; }
   var v1 = null;
-  try { v1 = JSON.parse(raw); } catch (e) { return; }
-  if (!v1 || typeof v1 !== 'object') { return; }
-  if (progreso.legacy && progreso.legacy.migradoV1) { return; }
-  var ids = todosLosIdsLeccion();
-  var legacyLessons = {};
-  var legacyQuizzes = {};
-  var legacyCards = {};
-  Object.keys(v1.lessons || {}).forEach(function (id) {
-    if (ids[id]) { if (v1.lessons[id]) { progreso.lessons[id] = true; } }
-    else { legacyLessons[id] = v1.lessons[id]; }
-  });
-  Object.keys(v1.quizzes || {}).forEach(function (id) {
-    if (ids[id]) { progreso.quizzes[id] = v1.quizzes[id]; }
-    else { legacyQuizzes[id] = v1.quizzes[id]; }
-  });
-  Object.keys(v1.cards || {}).forEach(function (id) {
-    if (ids[id]) { progreso.cards[id] = v1.cards[id]; }
-    else { legacyCards[id] = v1.cards[id]; }
-  });
-  if (Object.keys(legacyLessons).length || Object.keys(legacyQuizzes).length || Object.keys(legacyCards).length) {
-    progreso.legacy.lessons = Object.assign({}, progreso.legacy.lessons || {}, legacyLessons);
-    progreso.legacy.quizzes = Object.assign({}, progreso.legacy.quizzes || {}, legacyQuizzes);
-    progreso.legacy.cards = Object.assign({}, progreso.legacy.cards || {}, legacyCards);
+  try { v1 = JSON.parse(raw); } catch (e) { return null; }
+  if (!v1 || typeof v1 !== 'object') { return null; }
+  if (!forzar) {
+    if (progreso.migracion) { return null; }
+    try { if (localStorage.getItem(KEY_BORRADO)) { return null; } } catch (e) {}
   }
+  var resumen = resumenMigracionVacio();
+  /* --- lecciones --- */
+  Object.keys(v1.lessons || {}).forEach(function (idViejo) {
+    if (!v1.lessons[idViejo]) { return; }
+    var nuevos = mapearIdV1(idViejo);
+    if (!nuevos.length) { resumen.noMigrados.push('Lección "' + idViejo + '" (ya no existe en la app)'); return; }
+    nuevos.forEach(function (idNuevo) {
+      if (!progreso.lessons[idNuevo]) { progreso.lessons[idNuevo] = true; resumen.lecciones++; }
+    });
+  });
+  /* --- puntajes: "quiz-<id>": N aciertos de 5 preguntas --- */
+  Object.keys(v1.quizzes || {}).forEach(function (clave) {
+    var idViejo = (clave.indexOf('quiz-') === 0) ? clave.slice(5) : clave;
+    var aciertos = v1.quizzes[clave];
+    if (typeof aciertos !== 'number' || aciertos < 0) { resumen.noMigrados.push('Puntaje "' + clave + '" (valor no válido)'); return; }
+    var nuevos = mapearIdV1(idViejo);
+    if (!nuevos.length) { resumen.noMigrados.push('Puntaje de "' + idViejo + '" (lección ya no existe)'); return; }
+    /* med-1 se dividió en dos lecciones: el puntaje se asigna solo a la
+       primera mitad (med-l1) para no duplicar intentos en las estadísticas. */
+    var destino = nuevos[0];
+    var aciertosLimpios = Math.max(0, Math.min(5, aciertos));
+    var mejor = Math.round((aciertosLimpios / 5) * 100);
+    var existente = progreso.quizzes[destino];
+    if (!existente || typeof existente !== 'object') {
+      progreso.quizzes[destino] = { attempts: 1, correct: aciertosLimpios, best: mejor };
+      resumen.puntajes++;
+    } else if ((existente.best || 0) < mejor) {
+      progreso.quizzes[destino] = { attempts: Math.max(existente.attempts || 0, 1), correct: Math.max(existente.correct || 0, aciertosLimpios), best: mejor };
+      resumen.puntajes++;
+    }
+  });
+  /* --- tarjetas --- */
+  Object.keys(v1.cards || {}).forEach(function (clave) {
+    var reg = v1.cards[clave] || {};
+    var vistos = Object.keys(reg.seen || {});
+    if (clave.indexOf('nur-') === 0) {
+      var idTema = clave.slice(4);
+      var mazo = null;
+      NURSING.forEach(function (a) { (a.topics || []).forEach(function (t) { if (t.id === idTema) { mazo = t; } }); });
+      if (!mazo || !Array.isArray(mazo.cards)) { resumen.noMigrados.push('Tarjetas de "' + clave + '" (tema ya no existe)'); return; }
+      var conocidos = reg.known || 0;
+      vistos.forEach(function (idxStr) {
+        var idx = parseInt(idxStr, 10);
+        if (isNaN(idx) || idx < 0 || idx >= mazo.cards.length) { return; }
+        var claveV4 = 'nursing:' + idTema + ':' + idx;
+        if (claveV4 in progreso.cards) { return; }
+        /* La v1 guardaba CUÁNTAS se sabían, pero no CUÁLES: solo si todas
+           las vistas se sabían, la tarjeta queda marcada como sabida. */
+        progreso.cards[claveV4] = (vistos.length > 0 && conocidos >= vistos.length);
+        resumen.tarjetas++;
+      });
+    } else if (clave.indexOf('en-') === 0) {
+      resumen.noMigrados.push('Tarjetas de inglés "' + clave + '" (' + vistos.length + ' vistas): los mazos de la v4 tienen tarjetas nuevas y no coinciden con las de la v1; empieza esos mazos de nuevo');
+    } else {
+      resumen.noMigrados.push('Tarjetas "' + clave + '" (mazo desconocido)');
+    }
+  });
   progreso.legacy.migradoV1 = true;
+  progreso.migracion = resumen;
   guardarProgreso();
+  return resumen;
 }
+function reimportarV1() {
+  var r = migrarV1(true);
+  if (r) {
+    alert('Progreso de la versión 1 importado: ' + r.lecciones + ' lecciones, ' + r.puntajes + ' puntajes y ' + r.tarjetas + ' tarjetas. Revisa el resumen de abajo para ver lo que no se pudo migrar.');
+  } else {
+    alert('No se encontró progreso de la versión 1 para importar.');
+  }
+  renderProgress();
+}
+window.reimportarV1 = reimportarV1;
 
 function marcarDia() {
   progreso.days[hoyISO()] = true;
@@ -167,6 +258,9 @@ function etiquetaTema(id) {
   if (t) { return t.asig.title + ' · ' + t.tema.title; }
   var l = buscarLeccionIngles(id);
   if (l) { return l.nivel.title + ' · ' + l.leccion.title; }
+  for (var i = 0; i < MEDICAL.length; i++) {
+    if (MEDICAL[i] && MEDICAL[i].id === id) { return 'Inglés médico · ' + (MEDICAL[i].title || id); }
+  }
   return id;
 }
 function totalLecciones() {
@@ -495,7 +589,8 @@ function renderLevel(id) {
     var hecho = progreso.lessons[l.id] ? ' ✅' : '';
     html += '<div class="tarjeta" onclick="go(\'lesson\',\'english:' + escAttr(l.id) + '\')"><strong>' + esc(l.title) + hecho + '</strong></div>';
   });
-  html += '<div class="tarjeta"><button type="button" onclick="iniciarExamenNivel(\'' + escAttr(niv.id) + '\')">📝 Examen de este nivel (10 preguntas)</button></div>';
+  var nNivel = preguntasExamenables((niv.lessons || []).map(function (l) { return { id: l.id, title: l.title, quiz: l.quiz || [] }; })).length;
+  html += '<div class="tarjeta"><button type="button" onclick="iniciarExamenNivel(\'' + escAttr(niv.id) + '\')">📝 Examen de este nivel (' + nNivel + ' preguntas)</button></div>';
   el.innerHTML = html;
 }
 function renderMedical() {
@@ -990,11 +1085,12 @@ window.iniciarExamenNivel = iniciarExamenNivel;
 
 function renderExams() {
   var el = $('screen-exams');
-  var html = '<h2>📝 Exámenes</h2><p>Exámenes de 10 preguntas, una por una, con resultado al final.</p>';
+  var html = '<h2>📝 Exámenes</h2><p>Cada examen te dice cuántas preguntas tiene antes de empezar. Las preguntas son de opción múltiple, verdadero/falso y casos clínicos, una por una, con resultado al final.</p>';
   html += '<div class="tarjeta"><h3>Examen por asignatura</h3>';
   if (!NURSING.length) { html += contenidoVacio('Las asignaturas'); }
   NURSING.forEach(function (a) {
-    html += '<button type="button" onclick="iniciarExamenAsignatura(\'' + escAttr(a.id) + '\')">' + esc(a.title) + '</button>';
+    var nAsig = preguntasExamenables(a.topics || []).length;
+    html += '<button type="button" onclick="iniciarExamenAsignatura(\'' + escAttr(a.id) + '\')">' + esc(a.title) + ' (' + nAsig + ' preguntas)</button>';
   });
   html += '</div>';
   html += '<div class="tarjeta"><h3>Simulacro general</h3><p>10 preguntas aleatorias de toda Enfermería.</p>' +
@@ -1004,7 +1100,8 @@ function renderExams() {
   html += '<div class="tarjeta"><h3>Examen por nivel de inglés</h3>';
   if (!LEVELS.length) { html += '<p class="pequeno">Contenido en preparación.</p>'; }
   LEVELS.forEach(function (v) {
-    html += '<button type="button" class="secundario" onclick="iniciarExamenNivel(\'' + escAttr(v.id) + '\')">' + esc(v.title) + '</button>';
+    var nNiv = preguntasExamenables((v.lessons || []).map(function (l) { return { id: l.id, title: l.title, quiz: l.quiz || [] }; })).length;
+    html += '<button type="button" class="secundario" onclick="iniciarExamenNivel(\'' + escAttr(v.id) + '\')">' + esc(v.title) + ' (' + nNiv + ' preguntas)</button>';
   });
   html += '</div>';
   if (progreso.exams.length) {
@@ -1225,10 +1322,30 @@ function renderProgress() {
     '<button type="button" onclick="guardarMeta()">Guardar meta</button></div>';
   html += '<div class="tarjeta"><h3>Tu progreso</h3>' +
     '<button type="button" onclick="exportarProgreso()">⬇️ Exportar progreso (JSON)</button>' +
-    '<label class="pequeno">Importar progreso (se fusiona con el actual, sin borrar nada):</label>' +
+    '<label class="pequeno">Importar progreso (se valida y se fusiona con el actual; tu progreso nunca se empeora):</label>' +
     '<input type="file" id="importar-archivo" accept=".json,application/json" onchange="importarProgreso(event)">' +
     '<button type="button" class="peligro" onclick="borrarProgreso()">🗑️ Borrar mi progreso</button>' +
-    '<p class="pequeno">Borrar solo elimina el progreso de esta versión (v3). Tu progreso de la versión 1 no se toca.</p></div>';
+    '<p class="pequeno">Al borrar verás exactamente qué se elimina y qué no. Tu progreso de la versión 1 no se toca, y tus archivos exportados y respaldos tampoco.</p></div>';
+  if (progreso.migracion) {
+    var mg = progreso.migracion;
+    html += '<div class="tarjeta"><h3>📥 Migración desde la versión 1</h3>' +
+      '<p>Última migración: ' + esc(mg.fecha || '') + '</p>' +
+      '<p>✅ Lecciones recuperadas: ' + (mg.lecciones || 0) + '<br>✅ Puntajes recuperados: ' + (mg.puntajes || 0) + '<br>✅ Tarjetas recuperadas: ' + (mg.tarjetas || 0) + '</p>';
+    if (mg.noMigrados && mg.noMigrados.length) {
+      html += '<p><strong>Lo que no se pudo migrar:</strong></p><ul>';
+      mg.noMigrados.forEach(function (t) { html += '<li>' + esc(t) + '</li>'; });
+      html += '</ul>';
+    } else {
+      html += '<p>Todo lo que se podía migrar, se migró. 💗</p>';
+    }
+    html += '<p class="pequeno">Las tarjetas de enfermería se migraron por posición: la versión 1 no guardaba cuáles sabías y cuáles no. Si todas las tarjetas vistas de un mazo se sabían, quedaron marcadas como sabidas; si no, quedaron como “por repasar” para que las revises una vez.</p></div>';
+  }
+  var hayV1 = false;
+  try { hayV1 = !!localStorage.getItem(KEY_V1); } catch (e) { hayV1 = false; }
+  if (hayV1) {
+    html += '<div class="tarjeta"><h3>Progreso de la versión 1</h3><p>Tu progreso de la versión 1 sigue guardado en este teléfono.</p>' +
+      '<button type="button" class="claro" onclick="reimportarV1()">Volver a importar mi progreso de la versión 1</button></div>';
+  }
   html += '<div class="tarjeta"><h3>Ver también</h3>' +
     '<button type="button" class="claro" onclick="go(\'calendar\')">📅 Calendario</button>' +
     '<button type="button" class="claro" onclick="go(\'stats\')">📊 Estadísticas</button>' +
@@ -1248,12 +1365,14 @@ function guardarMeta() {
 window.guardarMeta = guardarMeta;
 function exportarProgreso() {
   try {
-    var texto = JSON.stringify(progreso, null, 2);
+    progreso.schema = ESQUEMA;
+    var paquete = { app: 'enfermeria-english', schema: ESQUEMA, exportado: new Date().toISOString(), progreso: progreso };
+    var texto = JSON.stringify(paquete, null, 2);
     var blob = new Blob([texto], { type: 'application/json' });
     var url = URL.createObjectURL(blob);
     var a = document.createElement('a');
     a.href = url;
-    a.download = 'progreso-enfermeria-english-v3.json';
+    a.download = 'progreso-enfermeria-english-v4.json';
     document.body.appendChild(a);
     a.click();
     document.body.removeChild(a);
@@ -1263,10 +1382,109 @@ function exportarProgreso() {
   }
 }
 window.exportarProgreso = exportarProgreso;
-function fusionarObjetos(dest, src) {
-  if (!src || typeof src !== 'object') { return dest; }
-  Object.keys(src).forEach(function (k) { dest[k] = src[k]; });
-  return dest;
+/* ---------- importación validada (Fase 1) ----------
+   Formatos aceptados: v4 { app, schema: 4, progreso: {...} } y v3 (el objeto
+   de progreso directo, con o sin campo schema). La fusión NUNCA empeora el
+   progreso actual: lo completado se conserva, los puntajes solo mejoran,
+   las tarjetas sabidas se conservan y los exámenes no se duplican. */
+function esObjeto(v) { return !!v && typeof v === 'object' && !Array.isArray(v); }
+function detectarFormatoImportado(datos) {
+  if (esObjeto(datos) && esObjeto(datos.progreso)) {
+    return { datos: datos.progreso, esquema: (typeof datos.schema === 'number' ? datos.schema : null), formato: 'v4' };
+  }
+  if (esObjeto(datos)) {
+    return { datos: datos, esquema: (typeof datos.schema === 'number' ? datos.schema : 3), formato: 'v3' };
+  }
+  return null;
+}
+function validarProgresoImportado(datos) {
+  var limpio = {};
+  var ignorado = [];
+  if (esObjeto(datos.lessons)) {
+    limpio.lessons = {};
+    Object.keys(datos.lessons).forEach(function (k) {
+      if (datos.lessons[k] === true || datos.lessons[k] === false) { limpio.lessons[k] = datos.lessons[k]; }
+      else { ignorado.push('lección "' + k + '" (valor no válido)'); }
+    });
+  } else if (datos.lessons !== undefined) { ignorado.push('lecciones (no es un objeto)'); }
+  if (esObjeto(datos.quizzes)) {
+    limpio.quizzes = {};
+    Object.keys(datos.quizzes).forEach(function (k) {
+      var q = datos.quizzes[k];
+      if (typeof q === 'number') {
+        var n = Math.max(0, Math.min(5, q));
+        limpio.quizzes[k] = { attempts: 1, correct: n, best: Math.round((n / 5) * 100) };
+      } else if (esObjeto(q) && typeof q.best === 'number') {
+        limpio.quizzes[k] = { attempts: Math.max(0, q.attempts || 0), correct: Math.max(0, q.correct || 0), best: Math.max(0, Math.min(100, q.best)) };
+      } else { ignorado.push('puntaje "' + k + '" (formato no válido)'); }
+    });
+  } else if (datos.quizzes !== undefined) { ignorado.push('puntajes (no es un objeto)'); }
+  if (esObjeto(datos.cards)) {
+    limpio.cards = {};
+    Object.keys(datos.cards).forEach(function (k) {
+      if (datos.cards[k] === true || datos.cards[k] === false) { limpio.cards[k] = datos.cards[k]; }
+      else if (esObjeto(datos.cards[k])) { ignorado.push('tarjetas "' + k + '" (formato de la v1: impórtalas desde la versión 1, no desde un JSON)'); }
+      else { ignorado.push('tarjeta "' + k + '" (valor no válido)'); }
+    });
+  } else if (datos.cards !== undefined) { ignorado.push('tarjetas (no es un objeto)'); }
+  if (Array.isArray(datos.exams)) {
+    limpio.exams = datos.exams.filter(function (e) {
+      return esObjeto(e) && typeof e.puntaje === 'number' && typeof e.total === 'number' && typeof e.fecha === 'string';
+    });
+    if (limpio.exams.length !== datos.exams.length) { ignorado.push((datos.exams.length - limpio.exams.length) + ' examen(es) sin fecha o puntaje'); }
+  } else if (datos.exams !== undefined) { ignorado.push('exámenes (no es una lista)'); }
+  if (esObjeto(datos.days)) {
+    limpio.days = {};
+    Object.keys(datos.days).forEach(function (k) { if (datos.days[k] === true) { limpio.days[k] = true; } });
+  } else if (datos.days !== undefined) { ignorado.push('días (no es un objeto)'); }
+  if (typeof datos.timeMin === 'number' && datos.timeMin >= 0) { limpio.timeMin = datos.timeMin; }
+  else if (datos.timeMin !== undefined) { ignorado.push('tiempo de estudio (no es un número)'); }
+  if (esObjeto(datos.goal) && (datos.goal.type === 'lessons' || datos.goal.type === 'minutes') && typeof datos.goal.value === 'number') {
+    limpio.goal = { type: datos.goal.type, value: Math.max(1, Math.min(600, datos.goal.value)) };
+  } else if (datos.goal !== undefined) { ignorado.push('meta (formato no válido)'); }
+  if (Array.isArray(datos.wrong)) {
+    limpio.wrong = datos.wrong.filter(function (w) { return esObjeto(w) && typeof w.q === 'string' && typeof w.topic === 'string'; });
+    if (limpio.wrong.length !== datos.wrong.length) { ignorado.push((datos.wrong.length - limpio.wrong.length) + ' error(es) sin tema o pregunta'); }
+  } else if (datos.wrong !== undefined) { ignorado.push('errores para repasar (no es una lista)'); }
+  return { limpio: limpio, ignorado: ignorado };
+}
+function fusionarProgreso(limpio) {
+  var reporte = { lecciones: 0, puntajes: 0, tarjetas: 0, examenes: 0, duplicados: 0, dias: 0 };
+  Object.keys(limpio.lessons || {}).forEach(function (k) {
+    if (limpio.lessons[k] === true && !progreso.lessons[k]) { progreso.lessons[k] = true; reporte.lecciones++; }
+  });
+  Object.keys(limpio.quizzes || {}).forEach(function (k) {
+    var nuevo = limpio.quizzes[k];
+    var actual = progreso.quizzes[k];
+    if (!actual || typeof actual !== 'object') { progreso.quizzes[k] = nuevo; reporte.puntajes++; }
+    else if ((nuevo.best || 0) > (actual.best || 0)) {
+      progreso.quizzes[k] = { attempts: Math.max(actual.attempts || 0, nuevo.attempts || 0), correct: Math.max(actual.correct || 0, nuevo.correct || 0), best: nuevo.best };
+      reporte.puntajes++;
+    }
+  });
+  Object.keys(limpio.cards || {}).forEach(function (k) {
+    if (limpio.cards[k] === true && progreso.cards[k] !== true) { progreso.cards[k] = true; reporte.tarjetas++; }
+    else if (!(k in progreso.cards)) { progreso.cards[k] = false; }
+  });
+  (limpio.exams || []).forEach(function (e) {
+    var clave = (e.fecha || '') + '|' + (e.tipo || '') + '|' + (e.tema || '') + '|' + e.puntaje + '/' + e.total;
+    var ya = progreso.exams.some(function (x) { return ((x.fecha || '') + '|' + (x.tipo || '') + '|' + (x.tema || '') + '|' + x.puntaje + '/' + x.total) === clave; });
+    if (!ya) { progreso.exams.push({ fecha: e.fecha, tipo: e.tipo || '', tema: e.tema || '', puntaje: e.puntaje, total: e.total }); reporte.examenes++; }
+    else { reporte.duplicados++; }
+  });
+  Object.keys(limpio.days || {}).forEach(function (k) {
+    if (!progreso.days[k]) { progreso.days[k] = true; reporte.dias++; }
+  });
+  if (typeof limpio.timeMin === 'number' && limpio.timeMin > progreso.timeMin) { progreso.timeMin = limpio.timeMin; }
+  if (limpio.goal && progreso.goal.type === 'lessons' && progreso.goal.value === 2 &&
+      !(limpio.goal.type === 'lessons' && limpio.goal.value === 2)) {
+    progreso.goal = limpio.goal;
+  }
+  (limpio.wrong || []).forEach(function (w) {
+    var ya = progreso.wrong.some(function (x) { return x.topic === w.topic && x.q === w.q; });
+    if (!ya) { progreso.wrong.push({ topic: w.topic, q: w.q, correct: w.correct || '' }); }
+  });
+  return reporte;
 }
 function importarProgreso(evento) {
   var archivo = evento && evento.target && evento.target.files ? evento.target.files[0] : null;
@@ -1274,31 +1492,24 @@ function importarProgreso(evento) {
   var lector = new FileReader();
   lector.onload = function () {
     try {
-      var importado = JSON.parse(lector.result);
-      if (!importado || typeof importado !== 'object') { throw new Error('formato'); }
-      fusionarObjetos(progreso.lessons, importado.lessons);
-      fusionarObjetos(progreso.quizzes, importado.quizzes);
-      fusionarObjetos(progreso.cards, importado.cards);
-      fusionarObjetos(progreso.days, importado.days);
-      fusionarObjetos(progreso.legacy, importado.legacy);
-      if (Array.isArray(importado.exams)) {
-        importado.exams.forEach(function (e) { progreso.exams.push(e); });
-      }
-      if (Array.isArray(importado.wrong)) {
-        importado.wrong.forEach(function (w) {
-          var ya = progreso.wrong.some(function (x) { return x.topic === w.topic && x.q === w.q; });
-          if (!ya) { progreso.wrong.push(w); }
-        });
-      }
-      if (typeof importado.timeMin === 'number' && importado.timeMin > progreso.timeMin) {
-        progreso.timeMin = importado.timeMin;
-      }
-      if (importado.goal && importado.goal.value) { progreso.goal = importado.goal; }
+      var crudo = JSON.parse(lector.result);
+      var det = detectarFormatoImportado(crudo);
+      if (!det) { throw new Error('formato'); }
+      var val = validarProgresoImportado(det.datos);
+      var rep = fusionarProgreso(val.limpio);
       guardarProgreso();
-      alert('Progreso importado y fusionado con el actual. No se borró nada.');
+      var mensaje = 'Progreso importado (formato ' + det.formato + ', esquema ' + (det.esquema === null ? 'sin indicar' : det.esquema) + ').\n' +
+        'Lecciones nuevas: ' + rep.lecciones + ' · Puntajes mejorados o nuevos: ' + rep.puntajes +
+        ' · Tarjetas marcadas como sabidas: ' + rep.tarjetas + ' · Exámenes nuevos: ' + rep.examenes +
+        ' · Exámenes duplicados ignorados: ' + rep.duplicados + ' · Días nuevos: ' + rep.dias +
+        '.\nTu progreso actual nunca se empeora: lo que ya tenías mejor, se conserva.';
+      if (val.ignorado.length) {
+        mensaje += '\nSe ignoró lo siguiente por no tener un formato válido:\n- ' + val.ignorado.join('\n- ');
+      }
+      alert(mensaje);
       renderProgress();
     } catch (e) {
-      alert('Ese archivo no es un progreso válido de la app.');
+      alert('Ese archivo no es un progreso válido de la app. No se cambió nada.');
     }
     if (evento.target) { evento.target.value = ''; }
   };
@@ -1307,8 +1518,22 @@ function importarProgreso(evento) {
 }
 window.importarProgreso = importarProgreso;
 function borrarProgreso() {
-  if (!window.confirm('¿Seguro que quieres borrar tu progreso de la versión 3.0? Esta acción no se puede deshacer.')) { return; }
+  var textoBorrado = 'Vas a borrar de este teléfono:\n' +
+    '• ' + leccionesCompletadas() + ' lecciones marcadas como estudiadas\n' +
+    '• ' + Object.keys(progreso.quizzes).length + ' puntajes de cuestionarios\n' +
+    '• ' + Object.keys(progreso.cards).length + ' tarjetas marcadas\n' +
+    '• ' + progreso.exams.length + ' exámenes guardados\n' +
+    '• Días de estudio, racha y tiempo total (' + Math.round(progreso.timeMin) + ' min)\n' +
+    '• Tu meta personal\n\n' +
+    'NO se borra:\n' +
+    '• Tu progreso de la versión 1 (queda guardado aparte)\n' +
+    '• Los archivos JSON que exportaste\n' +
+    '• Los respaldos de la aplicación\n\n' +
+    'Después de borrar, la versión 1 NO se volverá a importar sola. Si cambias de opinión, usa el botón "Volver a importar mi progreso de la versión 1".\n\n' +
+    '¿Seguro que quieres borrar tu progreso? Esta acción no se puede deshacer.';
+  if (!window.confirm(textoBorrado)) { return; }
   try { localStorage.removeItem(KEY_V3); } catch (e) {}
+  try { localStorage.setItem(KEY_BORRADO, new Date().toISOString()); } catch (e) {}
   progreso = progresoVacio();
   guardarProgreso();
   renderProgress();

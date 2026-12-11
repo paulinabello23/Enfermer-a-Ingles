@@ -195,6 +195,30 @@ window.NURSING_2 = [
               "a": 1,
               "why": "Las recomendaciones que no consideran la cultura, los recursos y las creencias de la comunidad no se aplican ni se mantienen."
             }
+          },
+          {
+            "type": "mc",
+            "q": "¿Qué nivel de prevención es el tamizaje de cáncer de mama con mastografía?",
+            "opts": [
+              "Primaria",
+              "Secundaria",
+              "Terciaria",
+              "Primordial"
+            ],
+            "a": 1,
+            "why": "La prevención secundaria detecta la enfermedad en fase temprana, antes de que dé síntomas graves; la mastografía busca el cáncer cuando aún no se palpa.",
+            "ex": "Ejemplo: la mastografía, el Papanicolaou y la toma de presión arterial son prevención secundaria.",
+            "extra": {
+              "q": "¿La rehabilitación después de un infarto es prevención terciaria?",
+              "opts": [
+                "Sí, porque busca recuperar y evitar complicaciones",
+                "No, es prevención primaria",
+                "No, es prevención secundaria",
+                "No es prevención"
+              ],
+              "a": 0,
+              "why": "La prevención terciaria es la rehabilitación y el control de una enfermedad ya presente, para recuperar funciones y evitar complicaciones."
+            }
           }
         ]
       },
@@ -398,6 +422,48 @@ window.NURSING_2 = [
               "a": 1,
               "why": "El registro diario de temperatura detecta fallas de la cadena de frío antes de que se pierda un lote completo."
             }
+          },
+          {
+            "type": "mc",
+            "q": "¿Qué es una epidemia?",
+            "opts": [
+              "Una enfermedad que afecta a muchas personas en una región y en un tiempo determinado",
+              "Una enfermedad de un solo paciente",
+              "Una enfermedad que dura muchos años",
+              "Una enfermedad sin causa conocida"
+            ],
+            "a": 0,
+            "why": "Una epidemia es la aparición de muchos casos de una enfermedad en una región y en un tiempo determinado, por encima de lo esperado.",
+            "ex": "Ejemplo: un brote de dengue con muchos casos en una ciudad en pocas semanas es una epidemia.",
+            "extra": {
+              "q": "¿Qué es una pandemia?",
+              "opts": [
+                "Una epidemia que se extiende a varios países o continentes",
+                "Una enfermedad de los animales",
+                "Una enfermedad que solo afecta a niños",
+                "Una enfermedad sin tratamiento"
+              ],
+              "a": 0,
+              "why": "Una pandemia es una epidemia que se extiende a varios países o continentes, como ocurrió con la COVID-19."
+            }
+          },
+          {
+            "type": "tf",
+            "q": "La cadena de frío de las vacunas se rompe si se congelan las vacunas que no deben congelarse, y eso puede hacerlas inútiles.",
+            "a": true,
+            "why": "Algunas vacunas se inactivan si se congelan; por eso se conservan entre 2 y 8 °C y se revisa la temperatura del refrigerador.",
+            "ex": "Ejemplo: revisar el termómetro del refrigerador de vacunas dos veces al día y anotar la temperatura.",
+            "extra": {
+              "q": "¿Qué se hace con una vacuna que estuvo fuera del rango de temperatura?",
+              "opts": [
+                "Notificarlo y no usarla hasta verificar si sigue sirviendo",
+                "Usarla rápido antes de que se eche a perder",
+                "Congelarla de nuevo",
+                "Tirarla a la basura común"
+              ],
+              "a": 0,
+              "why": "Una vacuna fuera de rango no se usa hasta verificarlo: se notifica, se separa y se sigue la indicación del programa de vacunación."
+            }
           }
         ]
       }
@@ -598,6 +664,30 @@ window.NURSING_2 = [
               "a": 1,
               "why": "La variable confusora se relaciona con la exposición y con el desenlace, y distorsiona la asociación observada entre ambas."
             }
+          },
+          {
+            "type": "mc",
+            "q": "¿Qué medida se afecta más por los valores extremos: la media o la mediana?",
+            "opts": [
+              "La media",
+              "La mediana",
+              "Ambas por igual",
+              "Ninguna de las dos"
+            ],
+            "a": 0,
+            "why": "La media suma todos los valores, así que un valor extremo la arrastra; la mediana es el valor del centro y casi no se mueve con los extremos.",
+            "ex": "Ejemplo: en los salarios de un grupo, un sueldo muy alto sube la media pero la mediana casi no cambia.",
+            "extra": {
+              "q": "¿Qué es la moda en un grupo de datos?",
+              "opts": [
+                "El valor que más se repite",
+                "El valor más grande",
+                "El valor del centro",
+                "El promedio"
+              ],
+              "a": 0,
+              "why": "La moda es el valor que más veces se repite en un grupo de datos."
+            }
           }
         ]
       },
@@ -791,6 +881,30 @@ window.NURSING_2 = [
               ],
               "a": 1,
               "why": "Es combinar la mejor evidencia disponible con la experiencia profesional y las preferencias del paciente."
+            }
+          },
+          {
+            "type": "mc",
+            "q": "¿Qué significa la O en la estrategia PICO?",
+            "opts": [
+              "Resultado que se espera (Outcome)",
+              "Observación",
+              "Opinión",
+              "Organización"
+            ],
+            "a": 0,
+            "why": "PICO es Paciente o problema, Intervención, Comparación y Outcome (resultado): la O es el resultado que se quiere medir.",
+            "ex": "Ejemplo: \"¿la curación con miel reduce el tiempo de cicatrización en úlceras?\" La O es el tiempo de cicatrización.",
+            "extra": {
+              "q": "¿Qué tipo de estudio sigue a un grupo de personas en el tiempo para ver qué les pasa?",
+              "opts": [
+                "Estudio de cohorte",
+                "Estudio de un caso",
+                "Revisión de un libro",
+                "Encuesta de una sola vez"
+              ],
+              "a": 0,
+              "why": "En un estudio de cohorte se sigue a un grupo en el tiempo para ver quién desarrolla el problema y quién no."
             }
           }
         ]
@@ -1002,6 +1116,48 @@ window.NURSING_2 = [
               "a": 2,
               "why": "El tejido de granulación sano es rojo rosado y húmedo, con muchos vasos sanguíneos."
             }
+          },
+          {
+            "type": "mc",
+            "q": "¿Qué es el desbridamiento?",
+            "opts": [
+              "Retirar el tejido muerto o desvitalizado de una herida",
+              "Aplicar antibiótico",
+              "Suturar la herida",
+              "Cubrirla con un apósito"
+            ],
+            "a": 0,
+            "why": "El desbridamiento retira el tejido muerto o necrótico, que impide la cicatrización y favorece la infección.",
+            "ex": "Ejemplo: el desbridamiento puede ser quirúrgico o autolítico, según el caso y la indicación médica.",
+            "extra": {
+              "q": "¿El tejido negro (necrosis) debe retirarse de la herida?",
+              "opts": [
+                "Sí, porque impide que la herida cicatrice",
+                "No, se deja siempre",
+                "Solo si duele",
+                "Solo en niños"
+              ],
+              "a": 0,
+              "why": "El tejido necrótico impide la cicatrización y es un medio para las bacterias; por eso se retira con desbridamiento."
+            }
+          },
+          {
+            "type": "tf",
+            "q": "Una herida con signos de infección (enrojecimiento que se extiende, calor, dolor que aumenta, pus) debe valorarse y notificarse, no solo cambiar el apósito.",
+            "a": true,
+            "why": "La infección retrasa la cicatrización y puede extenderse; cambiar solo el apósito sin valorar ni avisar pone en riesgo al paciente.",
+            "ex": "Ejemplo: medir y anotar cuánto se extiende el enrojecimiento cada día y avisar al médico si aumenta.",
+            "extra": {
+              "q": "¿Qué tipo de apósito ayuda a mantener húmedo el lecho de la herida?",
+              "opts": [
+                "Hidrocoloide",
+                "Gasa seca",
+                "Algodón",
+                "Esparadrapo"
+              ],
+              "a": 0,
+              "why": "Los apósitos hidrocoloides mantienen húmedo el lecho de la herida, lo que favorece la cicatrización."
+            }
           }
         ]
       },
@@ -1195,6 +1351,30 @@ window.NURSING_2 = [
               ],
               "a": 1,
               "why": "Es no clasificable cuando está cubierta de tejido muerto y no se puede ver su profundidad hasta limpiar la herida."
+            }
+          },
+          {
+            "type": "mc",
+            "q": "¿Cada cuánto debe cambiarse de posición un paciente encamado con riesgo de lesiones por presión?",
+            "opts": [
+              "Cada 30 minutos",
+              "Cada 2 horas",
+              "Cada 8 horas",
+              "Una vez al día"
+            ],
+            "a": 1,
+            "why": "El cambio de posición cada 2 horas (según el protocolo de la institución) alivia la presión sobre las prominencias óseas y permite que la piel se oxigene.",
+            "ex": "Ejemplo: rotar entre decúbito lateral, supino y lateral opuesto, anotando cada cambio.",
+            "extra": {
+              "q": "¿En qué lugares aparecen más las lesiones por presión?",
+              "opts": [
+                "En las prominencias óseas, como el sacro, los talones y los codos",
+                "En la cara",
+                "En las manos",
+                "En el abdomen"
+              ],
+              "a": 0,
+              "why": "Las lesiones por presión aparecen donde el hueso presiona la piel contra la cama o la silla: sacro, talones, codos y caderas."
             }
           }
         ]
@@ -1398,6 +1578,30 @@ window.NURSING_2 = [
               "a": 1,
               "why": "El balance de líquidos registra lo administrado y lo eliminado con volúmenes y tiempos, para guiar la reposición."
             }
+          },
+          {
+            "type": "mc",
+            "q": "¿Qué tipo de shock ocurre por una reacción alérgica grave?",
+            "opts": [
+              "Hipovolémico",
+              "Cardiogénico",
+              "Anafiláctico",
+              "Séptico"
+            ],
+            "a": 2,
+            "why": "El shock anafiláctico ocurre cuando una alergia grave dilata los vasos y baja la presión de forma brusca; requiere adrenalina según indicación médica, de inmediato.",
+            "ex": "Ejemplo: una reacción grave tras una picadura de abeja o un medicamento nuevo.",
+            "extra": {
+              "q": "En el shock, ¿qué sugiere la piel fría y pálida con llenado capilar lento?",
+              "opts": [
+                "Mala perfusión de los tejidos",
+                "Fiebre",
+                "Deshidratación leve",
+                "Que el paciente tiene frío por el clima"
+              ],
+              "a": 0,
+              "why": "La piel fría, pálida y con llenado capilar lento indica que los tejidos no están recibiendo suficiente sangre: es un signo de mala perfusión."
+            }
           }
         ]
       },
@@ -1589,6 +1793,24 @@ window.NURSING_2 = [
               ],
               "a": 1,
               "why": "La cadena de supervivencia resume los pasos que, hechos a tiempo y en orden, salvan la vida en un paro."
+            }
+          },
+          {
+            "type": "tf",
+            "q": "Si un adulto no responde y no respira con normalidad, se inician las compresiones torácicas sin esperar a buscar el pulso por más de 10 segundos.",
+            "a": true,
+            "why": "Cada minuto sin RCP reduce la supervivencia; el pulso se comprueba en máximo 10 segundos y, si no hay pulso o no se está seguro, se comprime de inmediato.",
+            "ex": "Ejemplo: pedir ayuda y el desfibrilador mientras otra persona inicia las compresiones.",
+            "extra": {
+              "q": "¿Cuál es la profundidad de las compresiones torácicas en el adulto?",
+              "opts": [
+                "De 5 a 6 centímetros",
+                "De 1 a 2 centímetros",
+                "De 10 centímetros",
+                "Lo más profundo posible"
+              ],
+              "a": 0,
+              "why": "En el adulto las compresiones deben ser de 5 a 6 centímetros de profundidad, a un ritmo de 100 a 120 por minuto."
             }
           }
         ]
@@ -1788,6 +2010,30 @@ window.NURSING_2 = [
               ],
               "a": 1,
               "why": "Mejorará su respiración no dice cuánto ni en cuánto tiempo, así que no se puede evaluar."
+            }
+          },
+          {
+            "type": "mc",
+            "q": "¿En qué etapa del PAE se decide qué resultado se espera del paciente?",
+            "opts": [
+              "Valoración",
+              "Diagnóstico",
+              "Planificación",
+              "Ejecución"
+            ],
+            "a": 2,
+            "why": "En la planificación se fijan los objetivos (resultados esperados) y se eligen las intervenciones para lograrlos.",
+            "ex": "Ejemplo: \"el paciente caminará 10 metros en 3 días\" es un objetivo fijado en la planificación.",
+            "extra": {
+              "q": "¿El PAE es un proceso lineal que termina en la evaluación?",
+              "opts": [
+                "No, es circular: la evaluación puede llevar a valorar de nuevo",
+                "Sí, termina y no se repite",
+                "Solo tiene 3 etapas",
+                "No tiene evaluación"
+              ],
+              "a": 0,
+              "why": "El PAE es circular y continuo: la evaluación puede mostrar que hay que volver a valorar, cambiar el diagnóstico o ajustar el plan."
             }
           }
         ]
@@ -1992,6 +2238,54 @@ window.NURSING_2 = [
               "a": 2,
               "why": "NIC clasifica las intervenciones y sus actividades: es la guía de qué hacer."
             }
+          },
+          {
+            "type": "mc",
+            "q": "¿Qué significa NOC?",
+            "opts": [
+              "Resultados de enfermería (Nursing Outcomes Classification)",
+              "Diagnósticos de enfermería",
+              "Intervenciones de enfermería",
+              "Valoración de enfermería"
+            ],
+            "a": 0,
+            "why": "NOC clasifica los resultados que se esperan del paciente; NANDA clasifica los diagnósticos y NIC las intervenciones.",
+            "ex": "Ejemplo: \"integridad tisular\" es un resultado NOC que se espera tras curar una herida.",
+            "extra": {
+              "q": "¿Un mismo diagnóstico NANDA puede tener varios resultados NOC?",
+              "opts": [
+                "Sí, según lo que se quiera lograr con ese paciente",
+                "No, solo uno",
+                "Solo en niños",
+                "Nunca"
+              ],
+              "a": 0,
+              "why": "Un diagnóstico puede tener varios resultados esperados: por ejemplo, en \"dolor agudo\" se pueden buscar alivio del dolor y mejor descanso."
+            }
+          },
+          {
+            "type": "mc",
+            "q": "¿Cuál de estos es un ejemplo de intervención NIC?",
+            "opts": [
+              "Manejo de la herida",
+              "Dolor agudo",
+              "Riesgo de caídas",
+              "Conocimiento deficiente"
+            ],
+            "a": 0,
+            "why": "NIC clasifica lo que HACE la enfermera (intervenciones); \"dolor agudo\", \"riesgo de caídas\" y \"conocimiento deficiente\" son diagnósticos NANDA.",
+            "ex": "Ejemplo: \"cuidados de la sonda vesical\" también es una intervención NIC.",
+            "extra": {
+              "q": "¿Qué taxonomía clasifica lo que la enfermera HACE?",
+              "opts": [
+                "NIC",
+                "NANDA",
+                "NOC",
+                "Ninguna"
+              ],
+              "a": 0,
+              "why": "NIC (Nursing Interventions Classification) clasifica las intervenciones de enfermería, es decir, lo que la enfermera hace por el paciente."
+            }
           }
         ]
       }
@@ -2193,6 +2487,30 @@ window.NURSING_2 = [
               "a": 1,
               "why": "La cirugía segura incluye la lista de verificación y el marcado del sitio quirúrgico, para evitar operar al paciente o al sitio equivocado."
             }
+          },
+          {
+            "type": "mc",
+            "q": "¿Qué se debe hacer antes de administrar sangre o hemoderivados?",
+            "opts": [
+              "Verificar la identidad del paciente y la compatibilidad con dos personas",
+              "Administrarla rápido para no perder tiempo",
+              "No verificar nada si el paciente ya está canalizado",
+              "Darlos solo por la noche"
+            ],
+            "a": 0,
+            "why": "Un error de identidad al transfundir puede ser mortal; se verifica en la cabecera del paciente, con dos personas, el nombre, el grupo sanguíneo y la unidad.",
+            "ex": "Ejemplo: dos enfermeras comprueban juntas la pulsera del paciente y la etiqueta de la unidad de sangre.",
+            "extra": {
+              "q": "Si la pulsera de identificación está dañada, ¿qué se debe hacer?",
+              "opts": [
+                "Reemplazarla antes de administrar cualquier medicamento",
+                "Seguir como si nada",
+                "Quitarla",
+                "Escribir el nombre en la mano"
+              ],
+              "a": 0,
+              "why": "Sin una identificación confiable no se puede asegurar que el medicamento es para ese paciente: la pulsera se reemplaza antes de administrar nada."
+            }
           }
         ]
       },
@@ -2384,6 +2702,30 @@ window.NURSING_2 = [
               ],
               "a": 1,
               "why": "La prioridad es siempre el paciente: valorar el daño, avisar al médico y aplicar las medidas necesarias."
+            }
+          },
+          {
+            "type": "mc",
+            "q": "¿Qué es un cuasi-fallo (near miss)?",
+            "opts": [
+              "Un error que estuvo a punto de ocurrir pero se detectó a tiempo",
+              "Un evento adverso grave",
+              "Un error sin importancia",
+              "Una queja del paciente"
+            ],
+            "a": 0,
+            "why": "Un cuasi-fallo es un error que casi ocurre pero se detectó antes de dañar al paciente; notificarlo permite corregir el sistema antes de que alguien se dañe.",
+            "ex": "Ejemplo: detectar que la dosis preparada era el doble antes de administrarla y notificarlo.",
+            "extra": {
+              "q": "¿Notificar un cuasi-fallo ayuda a prevenir errores?",
+              "opts": [
+                "Sí, permite corregir el sistema antes de que el error le ocurra a otro paciente",
+                "No, solo sirve para culpar a alguien",
+                "No, porque no pasó nada",
+                "Solo si hubo daño"
+              ],
+              "a": 0,
+              "why": "Los cuasi-fallos son la mejor oportunidad de aprender: muestran el fallo del sistema sin que nadie haya sufrido daño."
             }
           }
         ]
@@ -2586,6 +2928,24 @@ window.NURSING_2 = [
               "a": 1,
               "why": "Comprobar el flujo y la ausencia de dolor e hinchazón confirma que el catéter está en la vena y no en el tejido."
             }
+          },
+          {
+            "type": "tf",
+            "q": "Antes de puncionar una vena, se debe valorar el brazo, elegir la vena más adecuada y limpiar la zona con antiséptico, dejando que seque.",
+            "a": true,
+            "why": "La limpieza con antiséptico reduce el riesgo de infección y el antiséptico debe secar para actuar; volver a palpar la vena después de limpiar la contamina de nuevo.",
+            "ex": "Ejemplo: limpiar del centro hacia afuera, esperar a que seque y no volver a tocar la zona.",
+            "extra": {
+              "q": "¿Qué signo indica infiltración de una venoclisis?",
+              "opts": [
+                "Hinchazón y piel fría alrededor del catéter",
+                "Piel caliente y roja",
+                "Dolor de cabeza",
+                "Náuseas"
+              ],
+              "a": 0,
+              "why": "Si el líquido se sale de la vena, la zona se hincha, se pone fría y pálida: es infiltración y hay que retirar el catéter y avisar."
+            }
           }
         ]
       },
@@ -2777,6 +3137,30 @@ window.NURSING_2 = [
               ],
               "a": 1,
               "why": "Tras la retirada se valora la micción espontánea, el volumen, el esfuerzo y la retención, porque la vejiga puede tardar en recuperar su tono."
+            }
+          },
+          {
+            "type": "mc",
+            "q": "¿Por qué se fija la sonda vesical al muslo del paciente?",
+            "opts": [
+              "Para evitar tirones y traumatismo de la uretra",
+              "Para que se vea bonita",
+              "Para que drene más rápido",
+              "Para medir la orina"
+            ],
+            "a": 0,
+            "why": "Si la sonda se mueve o se jala, puede lesionar la uretra y hasta salirse; fijarla al muslo con holgura evita los tirones.",
+            "ex": "Ejemplo: fijar con cinta o dispositivo, dejando un poco de holgura para que el paciente se mueva sin jalarla.",
+            "extra": {
+              "q": "¿La sonda vesical se coloca siempre que el paciente no puede ir al baño?",
+              "opts": [
+                "No, solo cuando hay una indicación clara, porque cada día con sonda aumenta el riesgo de infección",
+                "Sí, siempre",
+                "Solo por la noche",
+                "Solo en adultos mayores"
+              ],
+              "a": 0,
+              "why": "La sonda se coloca solo con indicación clara y se retira lo antes posible: cada día con sonda aumenta el riesgo de infección urinaria."
             }
           }
         ]

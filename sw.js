@@ -1,4 +1,4 @@
-var CACHE_NAME = 'enf-eng-v3';
+var CACHE_NAME = 'enf-eng-v4-fase1';
 var PRECACHE = [
   './',
   './index.html',

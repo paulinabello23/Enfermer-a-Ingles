@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ec4899"/>
+      <stop offset="0.55" stop-color="#f472b6"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="libro" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#fce7f3"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#fondo)"/>
+  <!-- Libro abierto -->
+  <path d="M96 300 C150 268 200 268 256 296 C312 268 362 268 416 300 L416 388 C362 360 312 360 256 388 C200 360 150 360 96 388 Z" fill="url(#libro)"/>
+  <path d="M256 296 L256 388" stroke="#ec4899" stroke-width="6" stroke-linecap="round"/>
+  <path d="M128 312 C168 292 200 292 236 308" stroke="#c4b5fd" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M128 340 C168 320 200 320 236 336" stroke="#c4b5fd" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M276 308 C312 292 344 292 384 312" stroke="#c4b5fd" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M276 336 C312 320 344 320 384 340" stroke="#c4b5fd" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <!-- Corazón -->
+  <path d="M256 236 C228 206 182 206 182 160 C182 132 204 116 226 116 C240 116 250 124 256 134 C262 124 272 116 286 116 C308 116 330 132 330 160 C330 206 284 206 256 236 Z" fill="#ffffff" stroke="#ec4899" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Cruz de enfermería dentro del corazón -->
+  <rect x="248" y="140" width="16" height="44" rx="4" fill="#ec4899"/>
+  <rect x="234" y="154" width="44" height="16" rx="4" fill="#ec4899"/>
+</svg>

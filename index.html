@@ -1,0 +1,1677 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#ec4899">
+<meta name="description" content="Enfermería + English: estudia enfermería e inglés sin internet, con lecciones, cuestionarios, tarjetas y retroalimentación de Yoe.">
+<title>Enfermería + English</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --rosa: #ec4899; --rosa-claro: #f472b6; --rosa-suave: #fce7f3;
+  --lila: #a78bfa; --lila-claro: #c4b5fd; --lila-suave: #ede9fe;
+  --texto: #3b2a3d; --texto-suave: #7a5c7e; --blanco: #ffffff;
+  --fondo: #fdf4f8; --verde: #16a34a; --verde-suave: #dcfce7;
+  --rojo: #dc2626; --rojo-suave: #fee2e2; --amarillo: #d97706; --amarillo-suave: #fef3c7;
+  --sombra: 0 4px 16px rgba(236,72,153,.14);
+}
+html { -webkit-text-size-adjust: 100%; }
+body {
+  font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  background: var(--fondo); color: var(--texto); line-height: 1.55;
+  min-height: 100vh;
+}
+.app { max-width: 480px; margin: 0 auto; min-height: 100vh; background: var(--fondo);
+  padding-bottom: 92px; position: relative; }
+header.app-header {
+  background: linear-gradient(135deg, var(--rosa) 0%, var(--lila) 100%);
+  color: #fff; padding: 22px 18px 18px; border-radius: 0 0 26px 26px;
+  box-shadow: var(--sombra); position: sticky; top: 0; z-index: 20;
+}
+header.app-header h1 { font-size: 1.45rem; letter-spacing: .2px; }
+header.app-header p { font-size: .88rem; opacity: .95; margin-top: 2px; }
+.screen { display: none; padding: 16px 14px; animation: fade .25s ease; }
+.screen.active { display: block; }
+@keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+h2 { font-size: 1.25rem; color: var(--rosa); margin: 6px 2px 12px; }
+h3 { font-size: 1.05rem; color: #6d28d9; margin: 14px 0 6px; }
+p { margin: 6px 0; }
+ul { margin: 6px 0 6px 20px; }
+li { margin: 4px 0; }
+.card {
+  background: var(--blanco); border-radius: 18px; padding: 16px; margin: 10px 0;
+  box-shadow: var(--sombra); border: 1px solid #fbcfe8;
+}
+.card h3 { margin-top: 0; }
+.card .tag {
+  display: inline-block; font-size: .72rem; font-weight: 700; color: #fff;
+  background: var(--lila); border-radius: 999px; padding: 3px 10px; margin-bottom: 6px;
+}
+.card .tag.rosa { background: var(--rosa); }
+.card .tag.verde { background: var(--verde); }
+.btn {
+  display: block; width: 100%; border: none; border-radius: 14px;
+  padding: 14px 16px; font-size: 1rem; font-weight: 700; cursor: pointer;
+  background: linear-gradient(135deg, var(--rosa), var(--rosa-claro)); color: #fff;
+  margin: 10px 0; box-shadow: var(--sombra); text-align: center;
+}
+.btn.lila { background: linear-gradient(135deg, var(--lila), var(--lila-claro)); }
+.btn.blanco { background: #fff; color: var(--rosa); border: 2px solid var(--rosa-claro); box-shadow: none; }
+.btn.verde { background: linear-gradient(135deg, #22c55e, #16a34a); }
+.btn.gris { background: #f3e8f5; color: var(--texto); box-shadow: none; }
+.btn:active { transform: scale(.98); }
+.btn:disabled { opacity: .55; }
+.btn-small { width: auto; display: inline-block; padding: 10px 16px; font-size: .92rem; margin: 6px 4px 6px 0; }
+.back-btn { background: none; border: none; color: var(--rosa); font-size: .95rem; font-weight: 700;
+  cursor: pointer; padding: 6px 0; margin-bottom: 4px; }
+.opt-btn {
+  display: block; width: 100%; text-align: left; background: #fff; color: var(--texto);
+  border: 2px solid #e9d5ff; border-radius: 14px; padding: 13px 14px; font-size: .98rem;
+  margin: 8px 0; cursor: pointer;
+}
+.opt-btn:active { transform: scale(.99); }
+.opt-btn.correcta { border-color: var(--verde); background: var(--verde-suave); }
+.opt-btn.incorrecta { border-color: var(--rojo); background: var(--rojo-suave); }
+.opt-btn:disabled { cursor: default; }
+.yoe {
+  background: linear-gradient(135deg, var(--lila-suave), var(--rosa-suave));
+  border: 2px solid var(--lila-claro); border-radius: 18px; padding: 16px; margin: 14px 0;
+}
+.yoe h3 { color: #6d28d9; margin-top: 0; }
+.yoe .resultado { font-size: 1.15rem; font-weight: 800; margin-bottom: 8px; }
+.yoe .resultado.ok { color: var(--verde); }
+.yoe .resultado.no { color: var(--rojo); }
+.yoe .resultado.ambigua { color: var(--amarillo); }
+.yoe p { margin: 8px 0; }
+.yoe .etiqueta { font-weight: 800; color: #6d28d9; }
+input[type="text"], textarea {
+  width: 100%; border: 2px solid var(--lila-claro); border-radius: 14px; padding: 13px 14px;
+  font-size: 1rem; font-family: inherit; margin: 8px 0; background: #fff; color: var(--texto);
+}
+input[type="text"]:focus, textarea:focus { outline: none; border-color: var(--rosa); }
+.flashcard {
+  background: linear-gradient(135deg, #fff, var(--rosa-suave));
+  border: 2px solid var(--rosa-claro); border-radius: 22px; min-height: 240px;
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  padding: 26px 20px; font-size: 1.25rem; font-weight: 700; cursor: pointer;
+  box-shadow: var(--sombra); margin: 12px 0; user-select: none;
+}
+.flashcard .lado { font-size: .8rem; color: var(--texto-suave); display: block; margin-bottom: 10px; font-weight: 600; }
+.flashcard.volteada { background: linear-gradient(135deg, #fff, var(--lila-suave)); border-color: var(--lila); }
+.barra-fondo { background: #f3e8f5; border-radius: 999px; height: 14px; overflow: hidden; margin: 6px 0 12px; }
+.barra-relleno { height: 100%; background: linear-gradient(90deg, var(--rosa), var(--lila)); border-radius: 999px; transition: width .4s ease; }
+.progreso-num { font-size: .9rem; color: var(--texto-suave); }
+.chip { display: inline-block; background: var(--lila-suave); color: #6d28d9; border-radius: 999px;
+  padding: 4px 12px; font-size: .8rem; font-weight: 700; margin: 3px 4px 3px 0; }
+.lista-temas .item {
+  display: flex; align-items: center; gap: 12px; background: #fff; border: 1px solid #fbcfe8;
+  border-radius: 16px; padding: 14px; margin: 8px 0; cursor: pointer; box-shadow: var(--sombra);
+}
+.lista-temas .item .icono { font-size: 1.7rem; }
+.lista-temas .item .titulo { font-weight: 800; font-size: 1rem; }
+.lista-temas .item .desc { font-size: .85rem; color: var(--texto-suave); }
+.lista-temas .item .check { margin-left: auto; font-size: 1.2rem; color: var(--verde); }
+nav.bottom-nav {
+  position: fixed; bottom: 0; left: 50%; transform: translateX(-50%);
+  width: 100%; max-width: 480px; background: #fff; border-top: 2px solid #fbcfe8;
+  display: flex; justify-content: space-around; padding: 8px 4px calc(8px + env(safe-area-inset-bottom));
+  z-index: 30;
+}
+nav.bottom-nav button {
+  background: none; border: none; font-size: .78rem; font-weight: 700; color: var(--texto-suave);
+  cursor: pointer; padding: 6px 8px; border-radius: 12px; flex: 1;
+}
+nav.bottom-nav button .ico { display: block; font-size: 1.35rem; }
+nav.bottom-nav button.active { color: var(--rosa); background: var(--rosa-suave); }
+.nota { font-size: .85rem; color: var(--texto-suave); background: #fff; border-radius: 12px; padding: 10px 12px; margin: 10px 0; }
+.quiz-progreso { font-size: .9rem; font-weight: 700; color: var(--texto-suave); margin: 4px 2px 10px; }
+.pregunta { font-size: 1.1rem; font-weight: 800; margin: 8px 0 12px; }
+.ingles-ejemplo { background: var(--lila-suave); border-left: 4px solid var(--lila); border-radius: 8px; padding: 10px 12px; margin: 8px 0; font-style: italic; }
+.tabla { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: .92rem; }
+.tabla th, .tabla td { border: 1px solid #e9d5ff; padding: 8px; text-align: left; }
+.tabla th { background: var(--lila-suave); color: #6d28d9; }
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="app-header">
+    <h1>💗 Enfermería + English</h1>
+    <p>Estudia enfermería e inglés, sin internet, a tu ritmo.</p>
+  </header>
+
+  <main>
+    <!-- INICIO -->
+    <section class="screen active" id="screen-home">
+      <h2>Hola, Pauli 💗</h2>
+      <div class="card">
+        <p>Tu progreso general</p>
+        <div class="barra-fondo"><div class="barra-relleno" id="home-barra" style="width:0%"></div></div>
+        <p class="progreso-num" id="home-progreso-texto">0 de 20 lecciones completadas</p>
+      </div>
+      <div class="card">
+        <span class="tag rosa">ENFERMERÍA</span>
+        <h3>🩺 Enfermería</h3>
+        <p>8 temas: PAE, signos vitales, higiene de manos, seguridad del paciente, medicamentos, heridas, oxigenación y lesiones por presión.</p>
+        <button class="btn" onclick="go('nursing')">Entrar a Enfermería</button>
+      </div>
+      <div class="card">
+        <span class="tag">INGLÉS</span>
+        <h3>📚 Inglés A1 – C1</h3>
+        <p>Curso completo con gramática, vocabulario, lecturas, conversaciones y ejercicios con retroalimentación de Yoe.</p>
+        <button class="btn lila" onclick="go('english')">Entrar a Inglés</button>
+      </div>
+      <div class="card">
+        <span class="tag verde">INGLÉS MÉDICO</span>
+        <h3>🏥 Inglés médico</h3>
+        <p>Vocabulario del cuerpo y los síntomas, y frases para entrevistar a un paciente en inglés.</p>
+        <button class="btn verde" onclick="go('medical')">Entrar a Inglés médico</button>
+      </div>
+      <div class="card">
+        <h3>🗂️ Tarjetas de memoria</h3>
+        <p>Repaso rápido con tarjetas: toca la tarjeta para voltearla y di si ya la sabes o si necesitas repasarla.</p>
+        <button class="btn blanco" onclick="go('decks')">Ver mis mazos de tarjetas</button>
+      </div>
+      <div class="nota">💡 Todo funciona sin internet después de la primera carga. Tu avance se guarda en este teléfono.</div>
+    </section>
+
+    <!-- ENFERMERÍA: LISTA -->
+    <section class="screen" id="screen-nursing">
+      <button class="back-btn" onclick="go('home')">← Inicio</button>
+      <h2>🩺 Enfermería</h2>
+      <p>Elige un tema, lee la lección, haz el cuestionario y repasa con tarjetas.</p>
+      <div class="lista-temas" id="nursing-list"></div>
+    </section>
+
+    <!-- INGLÉS: NIVELES -->
+    <section class="screen" id="screen-english">
+      <button class="back-btn" onclick="go('home')">← Inicio</button>
+      <h2>📚 Inglés</h2>
+      <p>Curso completo de A1 a C1. Cada lección tiene explicación en español, contenido en inglés y cuestionario con Yoe.</p>
+      <div id="english-list"></div>
+      <div class="card">
+        <span class="tag verde">INGLÉS MÉDICO</span>
+        <h3>🏥 Inglés médico</h3>
+        <p>Vocabulario médico y frases para entrevistar a un paciente.</p>
+        <button class="btn verde" onclick="go('medical')">Entrar a Inglés médico</button>
+      </div>
+    </section>
+
+    <!-- INGLÉS MÉDICO: LISTA -->
+    <section class="screen" id="screen-medical">
+      <button class="back-btn" onclick="go('home')">← Inicio</button>
+      <h2>🏥 Inglés médico</h2>
+      <p>Inglés para enfermería: el cuerpo, los síntomas y la entrevista al paciente.</p>
+      <div class="lista-temas" id="medical-list"></div>
+    </section>
+
+    <!-- LECCIÓN -->
+    <section class="screen" id="screen-lesson">
+      <button class="back-btn" onclick="volver()">← Volver</button>
+      <div id="lesson-content"></div>
+    </section>
+
+    <!-- CUESTIONARIO -->
+    <section class="screen" id="screen-quiz">
+      <button class="back-btn" onclick="salirQuiz()">← Salir del cuestionario</button>
+      <div id="quiz-content"></div>
+    </section>
+
+    <!-- MAZOS DE TARJETAS -->
+    <section class="screen" id="screen-decks">
+      <button class="back-btn" onclick="go('home')">← Inicio</button>
+      <h2>🗂️ Tarjetas de memoria</h2>
+      <p>Elige un mazo y repasa. Toca la tarjeta para ver la respuesta.</p>
+      <div class="lista-temas" id="decks-list"></div>
+    </section>
+
+    <!-- TARJETAS -->
+    <section class="screen" id="screen-cards">
+      <button class="back-btn" onclick="go('decks')">← Mis mazos</button>
+      <div id="cards-content"></div>
+    </section>
+
+    <!-- PROGRESO -->
+    <section class="screen" id="screen-progress">
+      <h2>📈 Mi progreso</h2>
+      <div id="progress-content"></div>
+      <button class="btn gris" onclick="reiniciarProgreso()">Borrar todo mi progreso</button>
+      <div class="nota">Tu avance se guarda solo en este teléfono. Si borras los datos de la app, el progreso se pierde.</div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav">
+    <button id="nav-home" class="active" onclick="go('home')"><span class="ico">🏠</span>Inicio</button>
+    <button id="nav-nursing" onclick="go('nursing')"><span class="ico">🩺</span>Enfermería</button>
+    <button id="nav-english" onclick="go('english')"><span class="ico">📚</span>Inglés</button>
+    <button id="nav-progress" onclick="go('progress')"><span class="ico">📈</span>Progreso</button>
+  </nav>
+</div>
+
+<script>
+"use strict";
+/* ============================================================
+   Enfermería + English — datos y lógica de la app
+   Todo el contenido está en este archivo para funcionar offline.
+   ============================================================ */
+
+var PROGRESS_KEY = "enfermeria-english-progress-v1";
+var progress = { lessons: {}, quizzes: {}, cards: {} };
+
+function cargarProgreso() {
+  try {
+    var raw = localStorage.getItem(PROGRESS_KEY);
+    if (raw) {
+      var p = JSON.parse(raw);
+      if (p && typeof p === "object") {
+        progress.lessons = p.lessons || {};
+        progress.quizzes = p.quizzes || {};
+        progress.cards = p.cards || {};
+      }
+    }
+  } catch (e) { progress = { lessons: {}, quizzes: {}, cards: {} }; }
+}
+function guardarProgreso() {
+  try { localStorage.setItem(PROGRESS_KEY, JSON.stringify(progress)); } catch (e) {}
+}
+function reiniciarProgreso() {
+  if (confirm("¿Seguro que quieres borrar todo tu progreso? Esta acción no se puede deshacer.")) {
+    progress = { lessons: {}, quizzes: {}, cards: {} };
+    guardarProgreso();
+    renderHome(); renderProgress();
+    alert("Progreso borrado. ¡A empezar de nuevo! 💗");
+  }
+}
+cargarProgreso();
+
+/* ---------------- DATOS: ENFERMERÍA ---------------- */
+var NURSING = [
+{
+  id: "pae", icon: "📋", title: "Proceso de Atención de Enfermería (PAE)",
+  desc: "Las 5 etapas del cuidado: valorar, diagnosticar, planificar, ejecutar y evaluar.",
+  blocks: [
+    { h: "¿Qué es el PAE?", p: ["El Proceso de Atención de Enfermería (PAE) es un método sistemático y organizado para brindar cuidados de enfermería centrados en la persona. Es la base científica del trabajo de enfermería: nos ayuda a pensar, decidir y actuar con orden, y a registrar todo lo que hacemos.", "El PAE tiene 5 etapas que se siguen en orden, pero que se revisan continuamente: valoración, diagnóstico, planificación, ejecución y evaluación."] },
+    { h: "1. Valoración", p: ["Es la recogida de datos sobre la persona: entrevista, exploración física, signos vitales, historia clínica y observación.", "Se recogen datos subjetivos (lo que dice el paciente: dolor, náuseas, miedo) y datos objetivos (lo que medimos u observamos: temperatura, presión arterial, color de la piel)."], list: ["Entrevista: preguntar por síntomas, antecedentes y hábitos.", "Exploración física: inspección, palpación, percusión y auscultación.", "Revisión de la historia clínica y de los resultados de laboratorio."] },
+    { h: "2. Diagnóstico de enfermería", p: ["Es el juicio clínico sobre la respuesta de la persona a su problema de salud. No es un diagnóstico médico: el diagnóstico de enfermería describe problemas que la enfermera puede tratar de forma independiente.", "Se formula con la taxonomía NANDA, por ejemplo: \"Dolor agudo relacionado con incisión quirúrgica, manifestado por queja verbal de dolor 8/10\"."], list: ["Formato PES: Problema + Etiología (relacionado con) + Síntomas (manifestado por).", "Ejemplo: Deterioro de la integridad cutánea relacionado con inmovilidad, manifestado por úlcera por presión en sacro."] },
+    { h: "3. Planificación", p: ["Se establecen los objetivos (resultados esperados, NOC) y las intervenciones (NIC) para lograrlos. Los objetivos deben ser claros, medibles y con un tiempo definido.", "Ejemplo de objetivo: \"El paciente referirá dolor menor o igual a 3/10 en 1 hora\". Ejemplo de intervención: \"Administrar analgésico prescrito y valorar el dolor 30 minutos después\"."] },
+    { h: "4. Ejecución y 5. Evaluación", p: ["Ejecución: llevar a cabo las intervenciones planificadas, siempre con técnica correcta y registrando lo realizado.", "Evaluación: comparar el resultado obtenido con el objetivo. Si el objetivo se logró, se cierra el plan; si no, se revisa el plan y se ajustan las intervenciones. El PAE es un ciclo: la evaluación puede llevar a una nueva valoración."] },
+    { h: "Ejemplo clínico completo", p: ["Paciente de 70 años, operado de cadera, con dolor 8/10 y fiebre de 38.5 °C.", "Valoración: dolor, fiebre, herida quirúrgica enrojecida. Diagnóstico: Dolor agudo relacionado con trauma quirúrgico; Riesgo de infección relacionado con herida quirúrgica.", "Planificación: objetivo: dolor ≤ 3/10 en 1 hora; sin signos de infección en 48 h. Ejecución: analgésico prescrito, curación de herida con técnica estéril, control de temperatura. Evaluación: a la hora el dolor es 2/10 y la temperatura 37.2 °C: objetivos logrados."] }
+  ],
+  quiz: [
+    { q: "¿Cuántas etapas tiene el Proceso de Atención de Enfermería (PAE) y cuál es su orden correcto?",
+      opts: ["4 etapas: valorar, diagnosticar, tratar y dar de alta", "5 etapas: valoración, diagnóstico, planificación, ejecución y evaluación", "3 etapas: valorar, curar y evaluar", "6 etapas: valoración, diagnóstico, planificación, ejecución, evaluación y alta"],
+      a: 1, why: "El PAE tiene exactamente 5 etapas en este orden: valoración, diagnóstico, planificación, ejecución y evaluación. La evaluación puede llevar a una nueva valoración, porque es un ciclo.",
+      ex: "Ejemplo: primero valoras (mides signos vitales), luego diagnosticas (dolor agudo), planificas (objetivo: dolor ≤ 3/10), ejecutas (das el analgésico) y evalúas (vuelves a preguntar el dolor).",
+      extra: { q: "¿Qué etapa del PAE corresponde a medir los signos vitales y entrevistar al paciente?", opts: ["Diagnóstico", "Valoración", "Evaluación", "Planificación"], a: 1, why: "Medir signos vitales y entrevistar es recoger datos, y eso es la valoración, la primera etapa del PAE." } },
+    { q: "Un diagnóstico de enfermería se formula con el formato PES. ¿Qué significa la letra E?",
+      opts: ["Enfermedad del paciente", "Etiología: la causa o factor relacionado", "Evaluación del plan", "Efecto del tratamiento"],
+      a: 1, why: "PES significa Problema + Etiología (relacionado con) + Síntomas (manifestado por). La E es la etiología, es decir, la causa o factor que origina el problema.",
+      ex: "Ejemplo: \"Dolor agudo (P) relacionado con incisión quirúrgica (E), manifestado por queja de dolor 8/10 (S)\".",
+      extra: { q: "¿Cuál de estos es un diagnóstico de enfermería y NO un diagnóstico médico?", opts: ["Diabetes mellitus", "Deterioro de la integridad cutánea", "Neumonía", "Hipertensión arterial"], a: 1, why: "El deterioro de la integridad cutánea es una respuesta humana que la enfermera puede tratar. Diabetes, neumonía e hipertensión son diagnósticos médicos." } },
+    { q: "¿Cuál es un objetivo bien formulado en el PAE?",
+      opts: ["Que el paciente se sienta mejor", "El paciente referirá dolor menor o igual a 3/10 en 1 hora", "Dar el medicamento a tiempo", "Que la familia esté tranquila"],
+      a: 1, why: "Un buen objetivo es claro, medible y con tiempo: quién, qué logrará, cuánto y en cuánto tiempo. \"El paciente referirá dolor ≤ 3/10 en 1 hora\" cumple todo eso.",
+      ex: "Otro ejemplo: \"El paciente caminará 10 metros con ayuda en 24 horas\". Es medible y tiene tiempo.",
+      extra: { q: "¿Qué le falta a este objetivo: \"El paciente mejorará su respiración\"?", opts: ["Nada, está completo", "Ser medible y tener un tiempo definido", "Ser escrito en inglés", "Ser aprobado por el médico"], a: 1, why: "\"Mejorará su respiración\" no dice cuánto ni en cuánto tiempo, así que no se puede evaluar. Un objetivo debe ser medible y con tiempo." } },
+    { q: "Durante la ejecución del plan de cuidados, ¿qué debe hacer siempre la enfermera?",
+      opts: ["Esperar a que el médico lo haga todo", "Realizar las intervenciones con técnica correcta y registrar lo realizado", "Aplicar solo lo que el paciente pida", "No registrar nada para ahorrar tiempo"],
+      a: 1, why: "En la ejecución se realizan las intervenciones planificadas con la técnica correcta y se registra todo: qué se hizo, a qué hora y cómo respondió el paciente. El registro es parte del cuidado y es un documento legal.",
+      ex: "Ejemplo de registro: \"10:00 h: paracetamol 1 g vía oral administrado. Dolor previo 8/10; a las 10:30 h, dolor 3/10\".",
+      extra: { q: "Si al evaluar, el objetivo NO se logró, ¿qué se debe hacer?", opts: ["Borrar el plan y empezar de cero sin registrar", "Revisar el plan y ajustar las intervenciones", "Decir que el paciente no cooperó", "Esperar a que el problema se resuelva solo"], a: 1, why: "Si el objetivo no se logró, se revisa el plan: se revalora al paciente, se cambia la intervención o el tiempo, y se registra el cambio. El PAE es un ciclo." } },
+    { q: "Escribe las 5 etapas del PAE en orden, separadas por comas.",
+      type: "write", accepted: ["valoración, diagnóstico, planificación, ejecución, evaluación", "valoracion, diagnostico, planificacion, ejecucion, evaluacion", "valoración, diagnostico, planificación, ejecución, evaluación"],
+      keywords: ["valoración", "diagnóstico", "planificación", "ejecución", "evaluación"],
+      correct: "Valoración, diagnóstico, planificación, ejecución, evaluación.",
+      why: "Las 5 etapas del PAE, en orden, son: valoración, diagnóstico, planificación, ejecución y evaluación.",
+      ex: "Un truco para recordarlas: V-D-P-E-E: Valoro, Diagnostico, Planifico, Ejecuto y Evalúo.",
+      extra: { q: "¿Qué etapa del PAE es un ciclo que puede volver a empezar?", opts: ["Solo la valoración", "La evaluación, porque puede llevar a una nueva valoración", "Solo la ejecución", "Ninguna, el PAE es lineal"], a: 1, why: "La evaluación compara el resultado con el objetivo y, si hace falta, lleva a una nueva valoración. Por eso el PAE es un ciclo continuo." } }
+  ],
+  cards: [
+    { f: "¿Qué es el PAE?", b: "Proceso de Atención de Enfermería: método sistemático de 5 etapas para brindar cuidados centrados en la persona." },
+    { f: "¿Cuáles son las 5 etapas del PAE en orden?", b: "Valoración, diagnóstico, planificación, ejecución y evaluación." },
+    { f: "¿Qué datos se recogen en la valoración?", b: "Datos subjetivos (lo que dice el paciente) y objetivos (lo que se mide u observa)." },
+    { f: "¿Qué significa el formato PES?", b: "Problema + Etiología (relacionado con) + Síntomas (manifestado por)." },
+    { f: "¿Qué es un diagnóstico de enfermería?", b: "Juicio clínico sobre la respuesta de la persona a su problema de salud, que la enfermera puede tratar." },
+    { f: "¿Cómo debe ser un objetivo del plan de cuidados?", b: "Claro, medible y con un tiempo definido." },
+    { f: "¿Qué se hace en la ejecución?", b: "Realizar las intervenciones planificadas con técnica correcta y registrar todo lo hecho." },
+    { f: "¿Qué se hace en la evaluación?", b: "Comparar el resultado obtenido con el objetivo; si no se logró, se revisa el plan." }
+  ]
+},
+{
+  id: "signos", icon: "❤️", title: "Signos vitales",
+  desc: "Frecuencia cardiaca, respiratoria, presión arterial, temperatura y SpO2: valores normales y técnica.",
+  blocks: [
+    { h: "¿Qué son los signos vitales?", p: ["Los signos vitales son mediciones que reflejan el funcionamiento básico del cuerpo: frecuencia cardiaca (FC), frecuencia respiratoria (FR), presión arterial (PA), temperatura (T) y saturación de oxígeno (SpO2).", "Se miden en cada valoración porque sus cambios avisan temprano de que algo anda mal. Siempre se comparan con los valores normales y con los valores previos del mismo paciente."] },
+    { h: "Frecuencia cardiaca (FC)", p: ["Es el número de latidos por minuto. Valor normal en adulto en reposo: 60 a 100 latidos por minuto.", "Se mide con el pulso radial (muñeca) durante 60 segundos, o 30 segundos y se multiplica por 2 si el ritmo es regular. También se puede escuchar directamente en el pecho con el estetoscopio.", "Taquicardia: más de 100 latidos por minuto. Bradicardia: menos de 60 latidos por minuto."], list: ["Palpa el pulso radial con las yemas de los dedos índice y medio, nunca con el pulgar.", "Valora ritmo (regular o irregular), fuerza y frecuencia."] },
+    { h: "Frecuencia respiratoria (FR)", p: ["Es el número de respiraciones por minuto. Valor normal en adulto: 12 a 20 respiraciones por minuto.", "Se mide contando las elevaciones del pecho durante 60 segundos, sin avisar al paciente, porque si sabe que lo observas puede cambiar su forma de respirar. Se puede contar justo después de tomar el pulso, sin soltar la muñeca.", "Taquipnea: más de 20 respiraciones por minuto. Bradipnea: menos de 12 respiraciones por minuto."] },
+    { h: "Presión arterial (PA)", p: ["Es la fuerza de la sangre contra las paredes de las arterias. Valor normal en adulto: menos de 120/80 mmHg.", "Se mide con esfigmomanómetro (baumanómetro) y estetoscopio, o con un aparato digital. El paciente debe estar sentado, con el brazo apoyado a la altura del corazón y sin haber fumado ni tomado café en los 30 minutos previos.", "Hipertensión: 140/90 mmHg o más de forma sostenida. Hipotensión: valores muy bajos, por ejemplo 90/60 mmHg con síntomas como mareo."], list: ["El manguito debe ser del tamaño adecuado y quedar 2-3 cm por encima del pliegue del codo.", "El primer sonido (Korotkoff) es la sistólica y la desaparición del sonido es la diastólica."] },
+    { h: "Temperatura y saturación de oxígeno (SpO2)", p: ["Temperatura normal: 36.5 a 37.5 °C. Se mide en axila, boca, oído o recto, según el termómetro. Fiebre: 38 °C o más. Hipotermia: menos de 35 °C.", "SpO2 normal: 95 a 100%. Se mide con el pulsioxímetro en un dedo. Valores menores de 90% son una alarma: hay que avisar de inmediato y valorar la oxigenación del paciente.", "Alteraciones importantes: fiebre, taquicardia, taquipnea, hipertensión o hipotensión y SpO2 baja. Ningún signo vital se interpreta solo: se valora el conjunto y el estado del paciente."] }
+  ],
+  quiz: [
+    { q: "¿Cuál es el rango normal de la frecuencia cardiaca en un adulto en reposo?",
+      opts: ["40 a 60 latidos por minuto", "60 a 100 latidos por minuto", "100 a 120 latidos por minuto", "120 a 140 latidos por minuto"],
+      a: 1, why: "La frecuencia cardiaca normal en un adulto en reposo es de 60 a 100 latidos por minuto. Menos de 60 es bradicardia y más de 100 es taquicardia.",
+      ex: "Ejemplo: un paciente con 110 latidos por minuto en reposo tiene taquicardia; hay que buscar la causa (fiebre, dolor, ansiedad, sangrado).",
+      extra: { q: "¿Cómo se llama una frecuencia cardiaca menor de 60 latidos por minuto?", opts: ["Taquicardia", "Bradicardia", "Taquipnea", "Hipertensión"], a: 1, why: "Bradicardia es una frecuencia cardiaca menor de 60 latidos por minuto. Taquicardia es lo contrario: más de 100." } },
+    { q: "¿Por qué se mide la frecuencia respiratoria sin avisar al paciente?",
+      opts: ["Porque es un secreto médico", "Porque si el paciente sabe que lo observan, puede cambiar su forma de respirar", "Porque no se necesita contar nada", "Porque solo se mide cuando duerme"],
+      a: 1, why: "La respiración es en parte voluntaria: si el paciente sabe que lo estás contando, puede respirar más lento o más rápido sin querer. Por eso se cuenta discretamente, por ejemplo, después de tomar el pulso sin soltar la muñeca.",
+      ex: "Técnica: toma el pulso radial y, sin soltar la muñeca, observa el pecho y cuenta las respiraciones durante 60 segundos.",
+      extra: { q: "¿Cuál es la frecuencia respiratoria normal en un adulto?", opts: ["8 a 12 por minuto", "12 a 20 por minuto", "20 a 30 por minuto", "30 a 40 por minuto"], a: 1, why: "La frecuencia respiratoria normal en un adulto es de 12 a 20 respiraciones por minuto." } },
+    { q: "Un paciente tiene presión arterial de 150/95 mmHg en dos mediciones. ¿Qué indica?",
+      opts: ["Presión arterial normal", "Hipotensión", "Hipertensión", "Fiebre"],
+      a: 2, why: "La presión arterial normal es menor de 120/80 mmHg. La hipertensión se define a partir de 140/90 mmHg sostenidos. 150/95 mmHg está por encima, así que es hipertensión.",
+      ex: "Ejemplo: un paciente con 150/95 mmHg necesita revaloración, control de la presión y avisar al médico; no se interpreta con una sola medición aislada.",
+      extra: { q: "¿Qué debe hacer el paciente antes de medirle la presión arterial?", opts: ["Correr 5 minutos", "Estar sentado, relajado, con el brazo apoyado", "Tomar café para despertarse", "Fumar un cigarro"], a: 1, why: "El paciente debe estar sentado, relajado, con el brazo apoyado a la altura del corazón y sin haber fumado ni tomado café 30 minutos antes." } },
+    { q: "¿Qué valor de SpO2 es una alarma que requiere avisar de inmediato?",
+      opts: ["98%", "96%", "95%", "88%"],
+      a: 3, why: "La SpO2 normal es de 95 a 100%. Un valor menor de 90% indica hipoxemia y es una alarma: hay que avisar de inmediato, valorar la respiración y la oxigenación del paciente.",
+      ex: "Ejemplo: SpO2 de 88% con dificultad para respirar = avisa al médico, coloca al paciente en posición semi-Fowler y prepara oxígeno según indicación.",
+      extra: { q: "¿Con qué aparato se mide la SpO2?", opts: ["Termómetro", "Baumanómetro", "Pulsioxímetro", "Estetoscopio"], a: 2, why: "La SpO2 se mide con el pulsioxímetro, que se coloca en un dedo y mide la saturación de oxígeno en la sangre." } },
+    { q: "Escribe el rango normal de la frecuencia cardiaca en un adulto en reposo.",
+      type: "write", accepted: ["60 a 100 latidos por minuto", "60-100 latidos por minuto", "de 60 a 100 latidos por minuto", "60 a 100 lpm", "60-100 lpm"],
+      keywords: ["60", "100"],
+      correct: "60 a 100 latidos por minuto.",
+      why: "El rango normal de la frecuencia cardiaca en un adulto en reposo es de 60 a 100 latidos por minuto.",
+      ex: "Ejemplo: 72 latidos por minuto es normal; 110 es taquicardia y 52 es bradicardia.",
+      extra: { q: "¿Qué temperatura se considera fiebre?", opts: ["37.0 °C", "37.5 °C", "38 °C o más", "36.0 °C"], a: 2, why: "Se considera fiebre una temperatura de 38 °C o más. La temperatura normal es de 36.5 a 37.5 °C." } }
+  ],
+  cards: [
+    { f: "¿Cuál es la FC normal en un adulto en reposo?", b: "60 a 100 latidos por minuto." },
+    { f: "¿Qué es la taquicardia?", b: "Frecuencia cardiaca mayor de 100 latidos por minuto." },
+    { f: "¿Qué es la bradicardia?", b: "Frecuencia cardiaca menor de 60 latidos por minuto." },
+    { f: "¿Cuál es la FR normal en un adulto?", b: "12 a 20 respiraciones por minuto." },
+    { f: "¿Cuál es la presión arterial normal?", b: "Menos de 120/80 mmHg." },
+    { f: "¿A partir de qué valor se habla de hipertensión?", b: "140/90 mmHg o más, de forma sostenida." },
+    { f: "¿Cuál es la temperatura normal?", b: "36.5 a 37.5 °C. Fiebre: 38 °C o más." },
+    { f: "¿Cuál es la SpO2 normal y cuándo es alarma?", b: "Normal: 95 a 100%. Alarma: menor de 90%." }
+  ]
+},
+{
+  id: "higiene", icon: "🧼", title: "Higiene de manos",
+  desc: "Los 5 momentos de la OMS, la técnica de los 11 pasos y cuándo usar agua y jabón o alcohol.",
+  blocks: [
+    { h: "¿Por qué es tan importante?", p: ["La higiene de manos es la medida más sencilla, barata y eficaz para prevenir las infecciones asociadas a la atención de la salud. Las manos del personal de salud son la vía más frecuente de transmisión de microorganismos entre pacientes.", "Lavarse las manos correctamente protege al paciente, a la familia y a ti misma. No es un trámite: es un cuidado de enfermería."] },
+    { h: "Los 5 momentos de la OMS", p: ["La Organización Mundial de la Salud define 5 momentos en los que siempre debes higienizarte las manos durante la atención:", "Antes de tocar al paciente, antes de realizar una tarea limpia o aséptica, después del riesgo de exposición a fluidos corporales, después de tocar al paciente y después de tocar el entorno del paciente."], list: ["1. Antes de tocar al paciente.", "2. Antes de una tarea limpia o aséptica (curación, preparar medicamentos).", "3. Después del riesgo de exposición a fluidos corporales.", "4. Después de tocar al paciente.", "5. Después de tocar el entorno del paciente (barandal, mesa, monitor)."] },
+    { h: "Técnica de los 11 pasos (agua y jabón)", p: ["El lavado con agua y jabón dura de 40 a 60 segundos y tiene 11 pasos. Cada paso frota una zona de la mano que suele quedar sin lavar, como los pulgares y las puntas de los dedos.", "Pasos: mojarse, aplicar jabón, frotar palmas, dorso de las manos, entre los dedos, dorso de los dedos, pulgares, puntas de los dedos, enjuagar, secar con toalla desechable y cerrar la llave con la toalla."] },
+    { h: "¿Agua y jabón o fricción con alcohol?", p: ["Fricción con alcohol (20 a 30 segundos): es la primera opción cuando las manos están visiblemente limpias. Es rápida y eficaz, y se puede hacer junto a la cama del paciente.", "Lavado con agua y jabón (40 a 60 segundos): obligatorio cuando las manos están visiblemente sucias, después de ir al baño, después de tocar sangre o fluidos, y cuando hay sospecha de esporas como Clostridioides difficile, porque el alcohol no elimina las esporas."], list: ["Manos limpias a la vista → alcohol gel.", "Manos sucias, sangre, fluidos o C. difficile → agua y jabón."] },
+    { h: "Errores frecuentes", p: ["Los errores más comunes son: no higienizarse las manos entre paciente y paciente, lavarse menos de 40 segundos, olvidar los pulgares y las puntas de los dedos, y usar guantes como sustituto de la higiene de manos.", "Recuerda: los guantes no sustituyen la higiene de manos. Hay que higienizar las manos antes de ponerse los guantes y después de quitárselos."] }
+  ],
+  quiz: [
+    { q: "¿Cuál es la medida más eficaz para prevenir las infecciones asociadas a la atención de la salud?",
+      opts: ["Usar guantes siempre", "La higiene de manos", "Dar antibióticos a todos los pacientes", "Ventilar la habitación"],
+      a: 1, why: "La higiene de manos es la medida más sencilla, barata y eficaz para prevenir infecciones. Las manos son la vía más frecuente de transmisión de microorganismos entre pacientes.",
+      ex: "Ejemplo: higienizarte las manos antes de tocar a cada paciente evita llevar gérmenes de un paciente a otro.",
+      extra: { q: "¿Los guantes sustituyen la higiene de manos?", opts: ["Sí, por eso se usan", "No, hay que higienizarse antes de ponérselos y después de quitárselos", "Solo si son estériles", "Solo en urgencias"], a: 1, why: "Los guantes no sustituyen la higiene de manos: siempre hay que higienizar las manos antes de ponerse los guantes y después de quitárselos." } },
+    { q: "¿Cuál de estos es uno de los 5 momentos de la OMS para la higiene de manos?",
+      opts: ["Antes de entrar al hospital", "Antes de tocar al paciente", "Después de comer", "Antes de salir del hospital"],
+      a: 1, why: "Los 5 momentos son: antes de tocar al paciente, antes de una tarea limpia o aséptica, después del riesgo de exposición a fluidos, después de tocar al paciente y después de tocar su entorno.",
+      ex: "Ejemplo: antes de tomarle los signos vitales a un paciente, higieniza tus manos: es el momento 1.",
+      extra: { q: "¿Cuándo es el momento 2 de la OMS?", opts: ["Después de tocar al paciente", "Antes de una tarea limpia o aséptica", "Después de tocar el entorno", "Antes de comer"], a: 1, why: "El momento 2 es antes de realizar una tarea limpia o aséptica, como una curación o preparar medicamentos." } },
+    { q: "¿Cuánto debe durar el lavado de manos con agua y jabón?",
+      opts: ["5 a 10 segundos", "20 a 30 segundos", "40 a 60 segundos", "2 minutos"],
+      a: 2, why: "El lavado con agua y jabón dura de 40 a 60 segundos y tiene 11 pasos. La fricción con alcohol dura de 20 a 30 segundos.",
+      ex: "Truco: cantar mentalmente \"Cumpleaños feliz\" dos veces dura aproximadamente 40 segundos.",
+      extra: { q: "¿Cuánto dura la fricción de manos con alcohol?", opts: ["40 a 60 segundos", "5 segundos", "20 a 30 segundos", "1 minuto"], a: 2, why: "La fricción con alcohol dura de 20 a 30 segundos, hasta que las manos queden secas." } },
+    { q: "¿Cuándo es OBLIGATORIO el lavado con agua y jabón en lugar de alcohol?",
+      opts: ["Cuando hay prisa", "Cuando las manos están visiblemente sucias o hay sospecha de C. difficile", "Cuando el paciente es amable", "Cuando hay alcohol disponible"],
+      a: 1, why: "El alcohol no elimina la suciedad visible ni las esporas de Clostridioides difficile. En esos casos es obligatorio lavar con agua y jabón.",
+      ex: "Ejemplo: después de atender a un paciente con diarrea por C. difficile, lávate con agua y jabón, no solo con alcohol gel.",
+      extra: { q: "¿Cuándo se prefiere la fricción con alcohol?", opts: ["Con manos visiblemente sucias", "Con manos visiblemente limpias, por su rapidez", "Después de ir al baño", "Después de tocar sangre"], a: 1, why: "Con las manos visiblemente limpias, la fricción con alcohol es la primera opción porque es rápida y eficaz." } },
+    { q: "Escribe los 5 momentos de la OMS para la higiene de manos, en orden y separados por comas.",
+      type: "write", accepted: ["antes de tocar al paciente, antes de una tarea limpia o aséptica, después del riesgo de exposición a fluidos corporales, después de tocar al paciente, después de tocar el entorno del paciente"],
+      keywords: ["antes de tocar al paciente", "tarea limpia", "fluidos", "después de tocar al paciente", "entorno"],
+      correct: "1. Antes de tocar al paciente. 2. Antes de una tarea limpia o aséptica. 3. Después del riesgo de exposición a fluidos corporales. 4. Después de tocar al paciente. 5. Después de tocar el entorno del paciente.",
+      why: "Los 5 momentos de la OMS son: antes de tocar al paciente, antes de una tarea limpia o aséptica, después del riesgo de exposición a fluidos corporales, después de tocar al paciente y después de tocar el entorno del paciente.",
+      ex: "Truco: antes, antes, después, después, después: dos 'antes' (tocar y tarea limpia) y tres 'después' (fluidos, paciente y entorno).",
+      extra: { q: "¿Qué zonas de la mano se olvidan con más frecuencia al lavarse?", opts: ["Las palmas", "Los pulgares y las puntas de los dedos", "Las muñecas", "El dorso"], a: 1, why: "Los pulgares y las puntas de los dedos son las zonas que más se olvidan; por eso la técnica de 11 pasos les dedica pasos específicos." } }
+  ],
+  cards: [
+    { f: "¿Cuál es la medida más eficaz contra las infecciones?", b: "La higiene de manos." },
+    { f: "¿Cuáles son los 5 momentos de la OMS?", b: "Antes de tocar al paciente; antes de tarea limpia/aséptica; después de exposición a fluidos; después de tocar al paciente; después de tocar su entorno." },
+    { f: "¿Cuánto dura el lavado con agua y jabón?", b: "40 a 60 segundos, 11 pasos." },
+    { f: "¿Cuánto dura la fricción con alcohol?", b: "20 a 30 segundos." },
+    { f: "¿Cuándo usar agua y jabón en lugar de alcohol?", b: "Manos visiblemente sucias, después del baño, sangre o fluidos, y sospecha de C. difficile." },
+    { f: "¿Cuándo se prefiere el alcohol gel?", b: "Cuando las manos están visiblemente limpias: es rápido y eficaz." },
+    { f: "¿Los guantes sustituyen la higiene de manos?", b: "No. Hay que higienizarse antes de ponérselos y después de quitárselos." },
+    { f: "¿Qué zonas se olvidan más al lavarse las manos?", b: "Los pulgares y las puntas de los dedos." }
+  ]
+},
+{
+  id: "seguridad", icon: "🛡️", title: "Seguridad del paciente",
+  desc: "Metas internacionales de seguridad, identificación correcta, caídas y comunicación efectiva.",
+  blocks: [
+    { h: "¿Qué es la seguridad del paciente?", p: ["La seguridad del paciente es la ausencia de daño evitable durante la atención de salud. Es una de las responsabilidades más importantes de enfermería: gran parte de los daños en los hospitales se pueden prevenir con medidas sencillas y sistemáticas.", "La Organización Mundial de la Salud y la Joint Commission definieron las Metas Internacionales de Seguridad del Paciente, que son reglas básicas que todo el personal de salud debe aplicar siempre."] },
+    { h: "Meta 1: Identificar correctamente al paciente", p: ["Antes de cualquier procedimiento, medicamento o toma de muestra, verifica la identidad del paciente con al menos dos identificadores: nombre completo y fecha de nacimiento, comparados con el brazalete y la historia clínica.", "Nunca uses el número de cama como identificador, porque los pacientes cambian de cama. Pregunta: \"¿Me dice su nombre completo y su fecha de nacimiento, por favor?\""] },
+    { h: "Meta 2: Comunicación efectiva", p: ["Muchos errores ocurren por una comunicación incompleta. Al recibir una indicación verbal o telefónica, repítela en voz alta y pide confirmación (técnica de read-back).", "En el cambio de turno, usa una comunicación estructurada como SBAR: Situación, Antecedentes (Background), Evaluación (Assessment) y Recomendación. Así no se pierde información importante del paciente."] },
+    { h: "Meta 3: Medicamentos de alto riesgo", p: ["Algunos medicamentos pueden causar daño grave si se dan mal: insulina, anticoagulantes, opioides, electrolitos concentrados como el cloruro de potasio. Se llaman medicamentos de alto riesgo.", "Medidas: doble verificación por dos enfermeras, no guardar electrolitos concentrados en las salas, etiquetar bien y nunca administrar un medicamento preparado por otra persona si no lo verificaste."] },
+    { h: "Prevención de caídas y otras metas", p: ["Valora el riesgo de caída de cada paciente (escala de Morse o de Hendrich), coloca la cama baja, con frenos y barandales, mantén el timbre al alcance, buena iluminación y ayuda para ir al baño a los pacientes de riesgo.", "Otras metas: cirugía segura (lista de verificación, marcar el sitio quirúrgico), reducir infecciones asociadas a la atención (higiene de manos, cuidado de catéteres) y prevenir lesiones por presión. Todo se registra y se comunica al equipo."] }
+  ],
+  quiz: [
+    { q: "¿Cuántos identificadores se necesitan como mínimo para identificar correctamente a un paciente?",
+      opts: ["Uno: el nombre", "Dos: por ejemplo, nombre completo y fecha de nacimiento", "Tres: nombre, cama y edad", "Ninguno, basta con ver la cara"],
+      a: 1, why: "La Meta 1 de seguridad exige al menos dos identificadores, por ejemplo nombre completo y fecha de nacimiento, verificados contra el brazalete y la historia clínica.",
+      ex: "Ejemplo: \"¿Me dice su nombre completo y su fecha de nacimiento, por favor?\" y compararlo con el brazalete.",
+      extra: { q: "¿Por qué NO se debe usar el número de cama como identificador?", opts: ["Porque es un secreto", "Porque los pacientes cambian de cama", "Porque es muy largo", "Porque no existe"], a: 1, why: "El número de cama cambia: el paciente puede ser trasladado. Por eso se usan identificadores propios de la persona, como nombre y fecha de nacimiento." } },
+    { q: "¿Qué técnica se usa para confirmar una indicación verbal o telefónica?",
+      opts: ["Anotarla en un papel y guardarla", "Read-back: repetirla en voz alta y pedir confirmación", "Ignorarla hasta que llegue escrita", "Preguntarle al paciente"],
+      a: 1, why: "La técnica de read-back consiste en repetir la indicación en voz alta y que quien la dio confirme que es correcta. Así se evitan errores por haber escuchado mal un nombre o una dosis.",
+      ex: "Ejemplo: el médico dice \"insulina 10 unidades\" por teléfono; tú repites \"insulina, 10 unidades, ¿correcto?\" y esperas su confirmación.",
+      extra: { q: "¿Qué significa SBAR en la comunicación del cambio de turno?", opts: ["Saludar, Bailar, Anotar, Repetir", "Situación, Antecedentes, Evaluación, Recomendación", "Seguridad, Bienestar, Atención, Respeto", "Síntomas, Brazos, Abdomen, Rodillas"], a: 1, why: "SBAR es una comunicación estructurada: Situación, Antecedentes (Background), Evaluación (Assessment) y Recomendación. Evita que se pierda información en el cambio de turno." } },
+    { q: "¿Cuál de estos es un medicamento de alto riesgo?",
+      opts: ["Paracetamol", "Vitamina C", "Insulina", "Suero oral"],
+      a: 2, why: "La insulina es un medicamento de alto riesgo: una dosis equivocada puede causar hipoglucemia grave. También lo son los anticoagulantes, los opioides y los electrolitos concentrados.",
+      ex: "Ejemplo: la insulina requiere doble verificación por dos enfermeras antes de administrarse.",
+      extra: { q: "¿Qué medida protege contra errores con medicamentos de alto riesgo?", opts: ["Guardarlos sin etiqueta", "Doble verificación por dos enfermeras", "Darlos más rápido", "No registrarlos"], a: 1, why: "La doble verificación por dos enfermeras independientes reduce mucho el riesgo de error con medicamentos de alto riesgo." } },
+    { q: "Un paciente adulto mayor, confundido, con riesgo de caída: ¿qué medida es correcta?",
+      opts: ["Dejar la cama alta y sin frenos", "Cama baja, con frenos, barandales y timbre al alcance", "Apagar todas las luces de noche", "Quitarle el andador para que no se tropiece"],
+      a: 1, why: "Para prevenir caídas: cama baja y con frenos, barandales arriba, timbre al alcance, buena iluminación y ayuda para ir al baño. Nunca se quita el andador a quien lo necesita.",
+      ex: "Ejemplo: valora el riesgo de caída con la escala de Morse y deja el timbre y sus lentes al alcance de la mano.",
+      extra: { q: "¿Qué escala se usa para valorar el riesgo de caídas?", opts: ["Escala de Braden", "Escala de Morse o de Hendrich", "Escala de Glasgow", "Escala de Apgar"], a: 1, why: "El riesgo de caídas se valora con la escala de Morse o la de Hendrich. La escala de Braden es para lesiones por presión y la de Glasgow para el nivel de conciencia." } },
+    { q: "Escribe dos identificadores correctos para identificar a un paciente antes de darle un medicamento.",
+      type: "write", accepted: ["nombre completo y fecha de nacimiento", "nombre y fecha de nacimiento", "nombre completo y fecha de nacimiento del paciente"],
+      keywords: ["nombre", "fecha de nacimiento"],
+      correct: "Nombre completo y fecha de nacimiento, verificados con el brazalete y la historia clínica.",
+      why: "Se necesitan al menos dos identificadores: nombre completo y fecha de nacimiento. Nunca el número de cama.",
+      ex: "Ejemplo: \"Señora María López, ¿me confirma su fecha de nacimiento?\" y comparar con el brazalete.",
+      extra: { q: "¿Qué es la lista de verificación de cirugía segura?", opts: ["Una lista de compras", "Una verificación paso a paso antes, durante y después de la cirugía", "Una lista de medicamentos", "Un horario de visitas"], a: 1, why: "La lista de verificación de cirugía segura confirma la identidad del paciente, el procedimiento, el sitio quirúrgico y el equipo antes, durante y después de la cirugía." } }
+  ],
+  cards: [
+    { f: "¿Qué es la seguridad del paciente?", b: "La ausencia de daño evitable durante la atención de salud." },
+    { f: "Meta 1: ¿cómo se identifica al paciente?", b: "Con al menos dos identificadores: nombre completo y fecha de nacimiento." },
+    { f: "¿Por qué no usar el número de cama como identificador?", b: "Porque los pacientes cambian de cama." },
+    { f: "¿Qué es la técnica read-back?", b: "Repetir en voz alta una indicación verbal o telefónica y pedir confirmación." },
+    { f: "¿Qué significa SBAR?", b: "Situación, Antecedentes, Evaluación y Recomendación." },
+    { f: "¿Cuáles son medicamentos de alto riesgo?", b: "Insulina, anticoagulantes, opioides y electrolitos concentrados." },
+    { f: "¿Qué es la doble verificación?", b: "Que dos enfermeras verifiquen de forma independiente un medicamento de alto riesgo antes de darlo." },
+    { f: "¿Cómo se previenen las caídas?", b: "Cama baja con frenos, barandales, timbre al alcance, buena luz y ayuda para ir al baño." }
+  ]
+},
+{
+  id: "medicamentos", icon: "💊", title: "Administración segura de medicamentos",
+  desc: "Los 10 correctos, vías de administración, cálculo de dosis y errores frecuentes.",
+  blocks: [
+    { h: "¿Por qué es tan delicado?", p: ["La administración de medicamentos es una de las tareas con más riesgo en enfermería: un error de dosis, de vía o de paciente puede causar daño grave. Por eso existe un método de verificación que se aplica siempre: los 10 correctos.", "Nunca administres un medicamento preparado por otra persona sin verificarlo, ni uno cuya etiqueta no puedas leer, ni uno que el paciente rechace sin antes valorar por qué."] },
+    { h: "Los 10 correctos", p: ["Antes de administrar un medicamento, verifica estos 10 puntos:", "Paciente correcto, medicamento correcto, dosis correcta, vía correcta, hora correcta, registro correcto, acción correcta (¿para qué sirve?), forma correcta, respuesta correcta (valorar el efecto) y educación correcta al paciente."], list: ["Paciente, medicamento, dosis, vía y hora correctos.", "Registro, acción, forma, respuesta y educación correctos."] },
+    { h: "Vías de administración", p: ["Vía oral (VO): por la boca; es la más común y segura. Vía sublingual: debajo de la lengua, absorción rápida.", "Vía intravenosa (IV): directo a la vena, efecto inmediato; requiere técnica estéril. Vía intramuscular (IM): en el músculo, por ejemplo el deltoides o el glúteo. Vía subcutánea (SC): bajo la piel, como la insulina.", "Otras vías: tópica (piel), oftálmica (ojos), ótica (oídos), rectal, vaginal e inhalatoria. Cada medicamento tiene su vía: nunca cambies la vía por tu cuenta."] },
+    { h: "Cálculo básico de dosis: regla de tres", p: ["La fórmula más usada es: dosis a administrar = (dosis prescrita × volumen disponible) ÷ dosis disponible. Siempre verifica las unidades.", "Ejemplo: prescritos 250 mg de un medicamento que viene en presentación de 500 mg en 5 mL. Cálculo: (250 × 5) ÷ 500 = 2.5 mL. Debes administrar 2.5 mL.", "Otro ejemplo: prescritos 1000 mg, presentación de 500 mg por tableta: 1000 ÷ 500 = 2 tabletas."] },
+    { h: "Errores frecuentes y cómo evitarlos", p: ["Errores frecuentes: confundir medicamentos con nombres parecidos, calcular mal la dosis, dar el medicamento al paciente equivocado, olvidar una dosis o duplicarla.", "Cómo evitarlos: verifica los 10 correctos, lee la etiqueta 3 veces (al tomar el medicamento, al prepararlo y antes de darlo), pregunta si tienes dudas, usa la doble verificación en medicamentos de alto riesgo y registra inmediatamente después de administrar."] }
+  ],
+  quiz: [
+    { q: "¿Cuántos 'correctos' se verifican antes de administrar un medicamento?",
+      opts: ["5 correctos", "8 correctos", "10 correctos", "12 correctos"],
+      a: 2, why: "Son los 10 correctos: paciente, medicamento, dosis, vía, hora, registro, acción, forma, respuesta y educación correctos.",
+      ex: "Ejemplo: antes de dar paracetamol, verificas que sea el paciente correcto, el medicamento correcto, la dosis correcta y la vía correcta.",
+      extra: { q: "¿Cuál de estos es uno de los 10 correctos?", opts: ["Precio correcto", "Hora correcta", "Color correcto", "Marca correcta"], a: 1, why: "La hora correcta es uno de los 10 correctos: el medicamento debe darse en el horario indicado, no antes ni después sin valorar." } },
+    { q: "¿Qué vía de administración tiene el efecto más inmediato?",
+      opts: ["Vía oral", "Vía tópica", "Vía intravenosa", "Vía rectal"],
+      a: 2, why: "La vía intravenosa va directo a la vena, por eso su efecto es inmediato. La vía oral tarda más porque el medicamento debe absorberse en el estómago e intestino.",
+      ex: "Ejemplo: en una emergencia se prefiere la vía IV porque el medicamento actúa en segundos.",
+      extra: { q: "¿Por qué vía se administra la insulina habitualmente?", opts: ["Vía oral", "Vía intravenosa", "Vía subcutánea", "Vía tópica"], a: 2, why: "La insulina se administra por vía subcutánea, en el tejido bajo la piel, porque por vía oral se destruiría en el estómago." } },
+    { q: "Prescritos: 250 mg. Presentación: 500 mg en 5 mL. ¿Cuántos mL debes administrar?",
+      opts: ["5 mL", "1 mL", "2.5 mL", "10 mL"],
+      a: 2, why: "Regla de tres: (dosis prescrita × volumen disponible) ÷ dosis disponible = (250 × 5) ÷ 500 = 1250 ÷ 500 = 2.5 mL.",
+      ex: "Siempre verifica las unidades: si lo prescrito está en mg y la presentación en mg, el cálculo sale en mL.",
+      extra: { q: "Prescritos: 1000 mg. Presentación: 500 mg por tableta. ¿Cuántas tabletas?", opts: ["1 tableta", "2 tabletas", "4 tabletas", "Media tableta"], a: 1, why: "1000 ÷ 500 = 2 tabletas. Siempre divide la dosis prescrita entre la dosis de cada tableta." } },
+    { q: "¿Cuántas veces debes leer la etiqueta del medicamento?",
+      opts: ["1 vez", "2 veces", "3 veces: al tomarlo, al prepararlo y antes de darlo", "No es necesario leerla"],
+      a: 2, why: "La etiqueta se lee 3 veces: al tomar el medicamento del almacén, al prepararlo y justo antes de administrarlo. Así se detectan errores a tiempo.",
+      ex: "Ejemplo: al leer por tercera vez notas que la dosis dice 50 mg y no 5 mg: acabas de evitar un error grave.",
+      extra: { q: "¿Qué debes hacer si no puedes leer la etiqueta de un medicamento?", opts: ["Adivinar qué es", "No administrarlo y pedir ayuda", "Darlo de todos modos", "Oler el medicamento"], a: 1, why: "Si no puedes leer la etiqueta, no lo administres. Pide ayuda a otra enfermera o al farmacéutico." } },
+    { q: "Escribe la fórmula de la regla de tres para calcular una dosis.",
+      type: "write", accepted: ["dosis a administrar = (dosis prescrita x volumen disponible) / dosis disponible", "dosis prescrita por volumen disponible entre dosis disponible", "(dosis prescrita x volumen) / dosis disponible"],
+      keywords: ["dosis prescrita", "volumen", "dosis disponible"],
+      correct: "Dosis a administrar = (dosis prescrita × volumen disponible) ÷ dosis disponible.",
+      why: "La fórmula es: dosis a administrar = (dosis prescrita × volumen disponible) ÷ dosis disponible. Siempre verifica que las unidades coincidan.",
+      ex: "Ejemplo: (250 mg × 5 mL) ÷ 500 mg = 2.5 mL.",
+      extra: { q: "¿Qué debes hacer inmediatamente después de administrar un medicamento?", opts: ["Irte a descansar", "Registrarlo de inmediato", "Esperar al siguiente turno", "Borrar la indicación"], a: 1, why: "El registro debe hacerse inmediatamente después de administrar, para que nadie duplique la dosis ni se pierda la información." } }
+  ],
+  cards: [
+    { f: "¿Cuántos son los 10 correctos?", b: "Paciente, medicamento, dosis, vía, hora, registro, acción, forma, respuesta y educación." },
+    { f: "¿Qué vía actúa más rápido?", b: "La vía intravenosa (IV), directo a la vena." },
+    { f: "¿Por qué vía se da la insulina?", b: "Vía subcutánea, bajo la piel." },
+    { f: "¿Cuál es la fórmula de la regla de tres?", b: "Dosis a administrar = (dosis prescrita × volumen) ÷ dosis disponible." },
+    { f: "Ejemplo: 250 mg prescritos, presentación 500 mg en 5 mL", b: "(250 × 5) ÷ 500 = 2.5 mL." },
+    { f: "¿Cuántas veces se lee la etiqueta?", b: "3 veces: al tomarla, al preparar y antes de administrar." },
+    { f: "¿Qué hacer si no puedes leer una etiqueta?", b: "No administrar el medicamento y pedir ayuda." },
+    { f: "¿Cuándo se registra un medicamento?", b: "Inmediatamente después de administrarlo." }
+  ]
+},
+{
+  id: "heridas", icon: "🩹", title: "Clínica de heridas",
+  desc: "Tipos de heridas, fases de cicatrización, valoración y curación.",
+  blocks: [
+    { h: "¿Qué es una herida?", p: ["Una herida es una ruptura de la integridad de la piel o de los tejidos. Puede ser causada por un corte, un golpe, una cirugía, una quemadura o por presión prolongada.", "Las heridas se clasifican por su causa (quirúrgicas, traumáticas, por presión, por quemadura), por su profundidad (superficial o profunda) y por su estado (limpia, contaminada o infectada)."] },
+    { h: "Fases de la cicatrización", p: ["La cicatrización tiene 4 fases que se solapan:", "1. Hemostasia: se detiene el sangrado con la formación del coágulo (minutos). 2. Inflamación: llegan glóbulos blancos a limpiar la herida; hay enrojecimiento, calor, dolor e hinchazón (1 a 4 días). 3. Proliferación: se forma tejido nuevo (tejido de granulación, rosado y húmedo) y se cierra la herida (5 a 20 días). 4. Maduración: el tejido se fortalece y se reorganiza; puede durar meses."] },
+    { h: "Valoración de una herida", p: ["Para valorar una herida, observa y registra: localización, tamaño (largo, ancho y profundidad en cm), bordes, lecho de la herida (color: rojo, amarillo, negro), exudado (cantidad, color y olor), piel alrededor y dolor.", "Signos de infección: aumento del dolor, enrojecimiento que se extiende, calor, hinchazón, exudado con mal olor o de color verde, y fiebre. Si hay estos signos, avisa al médico."], list: ["Tejido rojo y húmedo = granulación, buena señal.", "Tejido amarillo = esfacelo (tejido muerto blando).", "Tejido negro = escara o necrosis, tejido muerto seco."] },
+    { h: "Curación de heridas", p: ["La curación se hace con técnica limpia o estéril según el tipo de herida. Pasos generales: higiene de manos, retirar el apósito anterior, valorar la herida, limpiar del centro hacia afuera con solución salina, aplicar el tratamiento indicado y cubrir con un apósito adecuado.", "Principio clave: mantener la herida húmeda (no mojada) y protegida. Un ambiente húmedo favorece la cicatrización; una herida seca y expuesta cicatriza más lento y duele más."] },
+    { h: "Cuidados de enfermería", p: ["Cuidados: valorar la herida en cada curación, controlar el dolor antes de la curación, vigilar signos de infección, mantener una buena nutrición e hidratación (las proteínas y la vitamina C ayudan a cicatrizar), y educar al paciente para que no se rasque ni se quite el apósito.", "En pacientes con diabetes o mala circulación, las heridas cicatrizan más lento y hay que vigilarlas con más atención."] }
+  ],
+  quiz: [
+    { q: "¿Cuáles son las 4 fases de la cicatrización en orden?",
+      opts: ["Inflamación, hemostasia, maduración, proliferación", "Hemostasia, inflamación, proliferación, maduración", "Proliferación, hemostasia, inflamación, maduración", "Maduración, proliferación, inflamación, hemostasia"],
+      a: 1, why: "El orden correcto es: hemostasia (se detiene el sangrado), inflamación (limpieza), proliferación (tejido nuevo) y maduración (fortalecimiento). Las fases se solapan, no son compartimentos separados.",
+      ex: "Ejemplo: al tercer día de una herida verás inflamación (roja, caliente); a los 10 días, tejido de granulación rosado: ya está en proliferación.",
+      extra: { q: "¿En qué fase se forma el tejido de granulación rosado?", opts: ["Hemostasia", "Inflamación", "Proliferación", "Maduración"], a: 2, why: "El tejido de granulación rosado y húmedo se forma en la fase de proliferación, cuando la herida se está cerrando con tejido nuevo." } },
+    { q: "¿Qué significa un lecho de herida de color amarillo?",
+      opts: ["Tejido sano", "Tejido de granulación", "Esfacelo: tejido muerto blando", "Tejido cicatrizado"],
+      a: 2, why: "El tejido amarillo es esfacelo: tejido muerto blando que debe retirarse (desbridamiento) para que la herida cicatrice. El tejido rojo es granulación (buena señal) y el negro es necrosis o escara.",
+      ex: "Ejemplo: una herida con tejido amarillo y exudado abundante necesita limpieza y valoración médica.",
+      extra: { q: "¿Qué color indica tejido de granulación sano?", opts: ["Negro", "Amarillo", "Rojo rosado y húmedo", "Blanco"], a: 2, why: "El tejido de granulación sano es rojo rosado y húmedo: es tejido nuevo con muchos vasos sanguíneos." } },
+    { q: "¿Cuál de estos es un signo de infección de una herida?",
+      opts: ["Tejido rosado y húmedo", "Dolor que disminuye cada día", "Enrojecimiento que se extiende y exudado con mal olor", "Bordes bien definidos"],
+      a: 2, why: "Signos de infección: aumento del dolor, enrojecimiento que se extiende, calor, hinchazón, exudado con mal olor o verdoso, y fiebre. El tejido rosado y el dolor que disminuye son señales de buena cicatrización.",
+      ex: "Ejemplo: una herida quirúrgica que al tercer día está más roja, caliente y con pus debe valorarla el médico de inmediato.",
+      extra: { q: "¿Qué debes hacer si una herida tiene signos de infección?", opts: ["Esperar una semana", "Avisar al médico y registrar los signos", "Cubrirla y no volver a mirarla", "Aplicar cualquier crema"], a: 1, why: "Ante signos de infección hay que avisar al médico, registrar lo observado y seguir la indicación (cultivo, antibiótico o cambio de tratamiento)." } },
+    { q: "¿Cómo se limpia una herida durante la curación?",
+      opts: ["Del borde hacia el centro", "Del centro hacia afuera", "Con movimientos circulares al azar", "Con alcohol puro directamente"],
+      a: 1, why: "Se limpia del centro hacia afuera, para no llevar gérmenes del borde sucio hacia la herida limpia. Se usa solución salina, no alcohol puro, que daña el tejido nuevo.",
+      ex: "Ejemplo: con una gasa con solución salina, limpia desde el centro de la herida hacia afuera, sin volver a pasar la misma gasa.",
+      extra: { q: "¿Por qué se mantiene la herida húmeda (no mojada) y protegida?", opts: ["Porque se ve mejor", "Porque un ambiente húmedo favorece la cicatrización", "Porque así no duele nada", "Porque no necesita curación"], a: 1, why: "Un ambiente húmedo favorece la migración de las células que cierran la herida; una herida seca cicatriza más lento." } },
+    { q: "¿Qué nutrientes ayudan a la cicatrización de heridas?",
+      opts: ["Solo azúcar", "Proteínas y vitamina C", "Solo sal", "Grasas y alcohol"],
+      a: 1, why: "Las proteínas son el material para formar tejido nuevo y la vitamina C es necesaria para producir colágeno. Por eso la nutrición es parte del cuidado de las heridas.",
+      ex: "Ejemplo: un paciente con una herida grande necesita una dieta rica en proteínas (huevo, pollo, frijoles) y vitamina C (naranja, guayaba).",
+      extra: { q: "¿Por qué las heridas cicatrizan más lento en pacientes con diabetes?", opts: ["Porque comen mucho", "Por la mala circulación y el daño en los vasos pequeños", "Porque duermen mucho", "Porque no les duele"], a: 1, why: "La diabetes daña los vasos pequeños y reduce el flujo de sangre y oxígeno a los tejidos, por eso las heridas tardan más en cicatrizar y se infectan más fácil." } }
+  ],
+  cards: [
+    { f: "¿Cuáles son las 4 fases de la cicatrización?", b: "Hemostasia, inflamación, proliferación y maduración." },
+    { f: "¿Qué pasa en la hemostasia?", b: "Se detiene el sangrado con la formación del coágulo." },
+    { f: "¿Qué pasa en la inflamación?", b: "Llegan glóbulos blancos a limpiar la herida: hay enrojecimiento, calor, dolor e hinchazón." },
+    { f: "¿Qué es el tejido de granulación?", b: "Tejido nuevo, rojo rosado y húmedo, que se forma en la proliferación." },
+    { f: "¿Qué significa tejido amarillo en una herida?", b: "Esfacelo: tejido muerto blando que debe retirarse." },
+    { f: "¿Qué significa tejido negro en una herida?", b: "Necrosis o escara: tejido muerto seco." },
+    { f: "¿Cómo se limpia una herida?", b: "Del centro hacia afuera, con solución salina." },
+    { f: "¿Qué nutrientes ayudan a cicatrizar?", b: "Proteínas y vitamina C (para formar colágeno)." }
+  ]
+},
+{
+  id: "oxigenacion", icon: "💨", title: "Oxigenación",
+  desc: "Dispositivos de oxigenoterapia, flujos, SpO2 objetivo y signos de alarma.",
+  blocks: [
+    { h: "¿Qué es la oxigenoterapia?", p: ["La oxigenoterapia es la administración de oxígeno en concentraciones mayores que las del aire ambiente (21%) para tratar o prevenir la hipoxemia, es decir, la falta de oxígeno en la sangre.", "Se indica cuando la SpO2 está baja o el paciente tiene dificultad respiratoria. El oxígeno es un medicamento: se administra con una dosis (flujo) y un dispositivo indicados por el médico."] },
+    { h: "Cánula nasal", p: ["Es el dispositivo más usado. Son dos puntas pequeñas que se colocan en las fosas nasales, con un flujo de 1 a 6 litros por minuto, que da una concentración de oxígeno aproximada de 24% a 44%.", "Ventajas: cómoda, el paciente puede comer y hablar. Cuidados: verificar que las puntas no estén tapadas, hidratar la mucosa nasal si se reseca y vigilar la piel detrás de las orejas."] },
+    { h: "Mascarilla simple y mascarilla con reservorio", p: ["Mascarilla simple: cubre nariz y boca, flujo de 5 a 10 litros por minuto, concentración de 40% a 60%. El flujo nunca debe ser menor de 5 litros por minuto, porque el paciente volvería a respirar el aire que exhaló.", "Mascarilla con reservorio (no reinhalación): tiene una bolsa que se llena de oxígeno; flujo de 10 a 15 litros por minuto, concentración de 60% a 90%. Se usa en hipoxemia grave. La bolsa debe estar inflada antes de colocarla al paciente."] },
+    { h: "SpO2 objetivo y cuidados de enfermería", p: ["SpO2 objetivo en la mayoría de los pacientes: 94 a 98%. En pacientes con EPOC o retención de CO2, el objetivo suele ser 88 a 92%, porque demasiado oxígeno puede empeorar su respiración.", "Cuidados: valorar la respiración (frecuencia, esfuerzo, color de labios y piel), medir la SpO2 continuamente o con frecuencia, verificar el flujo y el dispositivo, mantener al paciente en posición semi-Fowler (sentado a 45°) para que respire mejor y registrar la respuesta."] },
+    { h: "Signos de alarma", p: ["Avisa de inmediato si el paciente tiene: dificultad respiratoria que aumenta, respiración muy rápida o muy lenta, labios o piel azulados (cianosis), confusión o somnolencia, SpO2 menor de 90% que no sube con oxígeno, o aleteo nasal y uso de músculos del cuello para respirar.", "Nunca subas el flujo de oxígeno por tu cuenta sin indicación, y nunca fumes ni permitas fuego cerca del oxígeno: el oxígeno favorece la combustión."] }
+  ],
+  quiz: [
+    { q: "¿Cuál es el flujo habitual de una cánula nasal?",
+      opts: ["10 a 15 litros por minuto", "1 a 6 litros por minuto", "5 a 10 litros por minuto", "20 litros por minuto"],
+      a: 1, why: "La cánula nasal se usa con un flujo de 1 a 6 litros por minuto, con una concentración aproximada de 24% a 44% de oxígeno.",
+      ex: "Ejemplo: un paciente con SpO2 de 90% puede empezar con cánula nasal a 2 litros por minuto y revalorar.",
+      extra: { q: "¿Qué concentración de oxígeno da el aire ambiente?", opts: ["100%", "50%", "21%", "10%"], a: 2, why: "El aire que respiramos normalmente tiene aproximadamente 21% de oxígeno. La oxigenoterapia aumenta esa concentración." } },
+    { q: "¿Por qué el flujo de una mascarilla simple nunca debe ser menor de 5 litros por minuto?",
+      opts: ["Porque se gasta más oxígeno", "Porque el paciente volvería a respirar el aire que exhaló (CO2)", "Porque la mascarilla se cae", "Porque hace ruido"],
+      a: 1, why: "Con menos de 5 litros por minuto, el oxígeno no lava el CO2 de la mascarilla y el paciente reinhala el aire que exhaló, lo que empeora su respiración.",
+      ex: "Ejemplo: mascarilla simple a 3 litros por minuto es un error: súbela a 5 como mínimo o cambia de dispositivo.",
+      extra: { q: "¿Qué concentración da la mascarilla simple?", opts: ["24% a 44%", "40% a 60%", "60% a 90%", "21%"], a: 1, why: "La mascarilla simple, con flujo de 5 a 10 litros por minuto, da una concentración de 40% a 60% de oxígeno." } },
+    { q: "¿En qué caso se usa la mascarilla con reservorio?",
+      opts: ["Hipoxemia leve", "Hipoxemia grave, cuando se necesita mucho oxígeno", "Para dormir mejor", "Para pacientes sin problemas respiratorios"],
+      a: 1, why: "La mascarilla con reservorio da 60% a 90% de oxígeno con un flujo de 10 a 15 litros por minuto. Se usa en hipoxemia grave. La bolsa debe estar inflada antes de colocarla.",
+      ex: "Ejemplo: un paciente con SpO2 de 82% y dificultad respiratoria grave necesita mascarilla con reservorio a 15 litros por minuto.",
+      extra: { q: "¿Qué debes verificar antes de colocar una mascarilla con reservorio?", opts: ["Que la bolsa esté inflada con oxígeno", "Que el paciente tenga hambre", "Que la habitación esté fría", "Que no haya nadie más"], a: 0, why: "La bolsa reservorio debe estar inflada con oxígeno antes de colocar la mascarilla; si está desinflada, el paciente no recibe el oxígeno que necesita." } },
+    { q: "¿Cuál es la SpO2 objetivo en la mayoría de los pacientes?",
+      opts: ["88 a 92%", "94 a 98%", "80 a 85%", "100% siempre"],
+      a: 1, why: "En la mayoría de los pacientes el objetivo es 94 a 98%. En pacientes con EPOC o retención de CO2 el objetivo es 88 a 92%, porque demasiado oxígeno puede deprimir su respiración.",
+      ex: "Ejemplo: un paciente con EPOC y SpO2 de 90% está en su objetivo; no hay que subirle el oxígeno para llegar a 98%.",
+      extra: { q: "¿En qué posición respira mejor un paciente con dificultad respiratoria?", opts: ["Acostado boca abajo", "Semi-Fowler, sentado a 45°", "Acostado totalmente plano", "De pie"], a: 1, why: "La posición semi-Fowler (sentado a 45°) permite que el diafragma baje y los pulmones se expandan mejor." } },
+    { q: "¿Cuál de estos es un signo de alarma respiratoria?",
+      opts: ["Respirar tranquilo a 16 por minuto", "Labios azulados (cianosis) y SpO2 de 88%", "SpO2 de 97%", "Dormir plácidamente"],
+      a: 1, why: "Los labios azulados (cianosis) y una SpO2 de 88% indican falta grave de oxígeno: es una alarma que requiere avisar de inmediato.",
+      ex: "Ejemplo: paciente con cianosis, aleteo nasal y SpO2 de 87% = avisa al médico ahora, coloca semi-Fowler y verifica el oxígeno.",
+      extra: { q: "¿Por qué no debe haber fuego ni cigarrillos cerca del oxígeno?", opts: ["Porque huele mal", "Porque el oxígeno favorece la combustión y puede provocar un incendio", "Porque se gasta más rápido", "Porque al paciente no le gusta"], a: 1, why: "El oxígeno no es inflamable por sí mismo, pero hace que todo arda más rápido y con más fuerza. Nunca fumes cerca del oxígeno." } }
+  ],
+  cards: [
+    { f: "¿Qué es la oxigenoterapia?", b: "Administrar oxígeno en concentración mayor al 21% del aire ambiente para tratar la hipoxemia." },
+    { f: "¿Qué flujo usa la cánula nasal?", b: "1 a 6 litros por minuto (24% a 44% de oxígeno)." },
+    { f: "¿Qué flujo usa la mascarilla simple?", b: "5 a 10 litros por minuto (40% a 60%). Nunca menos de 5 L/min." },
+    { f: "¿Qué flujo usa la mascarilla con reservorio?", b: "10 a 15 litros por minuto (60% a 90%). Se usa en hipoxemia grave." },
+    { f: "¿Cuál es la SpO2 objetivo en la mayoría de pacientes?", b: "94 a 98%." },
+    { f: "¿Cuál es la SpO2 objetivo en pacientes con EPOC?", b: "88 a 92%." },
+    { f: "¿En qué posición respira mejor el paciente?", b: "Semi-Fowler, sentado a 45°." },
+    { f: "¿Qué es la cianosis?", b: "Coloración azulada de labios o piel por falta de oxígeno: signo de alarma." }
+  ]
+},
+{
+  id: "lesiones-presion", icon: "🛏️", title: "Lesiones por presión",
+  desc: "Qué son, factores de riesgo, clasificación por estadios y prevención con la escala de Braden.",
+  blocks: [
+    { h: "¿Qué son las lesiones por presión?", p: ["Son daños en la piel y los tejidos por presión prolongada sobre una zona del cuerpo, generalmente sobre una prominencia ósea como el sacro, los talones o las caderas. La presión corta el flujo de sangre y el tejido se daña por falta de oxígeno.", "También se llaman úlceras por presión o escaras. Son un problema grave y frecuente en pacientes encamados, y la mayoría se puede prevenir con buenos cuidados de enfermería."] },
+    { h: "Factores de riesgo", p: ["Los principales factores de riesgo son: inmovilidad, presión prolongada, fricción y cizallamiento (cuando el paciente se desliza en la cama), humedad (sudor, orina), mala nutrición, edad avanzada, diabetes y mala circulación.", "Las zonas más afectadas son: sacro, talones, caderas, codos, omóplatos y la parte posterior de la cabeza."] },
+    { h: "Clasificación por estadios", p: ["Estadio I: piel intacta con enrojecimiento que no desaparece al presionar. Estadio II: pérdida parcial de la piel, como una ampolla o una úlcera superficial.", "Estadio III: pérdida total de la piel, se ve la grasa subcutánea, sin hueso ni músculo visible. Estadio IV: pérdida total con hueso, tendón o músculo expuesto, puede haber tejido muerto.", "No clasificable: la herida está cubierta de esfacelo o escara y no se puede ver su profundidad. Sospecha de lesión tisular profunda: zona oscura o púrpura, intacta o con ampolla de sangre, por daño profundo."] },
+    { h: "Escala de Braden", p: ["La escala de Braden valora el riesgo de lesiones por presión con 6 puntos: percepción sensorial, humedad, actividad, movilidad, nutrición y fricción/cizallamiento.", "El puntaje va de 6 a 23. A menor puntaje, mayor riesgo. Un puntaje de 18 o menos indica riesgo, y de 12 o menos, riesgo alto. Se aplica al ingreso y se repite según el riesgo del paciente."] },
+    { h: "Prevención y cuidados", p: ["Prevención: cambiar de posición al paciente cada 2 horas, usar colchón antiescaras, mantener la piel limpia y seca, hidratar la piel, evitar la fricción al mover al paciente (levantar, no arrastrar), buena nutrición e hidratación.", "Cuidados de la lesión: valorar y registrar la herida, curación según indicación, aliviar la presión sobre la zona (no apoyar al paciente sobre la lesión), vigilar signos de infección y educar a la familia sobre los cambios de posición."] }
+  ],
+  quiz: [
+    { q: "¿Qué causa principalmente una lesión por presión?",
+      opts: ["Una quemadura con agua caliente", "Presión prolongada que corta el flujo de sangre al tejido", "Una alergia a un medicamento", "El frío extremo"],
+      a: 1, why: "La presión prolongada sobre una zona, generalmente sobre un hueso, comprime los vasos y el tejido se daña por falta de oxígeno y nutrientes.",
+      ex: "Ejemplo: un paciente encamado sin cambios de posición desarrolla una lesión en el sacro en pocas horas.",
+      extra: { q: "¿Cuáles son las zonas más afectadas por lesiones por presión?", opts: ["Manos y cara", "Sacro, talones, caderas y codos", "Rodillas y pies solamente", "El pecho"], a: 1, why: "Las lesiones aparecen sobre prominencias óseas: sacro, talones, caderas, codos, omóplatos y parte posterior de la cabeza." } },
+    { q: "¿Cómo se ve una lesión por presión en estadio I?",
+      opts: ["Hueso expuesto", "Piel intacta con enrojecimiento que no desaparece al presionar", "Ampolla abierta con pus", "Herida profunda con músculo visible"],
+      a: 1, why: "El estadio I es piel intacta con enrojecimiento que no se blanquea al presionar. Es la señal más temprana y reversible si se alivia la presión.",
+      ex: "Ejemplo: al presionar la zona roja del sacro con el dedo, el color no desaparece: es estadio I, hay que cambiar de posición al paciente.",
+      extra: { q: "¿Qué estadio muestra hueso, tendón o músculo expuesto?", opts: ["Estadio I", "Estadio II", "Estadio III", "Estadio IV"], a: 3, why: "El estadio IV es la pérdida total de tejido con hueso, tendón o músculo expuesto. El estadio III llega hasta la grasa, sin hueso visible." } },
+    { q: "¿Qué significa 'lesión no clasificable'?",
+      opts: ["Que no es grave", "Que la herida está cubierta de esfacelo o escara y no se ve su profundidad", "Que ya cicatrizó", "Que no necesita curación"],
+      a: 1, why: "Una lesión es no clasificable cuando está cubierta de tejido muerto (esfacelo amarillo o escara negra) y no se puede ver qué tan profunda es hasta limpiar la herida.",
+      ex: "Ejemplo: una herida cubierta de escara negra no se puede clasificar en estadio hasta retirar el tejido muerto.",
+      extra: { q: "¿Qué es la sospecha de lesión tisular profunda?", opts: ["Una herida superficial", "Zona oscura o púrpura, intacta o con ampolla de sangre, por daño profundo", "Una quemadura", "Una alergia"], a: 1, why: "La sospecha de lesión tisular profunda es una zona oscura o púrpura, con la piel intacta o con ampolla de sangre, por daño en los tejidos profundos." } },
+    { q: "En la escala de Braden, ¿qué significa un puntaje bajo?",
+      opts: ["Menor riesgo", "Mayor riesgo de lesiones por presión", "Que el paciente está sano", "Que no necesita valoración"],
+      a: 1, why: "La escala de Braden va de 6 a 23 puntos. A menor puntaje, mayor riesgo. 18 o menos indica riesgo y 12 o menos, riesgo alto.",
+      ex: "Ejemplo: un paciente con Braden de 11 tiene riesgo alto: necesita cambios de posición cada 2 horas y colchón antiescaras.",
+      extra: { q: "¿Cuántos aspectos valora la escala de Braden?", opts: ["3", "4", "6", "10"], a: 2, why: "La escala de Braden valora 6 aspectos: percepción sensorial, humedad, actividad, movilidad, nutrición y fricción/cizallamiento." } },
+    { q: "¿Cada cuánto se debe cambiar de posición a un paciente encamado para prevenir lesiones por presión?",
+      opts: ["Cada 8 horas", "Cada 2 horas", "Una vez al día", "Solo cuando se queje"],
+      a: 1, why: "El cambio de posición cada 2 horas es la medida básica de prevención: alivia la presión y permite que la sangre vuelva a la zona.",
+      ex: "Ejemplo: a las 8:00 de lado derecho, a las 10:00 boca arriba, a las 12:00 de lado izquierdo, y así sucesivamente, registrando cada cambio.",
+      extra: { q: "¿Qué se debe evitar al mover a un paciente encamado?", opts: ["Levantarlo con ayuda", "Arrastrarlo sobre la cama (fricción y cizallamiento)", "Usar una sábana para moverlo", "Pedir ayuda a otro colega"], a: 1, why: "Arrastrar al paciente causa fricción y cizallamiento, que dañan la piel. Hay que levantarlo con ayuda o usar una sábana de movimiento." } }
+  ],
+  cards: [
+    { f: "¿Qué es una lesión por presión?", b: "Daño en piel y tejidos por presión prolongada que corta el flujo de sangre." },
+    { f: "¿Dónde aparecen con más frecuencia?", b: "Sobre prominencias óseas: sacro, talones, caderas, codos." },
+    { f: "Estadio I", b: "Piel intacta con enrojecimiento que no desaparece al presionar." },
+    { f: "Estadio II", b: "Pérdida parcial de la piel: ampolla o úlcera superficial." },
+    { f: "Estadio III", b: "Pérdida total de la piel; se ve la grasa, sin hueso visible." },
+    { f: "Estadio IV", b: "Pérdida total con hueso, tendón o músculo expuesto." },
+    { f: "¿Qué valora la escala de Braden?", b: "Percepción sensorial, humedad, actividad, movilidad, nutrición y fricción." },
+    { f: "¿Cada cuánto se cambia de posición al paciente?", b: "Cada 2 horas." }
+  ]
+}
+];
+
+/* ---------------- DATOS: INGLÉS A1 – C1 ---------------- */
+var ENGLISH = [
+{ level: "A1", desc: "Principiante: presentarte, tu rutina y el presente simple.", lessons: [
+{
+  id: "a1-1", title: "To be and introductions", desc: "Saludos, presentaciones y el verbo to be.",
+  blocks: [
+    { h: "Saludos y presentaciones", p: ["En inglés, para saludar decimos Hello (hola), Good morning (buenos días), Good afternoon (buenas tardes) y Good evening (buenas noches). Para despedirse: Goodbye (adiós) o See you later (hasta luego).", "Para presentarte: My name is Paulina. I am a nursing student. I am from Mexico. Para preguntar: What is your name? Where are you from?"], list: ["Hello, my name is Ana. — Hola, me llamo Ana.", "I am a nurse. — Yo soy enfermera.", "Nice to meet you. — Mucho gusto."] },
+    { h: "El verbo to be", p: ["El verbo to be significa ser o estar. Es el verbo más importante en inglés. Se conjuga así:", "I am (yo soy/estoy), you are (tú eres/estás), he/she/it is (él/ella/eso es/está), we are (nosotros somos/estamos), they are (ellos son/están)."], list: ["I am a student. — Yo soy estudiante.", "She is a doctor. — Ella es doctora.", "They are nurses. — Ellos son enfermeros."] },
+    { h: "Preguntas y negaciones con to be", p: ["Para preguntar, se invierte el orden: Are you a nurse? (¿Eres enfermera?). Respuestas cortas: Yes, I am. / No, I am not.", "Para negar: I am not a doctor. She is not a nurse. He is not from Mexico."], list: ["Are you from Mexico? — Yes, I am.", "Is he a teacher? — No, he is not. He is a nurse."] },
+    { h: "Números del 1 al 20", p: ["Los números son la base para dar la edad, el teléfono o la habitación de un paciente. Apréndelos de memoria:", "1 one, 2 two, 3 three, 4 four, 5 five, 6 six, 7 seven, 8 eight, 9 nine, 10 ten, 11 eleven, 12 twelve, 13 thirteen, 14 fourteen, 15 fifteen, 16 sixteen, 17 seventeen, 18 eighteen, 19 nineteen, 20 twenty."], list: ["I am twenty years old. — Tengo veinte años.", "Room number five. — Habitación número cinco."] },
+    { h: "Diálogo: en la recepción del hospital", p: ["Lee este diálogo en voz alta:", "— Hello, my name is Paulina. I am a nursing student. — Hello, Paulina. Nice to meet you. I am Dr. Smith. — Nice to meet you too, Dr. Smith. I am from Mexico. — Welcome to the hospital!"], list: ["Practica: preséntate en inglés con tu nombre, tu profesión y tu país."] }
+  ],
+  quiz: [
+    { q: "¿Cómo se dice 'Yo soy enfermera' en inglés?",
+      opts: ["I is a nurse.", "I am a nurse.", "I are a nurse.", "I be a nurse."],
+      a: 1, why: "Con 'I' el verbo to be es 'am': I am a nurse. 'Is' es para he/she/it y 'are' para you/we/they.",
+      ex: "Ejemplo: I am a nursing student. — Yo soy estudiante de enfermería.",
+      extra: { q: "¿Cómo se dice 'Ellos son enfermeros'?", opts: ["They is nurses.", "They are nurses.", "They am nurses.", "They be nurses."], a: 1, why: "Con 'they' el verbo to be es 'are': They are nurses." } },
+    { q: "Completa: She ___ a doctor.",
+      opts: ["am", "are", "is", "be"],
+      a: 2, why: "Con 'she' el verbo to be es 'is': She is a doctor.",
+      ex: "Ejemplo: He is a teacher. It is a hospital.",
+      extra: { q: "Completa: We ___ students.", opts: ["is", "am", "are", "be"], a: 2, why: "Con 'we' el verbo to be es 'are': We are students." } },
+    { q: "¿Cómo preguntas '¿Eres enfermera?' en inglés?",
+      opts: ["You are a nurse?", "Are you a nurse?", "Is you a nurse?", "Do you are a nurse?"],
+      a: 1, why: "Para preguntar con to be se invierte el orden: Are you a nurse? La respuesta corta es Yes, I am. o No, I am not.",
+      ex: "Ejemplo: Are you from Mexico? — Yes, I am.",
+      extra: { q: "¿Cómo se responde 'No, no soy doctora'?", opts: ["No, I am not a doctor.", "No, I not doctor.", "No, I am no doctor.", "No, I don't a doctor."], a: 0, why: "La negación con to be es: I am not a doctor." } },
+    { q: "¿Qué significa 'Nice to meet you'?",
+      opts: ["Buenas noches", "Mucho gusto", "Hasta luego", "¿Cómo estás?"],
+      a: 1, why: "'Nice to meet you' significa 'mucho gusto' y se dice al conocer a alguien. Se responde 'Nice to meet you too'.",
+      ex: "Ejemplo: — Hello, I am Paulina. — Nice to meet you, Paulina.",
+      extra: { q: "¿Cómo se dice 'buenos días' en inglés?", opts: ["Good night", "Good morning", "Good evening", "Goodbye"], a: 1, why: "'Good morning' es buenos días. 'Good night' es buenas noches (al despedirse para dormir) y 'Good evening' es buenas noches (al saludar de noche)." } },
+    { q: "Escribe en inglés: 'Yo soy estudiante de enfermería.'",
+      type: "write", accepted: ["i am a nursing student", "i am a nurse student", "i am a student of nursing"],
+      keywords: ["i am", "nursing student"],
+      correct: "I am a nursing student.",
+      why: "En inglés: I am a nursing student. 'I am' es yo soy y 'nursing student' es estudiante de enfermería.",
+      ex: "Ejemplo: I am a nurse. — Yo soy enfermera. I am from Mexico. — Yo soy de México.",
+      extra: { q: "¿Cómo se dice 'Tengo veinte años' en inglés?", opts: ["I have twenty years.", "I am twenty years old.", "I twenty years.", "I am twenty years."], a: 1, why: "En inglés la edad se dice con to be: I am twenty years old. No se dice 'I have twenty years'." } }
+  ]
+},
+{
+  id: "a1-2", title: "Daily routine and present simple", desc: "Tu rutina diaria y el presente simple.",
+  blocks: [
+    { h: "El presente simple", p: ["El presente simple se usa para rutinas, hábitos y verdades generales. Se forma con el verbo en su forma base: I work, you study, we eat.", "Con he, she e it se agrega -s o -es al verbo: He works, She studies, It rains. Este detalle es el error más común: ¡no lo olvides!"], list: ["I get up at 6:00. — Me levanto a las 6:00.", "She works in a hospital. — Ella trabaja en un hospital.", "They study English every day. — Ellos estudian inglés todos los días."] },
+    { h: "Vocabulario de la rutina diaria", p: ["Verbos de rutina: get up (levantarse), have breakfast (desayunar), go to school (ir a la escuela), study (estudiar), have lunch (almorzar), work (trabajar), go home (ir a casa), have dinner (cenar), sleep (dormir).", "Palabras de frecuencia: always (siempre), usually (usualmente), sometimes (a veces), never (nunca). Se colocan antes del verbo: I always study in the morning."] },
+    { h: "Preguntas y negaciones en presente simple", p: ["Para preguntar se usa Do o Does: Do you study English? Does she work in a hospital? Respuestas: Yes, I do. / No, I don't. Yes, she does. / No, she doesn't.", "Para negar: I don't work on Sundays. She doesn't eat meat. Recuerda: con does, el verbo vuelve a su forma base: She doesn't work (no 'works')."], list: ["Do you like coffee? — Yes, I do.", "Does he speak English? — No, he doesn't."] },
+    { h: "La casa y la familia", p: ["Vocabulario útil: mother (mamá), father (papá), brother (hermano), sister (hermana), house (casa), kitchen (cocina), bedroom (dormitorio), bathroom (baño).", "Ejemplo: My mother is a teacher. My brother lives in Mexico City. Our house has three bedrooms."] },
+    { h: "Lectura: My daily routine", p: ["Lee: \"I get up at 6:00 in the morning. I have breakfast with my family. I go to school at 7:00. I study nursing in the morning. I have lunch at home. In the afternoon, I study English. I go to bed at 10:00. I always study every day.\"", "Pregúntate: ¿qué hace Paulina a las 7:00? ¿Cuándo estudia inglés? Practica contando tu propia rutina en inglés."] }
+  ],
+  quiz: [
+    { q: "Completa: She ___ English every day.",
+      opts: ["study", "studies", "studying", "studys"],
+      a: 1, why: "Con he/she/it, al verbo se le agrega -s: She studies. La forma 'studys' no existe: study cambia la 'y' por 'ies'.",
+      ex: "Ejemplo: He works in a hospital. She watches TV.",
+      extra: { q: "Completa: He ___ in a hospital.", opts: ["work", "works", "working", "worked"], a: 1, why: "Con 'he' el verbo lleva -s: He works in a hospital." } },
+    { q: "¿Cómo se dice 'Me levanto a las seis' en inglés?",
+      opts: ["I get up at six.", "I gets up at six.", "I getting up at six.", "I get ups at six."],
+      a: 0, why: "'I get up at six' es correcto. Con 'I' el verbo no lleva -s. 'Gets' solo se usa con he/she/it.",
+      ex: "Ejemplo: I get up at 6:00. I have breakfast at 6:30.",
+      extra: { q: "¿Cómo se dice 'Ella desayuna a las siete'?", opts: ["She have breakfast at seven.", "She has breakfast at seven.", "She having breakfast at seven.", "She have breakfasts at seven."], a: 1, why: "Con 'she', have cambia a 'has': She has breakfast at seven." } },
+    { q: "¿Dónde va la palabra 'always' en esta frase? 'I ___ study in the morning.'",
+      opts: ["Después del verbo: I study always", "Antes del verbo: I always study", "Al final sin cambios", "No se usa con el presente simple"],
+      a: 1, why: "Las palabras de frecuencia (always, usually, sometimes, never) van antes del verbo principal: I always study in the morning.",
+      ex: "Ejemplo: She never eats meat. We usually study at night.",
+      extra: { q: "¿Qué significa 'sometimes'?", opts: ["Siempre", "Nunca", "A veces", "Usualmente"], a: 2, why: "'Sometimes' significa a veces. Always es siempre, never es nunca y usually es usualmente." } },
+    { q: "¿Cómo preguntas '¿Estudias inglés?' en inglés?",
+      opts: ["Study you English?", "Do you study English?", "Does you study English?", "You study English?"],
+      a: 1, why: "Para preguntar en presente simple con 'you' se usa Do: Do you study English? Con he/she/it se usa Does.",
+      ex: "Ejemplo: Does she work in a hospital? — Yes, she does.",
+      extra: { q: "¿Cómo se dice 'Ella no come carne'?", opts: ["She don't eat meat.", "She doesn't eat meat.", "She not eat meat.", "She doesn't eats meat."], a: 1, why: "Con 'she' se usa doesn't y el verbo vuelve a su forma base: She doesn't eat meat." } },
+    { q: "Escribe en inglés: 'Yo estudio enfermería todos los días.'",
+      type: "write", accepted: ["i study nursing every day", "i study nursing everyday"],
+      keywords: ["i study", "nursing", "every day"],
+      correct: "I study nursing every day.",
+      why: "En inglés: I study nursing every day. 'Every day' significa todos los días.",
+      ex: "Ejemplo: I study English every day. — Estudio inglés todos los días.",
+      extra: { q: "¿Cómo se dice 'mi mamá' en inglés?", opts: ["My mother", "My mommy", "My father", "My sister"], a: 0, why: "'My mother' es mi mamá. 'My father' es mi papá y 'my sister' es mi hermana." } }
+  ]
+}
+]},
+{ level: "A2", desc: "Básico: el pasado simple, el presente continuo y los planes.", lessons: [
+{
+  id: "a2-1", title: "Past simple", desc: "El pasado simple: verbos regulares e irregulares.",
+  blocks: [
+    { h: "¿Para qué sirve el pasado simple?", p: ["El pasado simple se usa para acciones terminadas en el pasado, con un momento específico: Yesterday I studied English. Last week she worked in the hospital.", "Palabras que señalan pasado: yesterday (ayer), last week (la semana pasada), last year (el año pasado), ago (hace): two days ago (hace dos días)."] },
+    { h: "Verbos regulares", p: ["Los verbos regulares forman el pasado agregando -ed: work → worked, study → studied, watch → watched.", "Reglas de ortografía: si el verbo termina en 'e', solo se agrega 'd' (live → lived). Si termina en consonante + 'y', la 'y' cambia a 'ied' (study → studied). Si es corto con vocal + consonante, se duplica la consonante (stop → stopped)."], list: ["I worked yesterday. — Trabajé ayer.", "She studied English last night. — Ella estudió inglés anoche."] },
+    { h: "Verbos irregulares", p: ["Los verbos irregulares NO agregan -ed: cada uno tiene su propia forma de pasado y hay que memorizarlos.", "Los más útiles: go → went (ir), have → had (tener), see → saw (ver), take → took (tomar/llevar), come → came (venir), give → gave (dar), eat → ate (comer), speak → spoke (hablar)."], list: ["I went to the hospital yesterday. — Fui al hospital ayer.", "She took the medicine. — Ella tomó el medicamento."] },
+    { h: "Preguntas y negaciones en pasado", p: ["Para preguntar y negar se usa did: Did you study yesterday? — Yes, I did. / No, I didn't. She didn't work last week.", "Ojo: con did, el verbo vuelve a su forma base: Did you go? (no 'went'). I didn't go to school."] },
+    { h: "Lectura: Yesterday at the clinic", p: ["Lee: \"Yesterday, I went to the clinic at 8:00. I took the vital signs of five patients. I helped a nurse with a wound. I studied English in the afternoon. I watched a video about hypothermia. It was a good day.\"", "Practica: cuenta en inglés qué hiciste ayer, usando 5 verbos en pasado."] }
+  ],
+  quiz: [
+    { q: "¿Cuál es el pasado de 'go'?",
+      opts: ["goed", "went", "gone", "going"],
+      a: 1, why: "'Go' es irregular: su pasado es 'went'. 'Goed' no existe. 'Gone' es el participio, no el pasado simple.",
+      ex: "Ejemplo: I went to school yesterday.",
+      extra: { q: "¿Cuál es el pasado de 'take'?", opts: ["taked", "took", "taken", "taking"], a: 1, why: "'Take' es irregular: su pasado es 'took'. 'Taken' es el participio." } },
+    { q: "Completa: She ___ English last night.",
+      opts: ["study", "studies", "studied", "studying"],
+      a: 2, why: "'Study' es regular: su pasado es 'studied' (la 'y' cambia a 'ied'). 'Last night' indica pasado.",
+      ex: "Ejemplo: He worked yesterday. They watched TV last night.",
+      extra: { q: "Completa: We ___ TV yesterday.", opts: ["watch", "watches", "watched", "watching"], a: 2, why: "'Watch' es regular: su pasado es 'watched'." } },
+    { q: "¿Cómo preguntas '¿Fuiste al hospital ayer?' en inglés?",
+      opts: ["Went you to the hospital yesterday?", "Did you go to the hospital yesterday?", "Do you went to the hospital?", "You went to the hospital?"],
+      a: 1, why: "En pasado se pregunta con did + verbo en base: Did you go to the hospital yesterday? Con did, 'went' vuelve a 'go'.",
+      ex: "Ejemplo: Did she study last night? — Yes, she did.",
+      extra: { q: "¿Cómo se dice 'Ella no trabajó la semana pasada'?", opts: ["She didn't worked last week.", "She didn't work last week.", "She not worked last week.", "She doesn't worked last week."], a: 1, why: "Con didn't, el verbo vuelve a su forma base: She didn't work last week." } },
+    { q: "¿Qué significa 'two days ago'?",
+      opts: ["En dos días", "Hace dos días", "Dos días después", "Todos los días"],
+      a: 1, why: "'Ago' significa 'hace': two days ago = hace dos días. Se usa con el pasado simple.",
+      ex: "Ejemplo: I studied English two days ago.",
+      extra: { q: "¿Qué significa 'last week'?", opts: ["La próxima semana", "La semana pasada", "Esta semana", "Cada semana"], a: 1, why: "'Last week' significa la semana pasada. 'Next week' es la próxima semana." } },
+    { q: "Escribe en inglés: 'Ayer fui al hospital.'",
+      type: "write", accepted: ["yesterday i went to the hospital", "i went to the hospital yesterday"],
+      keywords: ["went", "hospital", "yesterday"],
+      correct: "Yesterday I went to the hospital. / I went to the hospital yesterday.",
+      why: "En inglés: Yesterday I went to the hospital. 'Went' es el pasado de 'go'.",
+      ex: "Ejemplo: Yesterday I studied English. — Ayer estudié inglés.",
+      extra: { q: "¿Cuál es el pasado de 'see'?", opts: ["seed", "saw", "seen", "sees"], a: 1, why: "'See' es irregular: su pasado es 'saw'. 'Seen' es el participio." } }
+  ]
+},
+{
+  id: "a2-2", title: "Present continuous and future plans", desc: "Presente continuo, planes y vocabulario del hospital.",
+  blocks: [
+    { h: "El presente continuo", p: ["El presente continuo se usa para acciones que están pasando ahora mismo: I am studying English now. She is working in the hospital.", "Se forma con to be + verbo con -ing: am/is/are + verb-ing. I am reading, he is sleeping, they are studying."], list: ["I am studying now. — Estoy estudiando ahora.", "They are eating lunch. — Ellos están almorzando."] },
+    { h: "Reglas para agregar -ing", p: ["La mayoría de los verbos solo agregan -ing: study → studying, work → working.", "Si el verbo termina en 'e', se quita la 'e': make → making, take → taking. Si es corto con vocal + consonante, se duplica la consonante: run → running, stop → stopping."], list: ["She is making breakfast. — Ella está preparando el desayuno.", "He is running in the park. — Él está corriendo en el parque."] },
+    { h: "Planes futuros con going to", p: ["Para hablar de planes se usa going to + verbo: I am going to study medicine. She is going to work tomorrow.", "También se usa will para decisiones rápidas o promesas: I will help you. Pero para planes ya decididos, going to es lo más natural."], list: ["I am going to study English tonight. — Voy a estudiar inglés esta noche.", "We are going to visit the hospital tomorrow. — Vamos a visitar el hospital mañana."] },
+    { h: "Vocabulario del hospital y la escuela", p: ["Hospital: patient (paciente), doctor (doctor), nurse (enfermera), medicine (medicina), ward (sala), emergency (urgencias), appointment (cita).", "Escuela: teacher (maestro), classroom (salón), homework (tarea), exam (examen), book (libro), lesson (lección)."] },
+    { h: "Diálogo: planes para mañana", p: ["Lee: \"— What are you doing tomorrow? — I am going to study English in the morning. In the afternoon, I am going to work at the hospital. — Are you studying now? — Yes, I am studying grammar.\"", "Practica: cuenta en inglés qué vas a hacer mañana, usando going to."] }
+  ],
+  quiz: [
+    { q: "Completa: I ___ studying English now.",
+      opts: ["is", "are", "am", "be"],
+      a: 2, why: "El presente continuo es to be + verb-ing. Con 'I' el verbo to be es 'am': I am studying now.",
+      ex: "Ejemplo: She is working. They are eating.",
+      extra: { q: "Completa: They ___ playing soccer now.", opts: ["is", "am", "are", "be"], a: 2, why: "Con 'they' el verbo to be es 'are': They are playing soccer now." } },
+    { q: "¿Cuál es la forma -ing correcta de 'make'?",
+      opts: ["makeing", "making", "makking", "makes"],
+      a: 1, why: "Si el verbo termina en 'e', se quita la 'e' y se agrega -ing: make → making. 'Makeing' no existe.",
+      ex: "Ejemplo: take → taking, write → writing.",
+      extra: { q: "¿Cuál es la forma -ing correcta de 'run'?", opts: ["runing", "running", "runs", "runned"], a: 1, why: "En verbos cortos con vocal + consonante se duplica la consonante: run → running." } },
+    { q: "¿Cómo se dice 'Voy a estudiar inglés esta noche'?",
+      opts: ["I go to study English tonight.", "I am going to study English tonight.", "I going study English tonight.", "I will studying English tonight."],
+      a: 1, why: "Los planes se dicen con going to: I am going to study English tonight. Es la forma más natural para planes ya decididos.",
+      ex: "Ejemplo: She is going to work tomorrow. — Ella va a trabajar mañana.",
+      extra: { q: "¿Qué significa 'What are you doing tomorrow?'", opts: ["¿Qué hiciste ayer?", "¿Qué estás haciendo mañana? / ¿Qué vas a hacer mañana?", "¿Qué haces todos los días?", "¿Dónde vives?"], a: 1, why: "'What are you doing tomorrow?' pregunta por los planes de mañana." } },
+    { q: "¿Cómo se dice 'paciente' en inglés?",
+      opts: ["Patient", "Patience", "Doctor", "Medicine"],
+      a: 0, why: "'Patient' es paciente (la persona). 'Patience' es paciencia (la cualidad). 'Medicine' es medicina o medicamento.",
+      ex: "Ejemplo: The patient is in room five. — El paciente está en la habitación cinco.",
+      extra: { q: "¿Cómo se dice 'cita' (médica) en inglés?", opts: ["Date", "Appointment", "Meeting", "Class"], a: 1, why: "'Appointment' es una cita (médica o formal). 'Date' es una cita romántica o una fecha." } },
+    { q: "Escribe en inglés: 'Ella está trabajando en el hospital ahora.'",
+      type: "write", accepted: ["she is working in the hospital now", "she is working at the hospital now"],
+      keywords: ["she is working", "hospital", "now"],
+      correct: "She is working in the hospital now.",
+      why: "En inglés: She is working in the hospital now. Presente continuo: is + working.",
+      ex: "Ejemplo: He is studying English now. — Él está estudiando inglés ahora.",
+      extra: { q: "¿Cómo se dice 'tarea' (de la escuela) en inglés?", opts: ["Homework", "Housework", "Work", "Task homework"], a: 0, why: "'Homework' es la tarea de la escuela. 'Housework' son las tareas de la casa." } }
+  ]
+}
+]},
+{ level: "B1", desc: "Intermedio: presente perfecto, comparativos y consejos de salud.", lessons: [
+{
+  id: "b1-1", title: "Present perfect", desc: "El presente perfecto: experiencias con ever, never, just y already.",
+  blocks: [
+    { h: "¿Qué es el presente perfecto?", p: ["El presente perfecto conecta el pasado con el presente: se usa para experiencias (I have visited London), acciones recientes (I have just finished) y acciones que empezaron en el pasado y siguen (I have lived here for 5 years).", "Se forma con have/has + participio pasado: I have studied, She has worked. El participio de los verbos regulares es igual al pasado (-ed); el de los irregulares hay que memorizarlo: go → gone, see → seen, take → taken."] },
+    { h: "Ever, never, just, already y yet", p: ["Ever (alguna vez) se usa en preguntas: Have you ever been to a hospital? Never (nunca) en afirmaciones: I have never smoked.", "Just (acabar de): I have just finished my homework. Already (ya): I have already studied. Yet (todavía/aún) en preguntas y negaciones: Have you finished yet? I haven't finished yet."], list: ["Have you ever taken a patient's blood pressure? — ¿Alguna vez has tomado la presión arterial?", "I have just eaten. — Acabo de comer."] },
+    { h: "For y since", p: ["For + período de tiempo: for five years (por cinco años), for two hours (por dos horas). Since + momento en que empezó: since 2020 (desde 2020), since Monday (desde el lunes).", "Ejemplo: I have studied nursing for two years. I have lived in Mexico since I was born."] },
+    { h: "Presente perfecto vs. pasado simple", p: ["Usa el presente perfecto cuando NO dices cuándo pasó: I have visited the hospital. Usa el pasado simple cuando dices el momento: I visited the hospital yesterday.", "Pregunta clave: ¿digo cuándo? Si dices 'yesterday' o 'last week', usa pasado simple. Si no dices cuándo, usa presente perfecto."] },
+    { h: "Lectura: My experience as a nursing student", p: ["Lee: \"I have studied nursing for two years. I have worked in a hospital and I have helped many patients. I have never given an injection alone, but I have watched nurses do it many times. I have just finished my homework. I have already read the lesson about vital signs.\"", "Practica: escribe 3 frases sobre tu experiencia con have/has + participio."] }
+  ],
+  quiz: [
+    { q: "Completa: I ___ studied nursing for two years.",
+      opts: ["has", "have", "did", "am"],
+      a: 1, why: "El presente perfecto es have/has + participio. Con 'I' se usa have: I have studied.",
+      ex: "Ejemplo: She has worked in a hospital for three years.",
+      extra: { q: "Completa: She ___ worked here since 2020.", opts: ["have", "has", "did", "is"], a: 1, why: "Con 'she' el presente perfecto usa 'has': She has worked here since 2020." } },
+    { q: "¿Qué palabra significa 'alguna vez' en preguntas en presente perfecto?",
+      opts: ["Never", "Ever", "Just", "Already"],
+      a: 1, why: "'Ever' significa alguna vez y se usa en preguntas: Have you ever been to London? 'Never' significa nunca.",
+      ex: "Ejemplo: Have you ever taken a patient's temperature?",
+      extra: { q: "¿Cómo se dice 'Nunca he fumado'?", opts: ["I have ever smoked.", "I have never smoked.", "I never have smoke.", "I did never smoke."], a: 1, why: "'I have never smoked' es la forma correcta: have + never + participio." } },
+    { q: "Completa: I have lived here ___ 2020.",
+      opts: ["for", "since", "ago", "yet"],
+      a: 1, why: "'Since' se usa con el momento en que empezó algo: since 2020. 'For' se usa con un período: for five years.",
+      ex: "Ejemplo: I have studied English for two years. I have lived here since 2020.",
+      extra: { q: "Completa: I have worked here ___ three years.", opts: ["since", "for", "ago", "just"], a: 1, why: "'For' se usa con períodos de tiempo: for three years." } },
+    { q: "¿Cuál frase usa el presente perfecto correctamente?",
+      opts: ["I visited the hospital yesterday.", "I have visited the hospital yesterday.", "I have visit the hospital.", "I has visited the hospital."],
+      a: 0, why: "Cuando dices el momento ('yesterday'), debes usar el pasado simple: I visited the hospital yesterday. El presente perfecto no se combina con 'yesterday'.",
+      ex: "Correcto en presente perfecto: I have visited the hospital. (sin decir cuándo).",
+      extra: { q: "¿Cuál es el participio de 'go'?", opts: ["went", "goed", "gone", "going"], a: 2, why: "El participio de 'go' es 'gone': I have gone to the hospital. 'Went' es el pasado simple." } },
+    { q: "Escribe en inglés: 'He estudiado enfermería por dos años.'",
+      type: "write", accepted: ["i have studied nursing for two years", "i have studied nursing for 2 years"],
+      keywords: ["have studied", "nursing", "for two years"],
+      correct: "I have studied nursing for two years.",
+      why: "En inglés: I have studied nursing for two years. Presente perfecto: have + studied, y 'for two years' para el período.",
+      ex: "Ejemplo: She has worked here for three years.",
+      extra: { q: "¿Qué significa 'I have just finished'?", opts: ["Terminé hace mucho", "Acabo de terminar", "Voy a terminar", "Nunca termino"], a: 1, why: "'Just' significa acabar de: I have just finished = Acabo de terminar." } }
+  ]
+},
+{
+  id: "b1-2", title: "Comparatives and health habits", desc: "Comparativos, superlativos y consejos con should.",
+  blocks: [
+    { h: "Comparativos", p: ["Para comparar dos cosas se usa el comparativo: adjetivo + -er + than (para adjetivos cortos) o more + adjetivo + than (para adjetivos largos).", "Ejemplos: big → bigger than, healthy → healthier than, important → more important than, good → better than (irregular), bad → worse than (irregular)."], list: ["Running is healthier than smoking. — Correr es más saludable que fumar.", "This hospital is bigger than that clinic. — Este hospital es más grande que esa clínica."] },
+    { h: "Superlativos", p: ["El superlativo compara una cosa con todas las demás: the + adjetivo + -est o the most + adjetivo.", "Ejemplos: the biggest hospital, the most important thing, the best nurse, the worst habit. Recuerda: good → the best, bad → the worst."], list: ["She is the best nurse in the hospital. — Ella es la mejor enfermera del hospital.", "Water is the healthiest drink. — El agua es la bebida más saludable."] },
+    { h: "Dar consejos con should", p: ["Should significa 'deberías' y sirve para dar consejos de salud: You should drink more water. You should sleep eight hours. You shouldn't smoke.", "La forma es should + verbo en base (sin 'to'): You should eat vegetables. She should rest. La negación es shouldn't."], list: ["You should wash your hands often. — Deberías lavarte las manos frecuentemente.", "You shouldn't eat too much sugar. — No deberías comer demasiada azúcar."] },
+    { h: "Hábitos saludables: vocabulario", p: ["Vocabulario de salud: exercise (ejercicio), sleep well (dormir bien), eat vegetables (comer verduras), drink water (tomar agua), avoid junk food (evitar comida chatarra), quit smoking (dejar de fumar), reduce stress (reducir el estrés).", "Ejemplo: To be healthy, you should exercise three times a week and sleep eight hours every night."] },
+    { h: "Diálogo: consejos de salud", p: ["Lee: \"— Doctor, I feel tired all the time. — You should sleep more and drink more water. You shouldn't drink coffee at night. Walking is healthier than sitting all day. — Thank you, doctor. I am going to walk every morning.\"", "Practica: dale 3 consejos de salud a un amigo en inglés usando should."] }
+  ],
+  quiz: [
+    { q: "Completa: Running is ___ than sitting all day.",
+      opts: ["healthy", "healthier", "healthiest", "more healthy"],
+      a: 1, why: "Para comparar dos cosas con un adjetivo corto se agrega -er: healthy → healthier than. 'Healthiest' es superlativo, no comparativo.",
+      ex: "Ejemplo: This book is more interesting than that one.",
+      extra: { q: "Completa: This hospital is ___ than that clinic.", opts: ["big", "bigger", "biggest", "more big"], a: 1, why: "Adjetivo corto: big → bigger than. 'Biggest' es superlativo." } },
+    { q: "¿Cuál es el comparativo correcto de 'good'?",
+      opts: ["Gooder", "More good", "Better", "Best"],
+      a: 2, why: "'Good' es irregular: su comparativo es 'better' y su superlativo es 'the best'. 'Gooder' no existe.",
+      ex: "Ejemplo: Her English is better than mine.",
+      extra: { q: "¿Cuál es el superlativo de 'bad'?", opts: ["Badder", "Worse", "The worst", "More bad"], a: 2, why: "'Bad' es irregular: comparativo 'worse', superlativo 'the worst'." } },
+    { q: "¿Cómo se dice 'Deberías tomar más agua' en inglés?",
+      opts: ["You should drink more water.", "You should to drink more water.", "You must drink more water.", "You drinking more water."],
+      a: 0, why: "Should va seguido del verbo en base, sin 'to': You should drink more water. 'Must' significa obligación fuerte, no un consejo suave.",
+      ex: "Ejemplo: You should sleep eight hours.",
+      extra: { q: "¿Cómo se dice 'No deberías fumar'?", opts: ["You shouldn't smoke.", "You should not smoking.", "You don't should smoke.", "You shouldn't to smoke."], a: 0, why: "La negación es shouldn't + verbo en base: You shouldn't smoke." } },
+    { q: "Completa: She is the ___ nurse in the hospital.",
+      opts: ["good", "better", "best", "gooder"],
+      a: 2, why: "El superlativo de good es the best: She is the best nurse in the hospital.",
+      ex: "Ejemplo: Water is the healthiest drink.",
+      extra: { q: "¿Cómo se dice 'la más importante' en inglés?", opts: ["The more important", "The most important", "The importanter", "Most important"], a: 1, why: "Con adjetivos largos se usa the most + adjetivo: the most important." } },
+    { q: "Escribe en inglés: 'Deberías dormir ocho horas.'",
+      type: "write", accepted: ["you should sleep eight hours", "you should sleep 8 hours"],
+      keywords: ["should sleep", "eight hours"],
+      correct: "You should sleep eight hours.",
+      why: "En inglés: You should sleep eight hours. Should + verbo en base (sleep) y 'eight hours' son ocho horas.",
+      ex: "Ejemplo: You should eat vegetables every day.",
+      extra: { q: "¿Qué significa 'quit smoking'?", opts: ["Empezar a fumar", "Dejar de fumar", "Fumar menos", "Comprar cigarros"], a: 1, why: "'Quit smoking' significa dejar de fumar. Es un consejo de salud muy común." } }
+  ]
+}
+]},
+{ level: "B2", desc: "Intermedio alto: condicionales y voz pasiva en salud.", lessons: [
+{
+  id: "b2-1", title: "Conditionals", desc: "Condicionales tipo 1 y 2, con situaciones clínicas.",
+  blocks: [
+    { h: "Condicional tipo 1: situaciones reales y posibles", p: ["El tipo 1 habla de algo real y posible en el futuro: If + presente simple, will + verbo.", "Ejemplo: If you wash your hands, you will prevent infections. (Si te lavas las manos, prevenirás infecciones). La condición es real y posible."], list: ["If it rains, we will stay at home. — Si llueve, nos quedaremos en casa.", "If you study every day, you will improve your English. — Si estudias todos los días, mejorarás tu inglés."] },
+    { h: "Condicional tipo 2: situaciones hipotéticas", p: ["El tipo 2 habla de situaciones imaginarias o poco probables: If + pasado simple, would + verbo.", "Ejemplo: If I were a doctor, I would work in a hospital. (Si yo fuera doctora, trabajaría en un hospital). Nota: con 'I' se usa 'were', no 'was', en el tipo 2: If I were you..."], list: ["If I had more time, I would study more. — Si tuviera más tiempo, estudiaría más.", "If I were you, I would rest. — Si yo fuera tú, descansaría."] },
+    { h: "Tipo 1 vs. tipo 2", p: ["La diferencia es la probabilidad: tipo 1 = real y posible (If you drink water, you will feel better). Tipo 2 = imaginario o improbable (If I were rich, I would build a hospital).", "En enfermería usamos el tipo 1 para consejos y advertencias reales, y el tipo 2 para practicar decisiones hipotéticas y casos clínicos."] },
+    { h: "Casos clínicos hipotéticos", p: ["Practica con situaciones de enfermería:", "If the patient had a fever, what would you do? — Si el paciente tuviera fiebre, ¿qué harías? If the patient feels pain, I will call the doctor. — Si el paciente siente dolor, llamaré al médico."], list: ["If the wound were infected, we would inform the doctor. — Si la herida estuviera infectada, avisaríamos al médico."] },
+    { h: "Diálogo: ¿qué harías?", p: ["Lee: \"— If a patient falls, what would you do? — First, I would check if the patient is okay. Then I would call for help and I would inform the nurse in charge. — Good. If the patient is confused, what will you do? — I will stay with the patient and I will not leave him alone.\"", "Practica: responde en inglés: If a patient had a fever of 39 °C, what would you do?"] }
+  ],
+  quiz: [
+    { q: "Completa: If you wash your hands, you ___ prevent infections.",
+      opts: ["would", "will", "would have", "do"],
+      a: 1, why: "Es condicional tipo 1 (situación real y posible): If + presente simple, will + verbo. If you wash your hands, you will prevent infections.",
+      ex: "Ejemplo: If you study, you will pass the exam.",
+      extra: { q: "¿Qué tipo de condicional es: 'If I were a doctor, I would work in a hospital'?", opts: ["Tipo 1", "Tipo 2", "Tipo 0", "Tipo 3"], a: 1, why: "Es tipo 2: situación hipotética con If + pasado simple y would + verbo." } },
+    { q: "Completa: If I ___ you, I would rest.",
+      opts: ["am", "was", "were", "be"],
+      a: 2, why: "En el condicional tipo 2 se usa 'were' para todas las personas, incluso con 'I': If I were you, I would rest.",
+      ex: "Ejemplo: If she were here, she would help us.",
+      extra: { q: "Completa: If I had more time, I ___ study more.", opts: ["will", "would", "can", "do"], a: 1, why: "Tipo 2: If + pasado simple, would + verbo: If I had more time, I would study more." } },
+    { q: "¿Cuál frase es condicional tipo 1?",
+      opts: ["If I were rich, I would travel.", "If it rains tomorrow, we will stay home.", "If I had studied, I would have passed.", "If I was a doctor, I would help."],
+      a: 1, why: "'If it rains tomorrow, we will stay home' es tipo 1: If + presente simple (rains) y will + verbo (will stay). Es una situación real y posible.",
+      ex: "Ejemplo: If you drink water, you will feel better.",
+      extra: { q: "¿Cuál es la estructura del tipo 2?", opts: ["If + presente, will", "If + pasado simple, would + verbo", "If + pasado perfecto, would have", "If + presente, presente"], a: 1, why: "El tipo 2 es: If + pasado simple, would + verbo en base." } },
+    { q: "Completa: If the patient feels pain, I ___ call the doctor.",
+      opts: ["would", "will", "would have", "called"],
+      a: 1, why: "Es tipo 1: la condición es real (el paciente siente dolor) y la acción es futura y posible: I will call the doctor.",
+      ex: "Ejemplo: If the wound is red, I will inform the nurse.",
+      extra: { q: "¿Cómo se dice 'Si yo fuera tú, descansaría'?", opts: ["If I am you, I will rest.", "If I were you, I would rest.", "If I was you, I will rest.", "If I be you, I would rest."], a: 1, why: "'If I were you, I would rest' es el tipo 2 correcto, con 'were' y 'would'." } },
+    { q: "Escribe en inglés: 'Si estudias todos los días, mejorarás tu inglés.'",
+      type: "write", accepted: ["if you study every day, you will improve your english", "if you study everyday, you will improve your english"],
+      keywords: ["if you study", "will improve", "english"],
+      correct: "If you study every day, you will improve your English.",
+      why: "En inglés: If you study every day, you will improve your English. Es condicional tipo 1: If + presente, will + verbo.",
+      ex: "Ejemplo: If you practice, you will speak better.",
+      extra: { q: "¿Qué significa 'would' en español?", opts: ["Querría / haría (condicional)", "Voy a", "Debo", "Puedo"], a: 0, why: "'Would' es el auxiliar del condicional: I would study = estudiaría. Se usa en el tipo 2." } }
+  ]
+},
+{
+  id: "b2-2", title: "Passive voice in healthcare", desc: "La voz pasiva en reportes clínicos.",
+  blocks: [
+    { h: "¿Qué es la voz pasiva?", p: ["En la voz activa, el sujeto hace la acción: The nurse gave the medicine. (La enfermera dio el medicamento).", "En la voz pasiva, el sujeto recibe la acción: The medicine was given by the nurse. (El medicamento fue dado por la enfermera). En los reportes clínicos se usa mucho la pasiva porque lo importante es el paciente y la acción, no quién la hizo."] },
+    { h: "Cómo se forma", p: ["Voz pasiva: sujeto + to be + participio pasado. En presente: The patient is examined every day. En pasado: The patient was admitted yesterday.", "Ejemplos: The wound was cleaned. (La herida fue limpiada). The vital signs are checked every 4 hours. (Los signos vitales se revisan cada 4 horas)."], list: ["Active: The doctor examined the patient.", "Passive: The patient was examined by the doctor."] },
+    { h: "Voz pasiva en reportes clínicos", p: ["En enfermería, los reportes suelen escribirse en pasiva: The patient was admitted at 8:00. The medication was administered at 10:00. The wound was dressed with sterile technique.", "También se usa para dar instrucciones generales: Hands must be washed before the procedure. (Las manos deben lavarse antes del procedimiento)."] },
+    { h: "Cuándo usar la pasiva", p: ["Usa la pasiva cuando lo importante es lo que pasó y no quién lo hizo, o cuando no sabes quién lo hizo: The window was broken. (La ventana fue rota).", "En la vida diaria solemos usar más la activa. En textos formales, científicos y reportes médicos, la pasiva es más común y suena más profesional."] },
+    { h: "Lectura: reporte clínico corto", p: ["Lee: \"The patient was admitted yesterday with a fever of 38.5 °C. The vital signs were taken every 4 hours. The wound was cleaned and dressed with sterile technique. The medication was administered at 10:00. The patient is now stable and is monitored every hour.\"", "Practica: convierte estas frases a voz pasiva: The nurse checked the vital signs. → The vital signs were checked."] }
+  ],
+  quiz: [
+    { q: "¿Cuál es la voz pasiva de 'The nurse gave the medicine'?",
+      opts: ["The medicine gave the nurse.", "The medicine was given by the nurse.", "The nurse was given the medicine.", "The medicine is give by the nurse."],
+      a: 1, why: "En pasiva, el objeto pasa a ser sujeto: The medicine was given by the nurse. 'Was given' es to be en pasado + participio de give (given).",
+      ex: "Ejemplo: Active: The doctor examined the patient. Passive: The patient was examined by the doctor.",
+      extra: { q: "¿Cuál es la voz pasiva de 'The nurse cleaned the wound'?", opts: ["The wound cleaned the nurse.", "The wound was cleaned by the nurse.", "The nurse was cleaned the wound.", "The wound is clean by the nurse."], a: 1, why: "The wound was cleaned by the nurse: to be en pasado (was) + participio de clean (cleaned)." } },
+    { q: "Completa: The patient ___ admitted yesterday.",
+      opts: ["is", "was", "were", "be"],
+      a: 1, why: "Es pasado: The patient was admitted yesterday. Con 'the patient' (singular) se usa 'was'.",
+      ex: "Ejemplo: The vital signs were taken every 4 hours.",
+      extra: { q: "Completa: The vital signs ___ checked every 4 hours.", opts: ["is", "was", "are", "be"], a: 2, why: "'The vital signs' es plural: The vital signs are checked every 4 hours." } },
+    { q: "¿Por qué se usa la voz pasiva en los reportes clínicos?",
+      opts: ["Porque es más corta", "Porque lo importante es el paciente y la acción, no quién la hizo", "Porque es más fácil", "Porque no se sabe escribir en activa"],
+      a: 1, why: "En los reportes clínicos lo importante es qué le pasó al paciente y qué se hizo, no quién lo hizo. Por eso la pasiva es el estilo habitual en enfermería y medicina.",
+      ex: "Ejemplo: The medication was administered at 10:00. (No importa quién la dio, importa que se dio a las 10:00).",
+      extra: { q: "¿Cómo se dice 'Las manos deben lavarse' en inglés?", opts: ["Hands must wash.", "Hands must be washed.", "Hands must washed.", "Hands are wash."], a: 1, why: "'Hands must be washed' es la pasiva con must: must + be + participio." } },
+    { q: "¿Cuál frase está en voz pasiva?",
+      opts: ["The nurse is checking the patient.", "The patient is being checked by the nurse.", "The patient checks the nurse.", "The nurse checks the patient."],
+      a: 1, why: "'The patient is being checked by the nurse' es pasiva en presente continuo: is being + participio. Las demás son activas.",
+      ex: "Ejemplo: The wound is being dressed. — La herida está siendo curada.",
+      extra: { q: "¿Cuál es el participio de 'take'?", opts: ["took", "taked", "taken", "taking"], a: 2, why: "El participio de 'take' es 'taken': The vital signs were taken." } },
+    { q: "Escribe en voz pasiva: 'The nurse checked the vital signs.'",
+      type: "write", accepted: ["the vital signs were checked by the nurse", "the vital signs were checked"],
+      keywords: ["vital signs", "were checked"],
+      correct: "The vital signs were checked by the nurse.",
+      why: "En voz pasiva: The vital signs were checked by the nurse. El objeto (vital signs) pasa a ser sujeto y el verbo es was/were + participio.",
+      ex: "Ejemplo: The wound was cleaned by the nurse.",
+      extra: { q: "¿Cómo se dice 'fue admitido' en inglés?", opts: ["Was admitted", "Is admit", "Were admit", "Admitted was"], a: 0, why: "'Was admitted' es la pasiva en pasado: The patient was admitted yesterday." } }
+  ]
+}
+]},
+{ level: "C1", desc: "Avanzado: conectores, matices e inglés médico en profundidad.", lessons: [
+{
+  id: "c1-1", title: "Advanced connectors and nuance", desc: "Conectores avanzados y registro formal en enfermería.",
+  blocks: [
+    { h: "Conectores avanzados", p: ["En nivel C1 ya no basta con 'and' y 'but'. Los conectores avanzados dan precisión y elegancia a tu inglés:", "However (sin embargo), Nevertheless (no obstante), Furthermore (además), Moreover (además), Therefore (por lo tanto), Consequently (en consecuencia), Although (aunque), Despite (a pesar de), Whereas (mientras que), In contrast (en contraste)."], list: ["The patient was tired. However, he refused to rest. — El paciente estaba cansado. Sin embargo, se negó a descansar.", "The wound is healing well. Furthermore, the patient has no fever. — La herida está cicatrizando bien. Además, el paciente no tiene fiebre."] },
+    { h: "Matices: decir lo mismo con más precisión", p: ["En inglés avanzado, la palabra exacta importa. No es lo mismo decir 'The patient is sick' que 'The patient presents with acute abdominal pain and a temperature of 39 °C'.", "En enfermería, la precisión es una habilidad clínica: describe lo que observas, no tu opinión. En lugar de 'He looks bad', escribe: 'The patient appears pale, diaphoretic, and complains of severe chest pain'."] },
+    { h: "Registro formal en enfermería", p: ["En reportes y documentos formales se evita el lenguaje coloquial: no escribas 'The patient is fine', escribe 'The patient is stable and comfortable'.", "Otras expresiones formales: 'The patient reports...' (el paciente refiere...), 'The patient denies...' (el paciente niega...), 'Upon assessment...' (al valorar...), 'It is recommended that...' (se recomienda que...)."], list: ["Informal: The patient feels bad. → Formal: The patient reports severe nausea and dizziness."] },
+    { h: "Expresiones para matizar", p: ["Para matizar usa: It seems that... (parece que...), It is likely that... (es probable que...), There is a possibility that... (existe la posibilidad de que...), To some extent... (hasta cierto punto...).", "Ejemplo: 'The patient's condition seems to be improving, although it is likely that he will need further observation.' Esto es más preciso y honesto que decir 'He is better'."] },
+    { h: "Lectura: nota de enfermería formal", p: ["Lee: \"Upon assessment, the patient appears alert and oriented. He reports a pain level of 4/10 in the lower abdomen. The surgical wound is clean and dry, with no signs of infection. His vital signs are stable. It is recommended that he continue to be monitored every four hours. However, if the pain increases, the physician should be notified immediately.\"", "Practica: reescribe esta frase de forma formal: 'The patient is okay and his wound looks fine.'"] }
+  ],
+  quiz: [
+    { q: "¿Qué conector significa 'sin embargo'?",
+      opts: ["Furthermore", "However", "Therefore", "Moreover"],
+      a: 1, why: "'However' significa sin embargo. 'Furthermore' y 'Moreover' significan además; 'Therefore' significa por lo tanto.",
+      ex: "Ejemplo: The patient was tired. However, he refused to rest.",
+      extra: { q: "¿Qué conector significa 'por lo tanto'?", opts: ["However", "Although", "Therefore", "Despite"], a: 2, why: "'Therefore' significa por lo tanto. 'Although' es aunque y 'Despite' es a pesar de." } },
+    { q: "¿Cuál es la forma más formal de decir 'The patient feels bad'?",
+      opts: ["The patient is not okay.", "The patient reports severe nausea and dizziness.", "The patient is bad.", "The patient doesn't feel good."],
+      a: 1, why: "En el registro formal se describe con precisión lo que el paciente refiere: 'The patient reports severe nausea and dizziness' es profesional y específico.",
+      ex: "Ejemplo: en lugar de 'He looks bad', escribe 'The patient appears pale and diaphoretic'.",
+      extra: { q: "¿Qué significa 'The patient denies pain'?", opts: ["El paciente niega tener dolor", "El paciente tiene mucho dolor", "El paciente pide analgésicos", "El paciente no puede hablar"], a: 0, why: "'To deny' en contexto clínico significa negar: The patient denies pain = El paciente niega tener dolor." } },
+    { q: "Completa: ___ the treatment, the patient is still in pain.",
+      opts: ["However", "Despite", "Therefore", "Furthermore"],
+      a: 1, why: "'Despite' significa a pesar de y va seguido de un sustantivo: Despite the treatment = A pesar del tratamiento. 'However' no va seguido de sustantivo directamente.",
+      ex: "Ejemplo: Despite the medication, the fever continues.",
+      extra: { q: "¿Qué significa 'Although'?", opts: ["Además", "Por lo tanto", "Aunque", "Mientras que"], a: 2, why: "'Although' significa aunque: Although he was tired, he continued working." } },
+    { q: "¿Cuál expresión sirve para matizar una observación clínica?",
+      opts: ["He is better.", "It seems that his condition is improving.", "He is fine.", "Everything is okay."],
+      a: 1, why: "'It seems that his condition is improving' matiza: parece que mejora, sin afirmarlo como un hecho absoluto. En clínica, la precisión y la honestidad son esenciales.",
+      ex: "Ejemplo: It is likely that he will need further observation.",
+      extra: { q: "¿Qué significa 'It is recommended that...'?", opts: ["Está prohibido que...", "Se recomienda que...", "Es obligatorio que...", "Se ignora que..."], a: 1, why: "'It is recommended that...' significa 'se recomienda que...' y es una fórmula formal muy usada en reportes." } },
+    { q: "Escribe en inglés formal: 'El paciente refiere dolor severo.'",
+      type: "write", accepted: ["the patient reports severe pain", "the patient reports severe pain."],
+      keywords: ["patient reports", "severe pain"],
+      correct: "The patient reports severe pain.",
+      why: "En registro formal: The patient reports severe pain. 'Reports' es el verbo formal para 'refiere' en notas clínicas.",
+      ex: "Ejemplo: The patient denies nausea. — El paciente niega náuseas.",
+      extra: { q: "¿Cómo se dice 'al valorar' en inglés formal?", opts: ["When I look", "Upon assessment", "At the moment", "After that"], a: 1, why: "'Upon assessment' es la fórmula formal para 'al valorar' en notas de enfermería." } }
+  ]
+},
+{
+  id: "c1-2", title: "Medical English in depth", desc: "Terminología médica avanzada y un caso clínico en inglés.",
+  blocks: [
+    { h: "Terminología médica: raíces y sufijos", p: ["Gran parte del vocabulario médico viene del latín y el griego. Conocer las raíces te permite adivinar el significado de muchas palabras:", "Raíces: cardi- (corazón), pulmon- (pulmón), hepat- (hígado), nephr- (riñón), derm- (piel), neur- (nervio), hem- (sangre). Sufijos: -itis (inflamación), -ectomy (extirpación), -algia (dolor), -emia (en la sangre), -pnea (respiración)."], list: ["Carditis = inflamación del corazón. Nephrectomy = extirpación del riñón. Dyspnea = dificultad para respirar."] },
+    { h: "Abreviaturas clínicas frecuentes", p: ["En los hospitales se usan abreviaturas en inglés. Las más comunes:", "BP = blood pressure (presión arterial), HR = heart rate (frecuencia cardiaca), RR = respiratory rate (frecuencia respiratoria), SpO2 = oxygen saturation, IV = intravenous, PO = by mouth (vía oral), BID = twice a day (dos veces al día), PRN = as needed (según necesidad), NPO = nothing by mouth (ayuno)."], list: ["Ejemplo: 'Give paracetamol 500 mg PO PRN for pain.' = Dar paracetamol 500 mg por vía oral según necesidad para el dolor."] },
+    { h: "Caso clínico: lectura", p: ["Lee el caso: \"A 68-year-old man was admitted to the emergency department with chest pain and shortness of breath. His blood pressure was 160/95 mmHg, his heart rate was 110 beats per minute, and his oxygen saturation was 91% on room air. The electrocardiogram showed signs of ischemia. The patient was given oxygen by nasal cannula and was monitored continuously. The physician was notified immediately.\"", "Vocabulario clave: chest pain (dolor de pecho), shortness of breath (falta de aire), room air (aire ambiente), ischemia (isquemia), continuously (continuamente)."] },
+    { h: "Comprensión del caso", p: ["Preguntas para pensar: ¿Por qué llegó el paciente a urgencias? ¿Qué signos vitales estaban alterados? ¿Qué se le administró y por qué?", "Respuestas: llegó por dolor de pecho y falta de aire. Tenía presión alta (160/95), taquicardia (110 lpm) y SpO2 baja (91%). Se le dio oxígeno por cánula nasal y se le monitorizó continuamente. El electrocardiograma mostró isquemia."] },
+    { h: "Escribir un reporte en inglés", p: ["Un reporte corto en inglés sigue este orden: quién es el paciente, por qué llegó, qué se observó (signos vitales), qué se hizo y cómo está ahora.", "Ejemplo: \"A 68-year-old man was admitted with chest pain. His vital signs were: BP 160/95, HR 110, SpO2 91%. Oxygen was administered by nasal cannula. The patient is now stable and under continuous monitoring.\" Practica: escribe un reporte de 3 frases sobre un paciente imaginario."] }
+  ],
+  quiz: [
+    { q: "¿Qué significa el sufijo '-itis'?",
+      opts: ["Dolor", "Inflamación", "Extirpación", "En la sangre"],
+      a: 1, why: "El sufijo -itis significa inflamación: carditis es inflamación del corazón, gastritis es inflamación del estómago.",
+      ex: "Ejemplo: dermatitis = inflamación de la piel.",
+      extra: { q: "¿Qué significa 'nephrectomy'?", opts: ["Inflamación del riñón", "Dolor de riñón", "Extirpación del riñón", "Piedra en el riñón"], a: 2, why: "Nephr- es riñón y -ectomy es extirpación: nephrectomy es la extirpación del riñón." } },
+    { q: "¿Qué significa la abreviatura 'PRN'?",
+      opts: ["Dos veces al día", "Según necesidad", "Por vía oral", "Ayuno"],
+      a: 1, why: "PRN viene del latín 'pro re nata' y significa 'as needed', según necesidad. BID es dos veces al día, PO es por vía oral y NPO es ayuno.",
+      ex: "Ejemplo: 'Paracetamol 500 mg PO PRN for pain' = paracetamol por vía oral según necesidad para el dolor.",
+      extra: { q: "¿Qué significa 'NPO'?", opts: ["Por vía oral", "Nada por boca (ayuno)", "Dos veces al día", "Por vía intravenosa"], a: 1, why: "NPO significa 'nothing by mouth', nada por boca: el paciente debe estar en ayuno." } },
+    { q: "En el caso clínico, ¿qué valor estaba alterado?",
+      opts: ["Ninguno, todo era normal", "Presión arterial 160/95, frecuencia cardiaca 110 y SpO2 91%", "Solo la temperatura", "Solo el peso"],
+      a: 1, why: "El paciente tenía presión arterial alta (160/95), taquicardia (110 lpm) y SpO2 baja (91% en aire ambiente). Todo estaba alterado y por eso se le dio oxígeno y se avisó al médico.",
+      ex: "Ejemplo: SpO2 de 91% es baja: lo normal es 95 a 100%.",
+      extra: { q: "¿Qué mostró el electrocardiograma del paciente?", opts: ["Nada anormal", "Signos de isquemia", "Un corazón sano", "Una fractura"], a: 1, why: "El electrocardiograma mostró signos de isquemia: falta de flujo de sangre en el corazón." } },
+    { q: "¿Qué significa 'shortness of breath'?",
+      opts: ["Dolor de pecho", "Falta de aire / dificultad para respirar", "Tos seca", "Dolor de cabeza"],
+      a: 1, why: "'Shortness of breath' significa falta de aire o dificultad para respirar. Es un síntoma clave en urgencias.",
+      ex: "Ejemplo: The patient complains of shortness of breath. — El paciente se queja de falta de aire.",
+      extra: { q: "¿Qué significa 'room air'?", opts: ["Aire acondicionado", "Aire ambiente (sin oxígeno extra)", "Aire de la habitación del paciente", "Aire contaminado"], a: 1, why: "'Room air' significa aire ambiente, sin oxígeno suplementario: SpO2 91% on room air = 91% respirando aire ambiente." } },
+    { q: "Escribe en inglés: 'El paciente fue admitido con dolor de pecho.'",
+      type: "write", accepted: ["the patient was admitted with chest pain", "the patient was admitted with chest pain."],
+      keywords: ["patient was admitted", "chest pain"],
+      correct: "The patient was admitted with chest pain.",
+      why: "En inglés: The patient was admitted with chest pain. Es voz pasiva en pasado: was admitted.",
+      ex: "Ejemplo: The patient was admitted yesterday with a fever.",
+      extra: { q: "¿Qué significa 'dyspnea'?", opts: ["Dolor de cabeza", "Dificultad para respirar", "Dolor de estómago", "Inflamación del corazón"], a: 1, why: "Dys- significa dificultad y -pnea es respiración: dyspnea es dificultad para respirar." } }
+  ]
+}
+]}
+];
+
+/* ---------------- DATOS: INGLÉS MÉDICO ---------------- */
+var MEDICAL = [
+{
+  id: "med-1", icon: "🫀", title: "Body parts and symptoms", desc: "Partes del cuerpo, síntomas y cómo preguntar por el dolor.",
+  blocks: [
+    { h: "Partes del cuerpo", p: ["Vocabulario básico del cuerpo: head (cabeza), eye (ojo), ear (oído), nose (nariz), mouth (boca), neck (cuello), shoulder (hombro), arm (brazo), hand (mano), chest (pecho), abdomen / stomach (abdomen / estómago), back (espalda), leg (pierna), knee (rodilla), foot (pie), toe (dedo del pie), finger (dedo de la mano).", "En enfermería también usamos: heart (corazón), lungs (pulmones), liver (hígado), kidney (riñón), skin (piel), bone (hueso), muscle (músculo), blood (sangre)."] },
+    { h: "Síntomas frecuentes", p: ["Síntomas que los pacientes reportan: pain (dolor), fever (fiebre), cough (tos), nausea (náuseas), dizziness (mareo), headache (dolor de cabeza), stomachache (dolor de estómago), sore throat (dolor de garganta), shortness of breath (falta de aire), fatigue (cansancio), swelling (hinchazón), rash (sarpullido)."], list: ["I have a headache. — Tengo dolor de cabeza.", "I feel nauseous. — Siento náuseas."] },
+    { h: "Preguntar por el dolor", p: ["La pregunta clave es: Where does it hurt? (¿Dónde le duele?). Otras preguntas útiles:", "What kind of pain is it? (¿Qué tipo de dolor es?). Is it sharp or dull? (¿Es agudo o sordo?). On a scale of 0 to 10, how bad is the pain? (Del 0 al 10, ¿qué tan fuerte es el dolor?). When did the pain start? (¿Cuándo empezó el dolor?)."], list: ["It hurts here. — Me duele aquí.", "The pain is 8 out of 10. — El dolor es 8 de 10."] },
+    { h: "Describir el dolor", p: ["Tipos de dolor: sharp (agudo, punzante), dull (sordo), throbbing (pulsante), burning (ardor), constant (constante), intermittent (intermitente).", "Ejemplo: The patient reports a sharp pain in the lower abdomen. The pain is constant and it is 8 out of 10."] },
+    { h: "Diálogo: valoración del dolor", p: ["Lee: \"— Good morning. Where does it hurt? — My stomach hurts. — What kind of pain is it? — It is a sharp pain. — On a scale of 0 to 10, how bad is it? — It is 7. — When did it start? — Yesterday morning. — Thank you. I am going to inform the doctor.\"", "Practica: pregunta en inglés por el dolor de un paciente imaginario."] }
+  ],
+  quiz: [
+    { q: "¿Cómo preguntas '¿Dónde le duele?' en inglés?",
+      opts: ["Where is your pain?", "Where does it hurt?", "What hurts you?", "Where do you hurt?"],
+      a: 1, why: "'Where does it hurt?' es la pregunta habitual para localizar el dolor. 'Where is your pain?' también se entiende, pero la forma más natural es 'Where does it hurt?'.",
+      ex: "Ejemplo: — Where does it hurt? — My stomach hurts.",
+      extra: { q: "¿Cómo se dice 'Me duele el estómago'?", opts: ["My stomach hurts.", "My stomach is hurting me.", "I hurt my stomach.", "My stomach pains."], a: 0, why: "'My stomach hurts' es la forma natural: el sujeto es la parte del cuerpo + hurts." } },
+    { q: "¿Qué significa 'headache'?",
+      opts: ["Dolor de estómago", "Dolor de cabeza", "Dolor de garganta", "Dolor de pecho"],
+      a: 1, why: "'Head' es cabeza y '-ache' es dolor: headache es dolor de cabeza. Stomachache es dolor de estómago y toothache es dolor de muela.",
+      ex: "Ejemplo: I have a headache. — Tengo dolor de cabeza.",
+      extra: { q: "¿Cómo se dice 'dolor de garganta'?", opts: ["Sore throat", "Throat pain", "Neck ache", "Sore neck"], a: 0, why: "'Sore throat' es dolor de garganta." } },
+    { q: "Completa: On a scale of 0 to 10, how bad ___ the pain?",
+      opts: ["are", "is", "do", "does"],
+      a: 1, why: "Con 'the pain' (singular) se usa 'is': How bad is the pain? Es la pregunta estándar para medir la intensidad del dolor.",
+      ex: "Ejemplo: The pain is 8 out of 10.",
+      extra: { q: "¿Qué significa 'sharp pain'?", opts: ["Dolor sordo", "Dolor agudo o punzante", "Dolor leve", "Dolor constante"], a: 1, why: "'Sharp pain' es un dolor agudo, punzante. 'Dull pain' es un dolor sordo." } },
+    { q: "¿Qué significa 'shortness of breath'?",
+      opts: ["Tos seca", "Falta de aire", "Dolor de pecho", "Mareo"],
+      a: 1, why: "'Shortness of breath' es falta de aire o dificultad para respirar. Es uno de los síntomas más importantes en urgencias.",
+      ex: "Ejemplo: The patient complains of shortness of breath.",
+      extra: { q: "¿Cómo se dice 'Me siento mareada'?", opts: ["I feel dizzy.", "I feel sleepy.", "I feel hungry.", "I feel tired."], a: 0, why: "'I feel dizzy' significa me siento mareada. 'Sleepy' es con sueño, 'hungry' es con hambre y 'tired' es cansada." } },
+    { q: "Escribe en inglés: '¿Dónde le duele?'",
+      type: "write", accepted: ["where does it hurt", "where does it hurt?"],
+      keywords: ["where does it hurt"],
+      correct: "Where does it hurt?",
+      why: "En inglés: Where does it hurt? Es la pregunta clave para localizar el dolor de un paciente.",
+      ex: "Ejemplo: — Where does it hurt? — My leg hurts.",
+      extra: { q: "¿Cómo se dice 'rodilla' en inglés?", opts: ["Knee", "Toe", "Elbow", "Shoulder"], a: 0, why: "'Knee' es rodilla. 'Toe' es dedo del pie, 'elbow' es codo y 'shoulder' es hombro." } }
+  ]
+},
+{
+  id: "med-2", icon: "💬", title: "Interviewing a patient", desc: "Frases para entrevistar a un paciente: alergias, medicamentos y antecedentes.",
+  blocks: [
+    { h: "Empezar la entrevista", p: ["Frases para empezar con amabilidad: Hello, my name is Paulina. I am your nurse today. (Hola, me llamo Paulina. Soy su enfermera hoy).", "How are you feeling today? (¿Cómo se siente hoy?). I am going to ask you some questions about your health. (Le voy a hacer algunas preguntas sobre su salud). Is that okay? (¿Está bien?)."] },
+    { h: "Alergias", p: ["Preguntas sobre alergias: Do you have any allergies? (¿Tiene alguna alergia?). Are you allergic to any medication? (¿Es alérgico a algún medicamento?).", "Respuestas: I am allergic to penicillin. (Soy alérgico a la penicilina). I am allergic to peanuts. (Soy alérgico al cacahuate). No, I don't have any allergies. (No, no tengo alergias)."], list: ["Allergy (alergia), allergic (alérgico), penicillin (penicilina), peanuts (cacahuates)."] },
+    { h: "Medicamentos y antecedentes", p: ["Preguntas sobre medicamentos: Are you taking any medication? (¿Está tomando algún medicamento?). What medication do you take? (¿Qué medicamento toma?). How often do you take it? (¿Con qué frecuencia lo toma?).", "Preguntas sobre antecedentes: Do you have diabetes? (¿Tiene diabetes?). Do you have high blood pressure? (¿Tiene presión alta?). Have you had surgery before? (¿Ha tenido alguna cirugía?). Do you smoke? (¿Fuma?). Do you drink alcohol? (¿Toma alcohol?)."] },
+    { h: "Frases útiles durante la entrevista", p: ["Para tranquilizar: Don't worry, this won't hurt much. (No se preocupe, esto no dolerá mucho). Take a deep breath. (Respire profundo). Please, lie down. (Por favor, acuéstese).", "Para entender: Could you repeat that, please? (¿Podría repetir eso, por favor?). I understand. (Entiendo). Let me check. (Déjeme verificar)."] },
+    { h: "Diálogo: entrevista completa", p: ["Lee: \"— Hello, my name is Paulina. I am your nurse today. How are you feeling? — I have a headache and I feel dizzy. — I am sorry to hear that. Do you have any allergies? — Yes, I am allergic to penicillin. — Are you taking any medication? — Yes, I take medicine for high blood pressure. — Thank you. I am going to inform the doctor.\"", "Practica: entrevista a un paciente imaginario en inglés, preguntando por alergias y medicamentos."] }
+  ],
+  quiz: [
+    { q: "¿Cómo preguntas '¿Tiene alguna alergia?' en inglés?",
+      opts: ["Do you have any allergies?", "Are you allergy?", "You have allergies?", "Do you allergic?"],
+      a: 0, why: "'Do you have any allergies?' es la pregunta correcta. 'Allergy' es el sustantivo (alergia) y 'allergic' es el adjetivo (alérgico).",
+      ex: "Ejemplo: Are you allergic to any medication? — ¿Es alérgico a algún medicamento?",
+      extra: { q: "¿Cómo se dice 'Soy alérgica a la penicilina'?", opts: ["I am allergy to penicillin.", "I am allergic to penicillin.", "I have allergy penicillin.", "I allergic penicillin."], a: 1, why: "'I am allergic to penicillin' es la forma correcta: to be + allergic + to." } },
+    { q: "¿Cómo preguntas '¿Está tomando algún medicamento?'?",
+      opts: ["Do you take medication?", "Are you taking any medication?", "You taking medication?", "Does you take medication?"],
+      a: 1, why: "'Are you taking any medication?' usa el presente continuo para preguntar por algo que está pasando ahora. 'Do you take medication?' también es correcta para preguntar por un hábito.",
+      ex: "Ejemplo: What medication do you take? — ¿Qué medicamento toma?",
+      extra: { q: "¿Qué significa 'How often do you take it?'", opts: ["¿Cuánto toma?", "¿Con qué frecuencia lo toma?", "¿Por qué lo toma?", "¿Dónde lo toma?"], a: 1, why: "'How often' pregunta por la frecuencia: How often do you take it? = ¿Con qué frecuencia lo toma?" } },
+    { q: "¿Cómo se dice 'Respire profundo' en inglés?",
+      opts: ["Breathe deeply.", "Take a deep breath.", "Breath deep.", "Both A and B are correct."],
+      a: 3, why: "Las dos formas son correctas y muy usadas: 'Take a deep breath' y 'Breathe deeply'. En enfermería se escucha mucho 'Take a deep breath'.",
+      ex: "Ejemplo: Take a deep breath and relax. — Respire profundo y relájese.",
+      extra: { q: "¿Cómo se dice 'No se preocupe' en inglés?", opts: ["Don't worry.", "Not worry.", "No worry.", "Don't worried."], a: 0, why: "'Don't worry' es la forma correcta y más usada." } },
+    { q: "¿Cómo preguntas '¿Ha tenido alguna cirugía?'?",
+      opts: ["Did you have surgery?", "Have you had surgery before?", "Do you have surgery?", "Are you having surgery?"],
+      a: 1, why: "'Have you had surgery before?' usa el presente perfecto porque pregunta por una experiencia, sin decir cuándo. 'Did you have surgery?' también es posible si preguntas por un momento específico.",
+      ex: "Ejemplo: Have you ever had surgery? — ¿Alguna vez ha tenido una cirugía?",
+      extra: { q: "¿Cómo se dice 'presión alta' en inglés?", opts: ["High blood pressure", "High pressure blood", "Blood high pressure", "Pressure high"], a: 0, why: "'High blood pressure' es presión arterial alta. También se dice 'hypertension'." } },
+    { q: "Escribe en inglés: '¿Es alérgico a algún medicamento?'",
+      type: "write", accepted: ["are you allergic to any medication", "are you allergic to any medication?", "are you allergic to some medication"],
+      keywords: ["allergic", "medication"],
+      correct: "Are you allergic to any medication?",
+      why: "En inglés: Are you allergic to any medication? 'Allergic' es alérgico y 'any medication' es algún medicamento.",
+      ex: "Ejemplo: Do you have any allergies? — ¿Tiene alguna alergia?",
+      extra: { q: "¿Cómo se dice 'Déjeme verificar' en inglés?", opts: ["Let me check.", "Let me see check.", "I check let me.", "Let check me."], a: 0, why: "'Let me check' significa déjeme verificar. Es una frase muy útil en la entrevista." } }
+  ]
+}
+];
+
+/* ---------------- DATOS: TARJETAS DE INGLÉS ---------------- */
+var CARDS_EN = {
+  "A1": [
+    { f: "Hello", b: "Hola" },
+    { f: "I am a nurse.", b: "Yo soy enfermera." },
+    { f: "What is your name?", b: "¿Cómo te llamas?" },
+    { f: "Nice to meet you.", b: "Mucho gusto." },
+    { f: "I get up at 6:00.", b: "Me levanto a las 6:00." },
+    { f: "She studies English every day.", b: "Ella estudia inglés todos los días." },
+    { f: "Do you study English?", b: "¿Estudias inglés?" },
+    { f: "My mother is a teacher.", b: "Mi mamá es maestra." },
+    { f: "twenty", b: "veinte" },
+    { f: "always / sometimes / never", b: "siempre / a veces / nunca" }
+  ],
+  "A2": [
+    { f: "I went to the hospital yesterday.", b: "Fui al hospital ayer." },
+    { f: "She studied English last night.", b: "Ella estudió inglés anoche." },
+    { f: "Did you go to school?", b: "¿Fuiste a la escuela?" },
+    { f: "two days ago", b: "hace dos días" },
+    { f: "I am studying now.", b: "Estoy estudiando ahora." },
+    { f: "I am going to study tonight.", b: "Voy a estudiar esta noche." },
+    { f: "patient", b: "paciente" },
+    { f: "appointment", b: "cita (médica)" },
+    { f: "homework", b: "tarea (de la escuela)" },
+    { f: "take → took", b: "tomar/llevar → tomó/llevó" }
+  ],
+  "B1": [
+    { f: "I have studied nursing for two years.", b: "He estudiado enfermería por dos años." },
+    { f: "Have you ever been to a hospital?", b: "¿Alguna vez has estado en un hospital?" },
+    { f: "I have never smoked.", b: "Nunca he fumado." },
+    { f: "You should drink more water.", b: "Deberías tomar más agua." },
+    { f: "Running is healthier than smoking.", b: "Correr es más saludable que fumar." },
+    { f: "She is the best nurse.", b: "Ella es la mejor enfermera." },
+    { f: "for / since", b: "for + período (for two years) / since + momento (since 2020)" },
+    { f: "I have just finished.", b: "Acabo de terminar." },
+    { f: "You shouldn't eat too much sugar.", b: "No deberías comer demasiada azúcar." },
+    { f: "better / the best", b: "mejor / el mejor (de good)" }
+  ],
+  "MED": [
+    { f: "Where does it hurt?", b: "¿Dónde le duele?" },
+    { f: "headache", b: "dolor de cabeza" },
+    { f: "sore throat", b: "dolor de garganta" },
+    { f: "shortness of breath", b: "falta de aire" },
+    { f: "I feel dizzy.", b: "Me siento mareada." },
+    { f: "Do you have any allergies?", b: "¿Tiene alguna alergia?" },
+    { f: "I am allergic to penicillin.", b: "Soy alérgica a la penicilina." },
+    { f: "Are you taking any medication?", b: "¿Está tomando algún medicamento?" },
+    { f: "Take a deep breath.", b: "Respire profundo." },
+    { f: "On a scale of 0 to 10, how bad is the pain?", b: "Del 0 al 10, ¿qué tan fuerte es el dolor?" },
+    { f: "high blood pressure", b: "presión arterial alta" },
+    { f: "Have you had surgery before?", b: "¿Ha tenido alguna cirugía?" },
+    { f: "sharp pain / dull pain", b: "dolor agudo / dolor sordo" },
+    { f: "Don't worry.", b: "No se preocupe." },
+    { f: "How are you feeling today?", b: "¿Cómo se siente hoy?" }
+  ]
+};
+
+/* ---------------- LÓGICA DE LA APP ---------------- */
+var returnTo = "home";
+var currentLesson = null;   // {kind, id, data}
+var quizState = null;       // {kind, id, title, questions, idx, score}
+var cardState = null;       // {deckId, title, cards, idx, flipped}
+
+function esc(s) {
+  return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+function norm(s) {
+  return String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9 ]/g, " ").replace(/\s+/g, " ").trim();
+}
+function $(id) { return document.getElementById(id); }
+
+var SCREENS = ["home", "nursing", "english", "medical", "lesson", "quiz", "decks", "cards", "progress"];
+function go(screen) {
+  SCREENS.forEach(function (s) {
+    var el = $("screen-" + s);
+    if (el) el.classList.toggle("active", s === screen);
+  });
+  ["home", "nursing", "english", "progress"].forEach(function (n) {
+    var b = $("nav-" + n);
+    if (b) b.classList.toggle("active", n === screen);
+  });
+  if (screen === "home") renderHome();
+  if (screen === "nursing") renderNursingList();
+  if (screen === "english") renderEnglishList();
+  if (screen === "medical") renderMedicalList();
+  if (screen === "decks") renderDecksList();
+  if (screen === "progress") renderProgress();
+  window.scrollTo(0, 0);
+}
+function volver() { go(returnTo); }
+function salirQuiz() { if (currentLesson) { openLesson(currentLesson.kind, currentLesson.id); } else { go(returnTo); } }
+
+/* ---- Listas ---- */
+function lessonDone(id) { return !!progress.lessons[id]; }
+function renderNursingList() {
+  var html = "";
+  NURSING.forEach(function (t) {
+    html += '<div class="item" onclick="openLesson(\'nursing\', \'' + t.id + '\')">'
+      + '<span class="icono">' + t.icon + '</span>'
+      + '<div><div class="titulo">' + esc(t.title) + '</div><div class="desc">' + esc(t.desc) + '</div></div>'
+      + (lessonDone(t.id) ? '<span class="check">✔</span>' : '')
+      + '</div>';
+  });
+  $("nursing-list").innerHTML = html;
+}
+function renderEnglishList() {
+  var html = "";
+  ENGLISH.forEach(function (nivel) {
+    html += '<div class="card"><span class="tag">NIVEL ' + nivel.level + '</span><h3>' + nivel.level + ' — ' + esc(nivel.desc) + '</h3>';
+    nivel.lessons.forEach(function (l) {
+      html += '<div class="lista-temas"><div class="item" onclick="openLesson(\'english\', \'' + l.id + '\')">'
+        + '<span class="icono">📖</span>'
+        + '<div><div class="titulo">' + esc(l.title) + '</div><div class="desc">' + esc(l.desc) + '</div></div>'
+        + (lessonDone(l.id) ? '<span class="check">✔</span>' : '')
+        + '</div></div>';
+    });
+    html += '<button class="btn blanco" onclick="openDeck(\'en-' + nivel.level + '\')">🗂️ Tarjetas del nivel ' + nivel.level + '</button></div>';
+  });
+  $("english-list").innerHTML = html;
+}
+function renderMedicalList() {
+  var html = "";
+  MEDICAL.forEach(function (t) {
+    html += '<div class="item" onclick="openLesson(\'medical\', \'' + t.id + '\')">'
+      + '<span class="icono">' + t.icon + '</span>'
+      + '<div><div class="titulo">' + esc(t.title) + '</div><div class="desc">' + esc(t.desc) + '</div></div>'
+      + (lessonDone(t.id) ? '<span class="check">✔</span>' : '')
+      + '</div>';
+  });
+  html += '<div class="card"><h3>🗂️ Tarjetas de inglés médico</h3><p>15 tarjetas: partes del cuerpo, síntomas y frases de la entrevista.</p>'
+    + '<button class="btn blanco" onclick="openDeck(\'en-MED\')">Repasar tarjetas de inglés médico</button></div>';
+  $("medical-list").innerHTML = html;
+}
+function renderDecksList() {
+  var html = "";
+  NURSING.forEach(function (t) {
+    html += '<div class="item" onclick="openDeck(\'nur-' + t.id + '\')">'
+      + '<span class="icono">' + t.icon + '</span>'
+      + '<div><div class="titulo">' + esc(t.title) + '</div><div class="desc">8 tarjetas de repaso</div></div></div>';
+  });
+  ["A1", "A2", "B1"].forEach(function (nv) {
+    html += '<div class="item" onclick="openDeck(\'en-' + nv + '\')">'
+      + '<span class="icono">📚</span>'
+      + '<div><div class="titulo">Inglés nivel ' + nv + '</div><div class="desc">10 tarjetas de vocabulario</div></div></div>';
+  });
+  html += '<div class="item" onclick="openDeck(\'en-MED\')">'
+    + '<span class="icono">🏥</span>'
+    + '<div><div class="titulo">Inglés médico</div><div class="desc">15 tarjetas de vocabulario médico</div></div></div>';
+  $("decks-list").innerHTML = html;
+}
+
+/* ---- Lecciones ---- */
+function findLesson(kind, id) {
+  var arr = kind === "nursing" ? NURSING : kind === "medical" ? MEDICAL : null;
+  if (arr) {
+    for (var i = 0; i < arr.length; i++) if (arr[i].id === id) return arr[i];
+  }
+  for (var n = 0; n < ENGLISH.length; n++) {
+    for (var j = 0; j < ENGLISH[n].lessons.length; j++) {
+      if (ENGLISH[n].lessons[j].id === id) return ENGLISH[n].lessons[j];
+    }
+  }
+  return null;
+}
+function openLesson(kind, id) {
+  var lesson = findLesson(kind, id);
+  if (!lesson) return;
+  currentLesson = { kind: kind, id: id, data: lesson };
+  returnTo = kind === "nursing" ? "nursing" : kind === "medical" ? "medical" : "english";
+  var html = "<h2>" + esc(lesson.title) + "</h2>";
+  lesson.blocks.forEach(function (b) {
+    html += '<div class="card"><h3>' + esc(b.h) + "</h3>";
+    (b.p || []).forEach(function (par) {
+      if (par.indexOf("—") !== -1 && par.length < 220) {
+        html += '<div class="ingles-ejemplo">' + esc(par) + "</div>";
+      } else {
+        html += "<p>" + esc(par) + "</p>";
+      }
+    });
+    if (b.list) {
+      html += "<ul>";
+      b.list.forEach(function (li) { html += "<li>" + esc(li) + "</li>"; });
+      html += "</ul>";
+    }
+    html += "</div>";
+  });
+  var done = lessonDone(id);
+  html += '<button class="btn" onclick="startQuiz()">📝 Hacer cuestionario (' + lesson.quiz.length + ' preguntas)</button>';
+  if (kind === "nursing") {
+    html += '<button class="btn lila" onclick="openDeck(\'nur-' + id + '\')">🗂️ Repasar tarjetas de este tema</button>';
+  }
+  if (!done) {
+    html += '<button class="btn verde" onclick="completarLeccion()">✔ Marcar lección como completada</button>';
+  } else {
+    html += '<div class="nota">✔ Lección completada. ¡Muy bien! 💗</div>';
+  }
+  $("lesson-content").innerHTML = html;
+  go("lesson");
+}
+function completarLeccion() {
+  if (!currentLesson) return;
+  progress.lessons[currentLesson.id] = true;
+  guardarProgreso();
+  openLesson(currentLesson.kind, currentLesson.id);
+}
+
+/* ---- Cuestionarios con Yoe ---- */
+function startQuiz() {
+  if (!currentLesson) return;
+  quizState = {
+    kind: currentLesson.kind, id: currentLesson.id,
+    title: currentLesson.data.title,
+    questions: currentLesson.data.quiz, idx: 0, score: 0
+  };
+  renderQuestion();
+  go("quiz");
+}
+function renderQuestion() {
+  var q = quizState.questions[quizState.idx];
+  var html = '<h2>📝 ' + esc(quizState.title) + "</h2>"
+    + '<p class="quiz-progreso">Pregunta ' + (quizState.idx + 1) + " de " + quizState.questions.length + "</p>"
+    + '<div class="card"><p class="pregunta">' + esc(q.q) + "</p>";
+  if (q.type === "write") {
+    html += '<input type="text" id="respuesta-escrita" placeholder="Escribe tu respuesta aquí..." autocomplete="off">'
+      + '<button class="btn" onclick="revisarEscrita()">Revisar mi respuesta</button>';
+  } else {
+    q.opts.forEach(function (op, i) {
+      html += '<button class="opt-btn" onclick="responderMC(' + i + ')">' + esc(op) + "</button>";
+    });
+  }
+  html += '</div><div id="yoe-zona"></div>';
+  $("quiz-content").innerHTML = html;
+  var input = $("respuesta-escrita");
+  if (input) input.focus();
+}
+function yoeCard(resultado, clase, porQue, correcta, ejemplo, conExtra, esUltima) {
+  var html = '<div class="yoe"><h3>💜 Yoe dice:</h3>'
+    + '<p class="resultado ' + clase + '">' + resultado + "</p>"
+    + '<p><span class="etiqueta">Por qué:</span> ' + esc(porQue) + "</p>"
+    + '<p><span class="etiqueta">Respuesta correcta:</span> ' + esc(correcta) + "</p>"
+    + '<p><span class="etiqueta">Ejemplo:</span> ' + esc(ejemplo) + "</p>"
+    + '<div id="extra-zona"></div>';
+  if (conExtra) {
+    html += '<button class="btn lila" onclick="mostrarExtra()">➕ Practicar más</button>';
+  }
+  html += '<button class="btn" onclick="siguientePregunta()">' + (esUltima ? "Ver mi resultado 💗" : "Siguiente pregunta →") + "</button></div>";
+  return html;
+}
+function bloquearOpciones() {
+  var btns = document.querySelectorAll("#quiz-content .opt-btn");
+  btns.forEach(function (b) { b.disabled = true; });
+}
+function responderMC(i) {
+  var q = quizState.questions[quizState.idx];
+  bloquearOpciones();
+  var btns = document.querySelectorAll("#quiz-content .opt-btn");
+  btns.forEach(function (b, j) {
+    if (j === q.a) b.classList.add("correcta");
+    if (j === i && i !== q.a) b.classList.add("incorrecta");
+  });
+  var esUltima = quizState.idx === quizState.questions.length - 1;
+  if (i === q.a) {
+    quizState.score++;
+    $("yoe-zona").innerHTML = yoeCard("✔ ¡Correcto! Muy bien, Pauli 💗", "ok", q.why, q.opts[q.a], q.ex, !!q.extra, esUltima);
+  } else {
+    $("yoe-zona").innerHTML = yoeCard("❌ Incorrecto, pero no pasa nada: vamos a aprenderlo 💗", "no", q.why, q.opts[q.a], q.ex, !!q.extra, esUltima);
+  }
+  window.scrollTo(0, document.body.scrollHeight);
+}
+function revisarEscrita() {
+  var input = $("respuesta-escrita");
+  var respuesta = input ? input.value : "";
+  var q = quizState.questions[quizState.idx];
+  input.disabled = true;
+  var nResp = norm(respuesta);
+  var esUltima = quizState.idx === quizState.questions.length - 1;
+  var exacta = false;
+  (q.accepted || []).forEach(function (a) { if (norm(a) === nResp) exacta = true; });
+  if (exacta) {
+    quizState.score++;
+    $("yoe-zona").innerHTML = yoeCard("✔ ¡Correcto! Muy bien, Pauli 💗", "ok", q.why, q.correct, q.ex, !!q.extra, esUltima);
+    return;
+  }
+  var coincidencias = 0;
+  (q.keywords || []).forEach(function (kw) { if (nResp.indexOf(norm(kw)) !== -1) coincidencias++; });
+  var umbral = Math.max(1, Math.ceil((q.keywords || []).length / 2));
+  if (coincidencias >= umbral && nResp.length > 0) {
+    $("yoe-zona").innerHTML = yoeCard("🟡 Respuesta ambigua: te acercaste, pero no es exacta", "ambigua",
+      "Tu respuesta (" + esc(respuesta) + ") contiene parte de la idea, pero no coincide con la respuesta esperada. Yoe no inventa correcciones: aquí está la respuesta esperada para que la compares.",
+      q.correct, q.ex, !!q.extra, esUltima);
+  } else {
+    $("yoe-zona").innerHTML = yoeCard("❌ Incorrecto, pero no pasa nada: vamos a aprenderlo 💗", "no",
+      q.why + " Tu respuesta fue: \"" + esc(respuesta) + "\".",
+      q.correct, q.ex, !!q.extra, esUltima);
+  }
+  window.scrollTo(0, document.body.scrollHeight);
+}
+function mostrarExtra() {
+  var q = quizState.questions[quizState.idx];
+  if (!q.extra) return;
+  var ex = q.extra;
+  var html = '<div class="card"><p class="pregunta">➕ Practica más: ' + esc(ex.q) + "</p>";
+  ex.opts.forEach(function (op, i) {
+    html += '<button class="opt-btn" onclick="responderExtra(' + i + ')">' + esc(op) + "</button>";
+  });
+  html += '<div id="extra-feedback"></div></div>';
+  $("extra-zona").innerHTML = html;
+}
+function responderExtra(i) {
+  var q = quizState.questions[quizState.idx];
+  var ex = q.extra;
+  var btns = document.querySelectorAll("#extra-zona .opt-btn");
+  btns.forEach(function (b, j) {
+    b.disabled = true;
+    if (j === ex.a) b.classList.add("correcta");
+    if (j === i && i !== ex.a) b.classList.add("incorrecta");
+  });
+  var ok = i === ex.a;
+  $("extra-feedback").innerHTML = '<div class="yoe"><p class="resultado ' + (ok ? "ok" : "no") + '">'
+    + (ok ? "✔ ¡Correcto!" : "❌ No era esa, pero ya sabes por qué:") + "</p><p>" + esc(ex.why) + "</p></div>";
+}
+function siguientePregunta() {
+  quizState.idx++;
+  if (quizState.idx >= quizState.questions.length) {
+    terminarQuiz();
+  } else {
+    renderQuestion();
+    window.scrollTo(0, 0);
+  }
+}
+function terminarQuiz() {
+  var total = quizState.questions.length;
+  var aciertos = quizState.score;
+  var quizId = "quiz-" + quizState.id;
+  var mejor = progress.quizzes[quizId] || 0;
+  if (aciertos > mejor) progress.quizzes[quizId] = aciertos;
+  guardarProgreso();
+  var pct = Math.round((aciertos / total) * 100);
+  var mensaje = pct === 100 ? "¡Perfecto! ¡100%! Eres increíble, Pauli 💗"
+    : pct >= 80 ? "¡Excelente trabajo! 💗"
+    : pct >= 60 ? "¡Bien hecho! Sigue practicando 💗"
+    : "Buen intento. Repasa la lección y vuelve a intentarlo 💗";
+  var html = '<h2>📝 Resultado del cuestionario</h2><div class="card"><h3>' + esc(quizState.title) + "</h3>"
+    + '<p style="font-size:1.4rem;font-weight:800;">' + aciertos + " de " + total + " correctas (" + pct + "%)</p>"
+    + "<p>" + mensaje + "</p>"
+    + "<p>Tu mejor puntaje en este cuestionario: " + (progress.quizzes[quizId] || 0) + " de " + total + ".</p></div>"
+    + '<button class="btn" onclick="startQuiz()">🔄 Repetir cuestionario</button>'
+    + '<button class="btn lila" onclick="salirQuiz()">← Volver a la lección</button>';
+  $("quiz-content").innerHTML = html;
+}
+
+/* ---- Tarjetas de memoria ---- */
+function getDeck(deckId) {
+  if (deckId.indexOf("nur-") === 0) {
+    var tid = deckId.slice(4);
+    for (var i = 0; i < NURSING.length; i++) {
+      if (NURSING[i].id === tid) return { title: NURSING[i].title, cards: NURSING[i].cards };
+    }
+  }
+  if (deckId.indexOf("en-") === 0) {
+    var nv = deckId.slice(3);
+    var titulos = { "A1": "Inglés nivel A1", "A2": "Inglés nivel A2", "B1": "Inglés nivel B1", "MED": "Inglés médico" };
+    if (CARDS_EN[nv]) return { title: titulos[nv] || ("Inglés " + nv), cards: CARDS_EN[nv] };
+  }
+  return null;
+}
+function openDeck(deckId) {
+  var deck = getDeck(deckId);
+  if (!deck) return;
+  returnTo = "decks";
+  cardState = { deckId: deckId, title: deck.title, cards: deck.cards, idx: 0, flipped: false };
+  renderCard();
+  go("cards");
+}
+function renderCard() {
+  var c = cardState.cards[cardState.idx];
+  var reg = progress.cards[cardState.deckId] || { known: 0, review: 0, seen: {} };
+  var html = "<h2>🗂️ " + esc(cardState.title) + "</h2>"
+    + '<p class="quiz-progreso">Tarjeta ' + (cardState.idx + 1) + " de " + cardState.cards.length + "</p>"
+    + '<div class="flashcard' + (cardState.flipped ? " volteada" : "") + '" onclick="voltearTarjeta()">'
+    + '<div><span class="lado">' + (cardState.flipped ? "RESPUESTA — toca para ver la pregunta" : "PREGUNTA — toca para ver la respuesta") + "</span>"
+    + esc(cardState.flipped ? c.b : c.f) + "</div></div>"
+    + '<button class="btn gris" onclick="moverTarjeta(-1)">← Anterior</button>'
+    + '<button class="btn gris" onclick="moverTarjeta(1)">Siguiente →</button>'
+    + '<button class="btn verde" onclick="marcarTarjeta(\'known\')">✔ La sé</button>'
+    + '<button class="btn lila" onclick="marcarTarjeta(\'review\')">↺ Repasar</button>'
+    + '<p class="progreso-num">En este mazo: ' + reg.known + " que ya sabes · " + reg.review + " para repasar</p>";
+  $("cards-content").innerHTML = html;
+}
+function voltearTarjeta() {
+  cardState.flipped = !cardState.flipped;
+  var reg = progress.cards[cardState.deckId] || { known: 0, review: 0, seen: {} };
+  if (!reg.seen) reg.seen = {};
+  reg.seen[cardState.idx] = true;
+  progress.cards[cardState.deckId] = reg;
+  guardarProgreso();
+  renderCard();
+}
+function moverTarjeta(d) {
+  var n = cardState.cards.length;
+  cardState.idx = (cardState.idx + d + n) % n;
+  cardState.flipped = false;
+  renderCard();
+}
+function marcarTarjeta(tipo) {
+  var reg = progress.cards[cardState.deckId] || { known: 0, review: 0, seen: {} };
+  if (tipo === "known") reg.known = (reg.known || 0) + 1;
+  else reg.review = (reg.review || 0) + 1;
+  progress.cards[cardState.deckId] = reg;
+  guardarProgreso();
+  moverTarjeta(1);
+}
+
+/* ---- Inicio y progreso ---- */
+function totalLecciones() { return NURSING.length + 10 + MEDICAL.length; }
+function contarLecciones(kind) {
+  var ids = [];
+  if (kind === "nursing") NURSING.forEach(function (t) { ids.push(t.id); });
+  if (kind === "english") ENGLISH.forEach(function (n) { n.lessons.forEach(function (l) { ids.push(l.id); }); });
+  if (kind === "medical") MEDICAL.forEach(function (t) { ids.push(t.id); });
+  var hechas = 0;
+  ids.forEach(function (id) { if (progress.lessons[id]) hechas++; });
+  return { hechas: hechas, total: ids.length };
+}
+function renderHome() {
+  var total = totalLecciones();
+  var hechas = Object.keys(progress.lessons).length;
+  var pct = total ? Math.round((hechas / total) * 100) : 0;
+  $("home-barra").style.width = pct + "%";
+  $("home-progreso-texto").textContent = hechas + " de " + total + " lecciones completadas (" + pct + "%)";
+}
+function renderProgress() {
+  var enf = contarLecciones("nursing");
+  var ing = contarLecciones("english");
+  var med = contarLecciones("medical");
+  var total = totalLecciones();
+  var hechas = Object.keys(progress.lessons).length;
+  var pct = total ? Math.round((hechas / total) * 100) : 0;
+  var html = '<div class="card"><h3>Progreso general</h3>'
+    + '<div class="barra-fondo"><div class="barra-relleno" style="width:' + pct + '%"></div></div>'
+    + '<p class="progreso-num">' + hechas + " de " + total + " lecciones (" + pct + "%)</p></div>";
+  html += '<div class="card"><h3>Por sección</h3>'
+    + "<p>🩺 Enfermería: " + enf.hechas + " de " + enf.total + "</p>"
+    + '<div class="barra-fondo"><div class="barra-relleno" style="width:' + (enf.total ? Math.round(enf.hechas / enf.total * 100) : 0) + '%"></div></div>'
+    + "<p>📚 Inglés A1–C1: " + ing.hechas + " de " + ing.total + "</p>"
+    + '<div class="barra-fondo"><div class="barra-relleno" style="width:' + (ing.total ? Math.round(ing.hechas / ing.total * 100) : 0) + '%"></div></div>'
+    + "<p>🏥 Inglés médico: " + med.hechas + " de " + med.total + "</p>"
+    + '<div class="barra-fondo"><div class="barra-relleno" style="width:' + (med.total ? Math.round(med.hechas / med.total * 100) : 0) + '%"></div></div></div>';
+  var quizIds = Object.keys(progress.quizzes);
+  html += '<div class="card"><h3>🏆 Mejores puntajes de cuestionarios</h3>';
+  if (quizIds.length === 0) {
+    html += "<p>Aún no has hecho ningún cuestionario. ¡Empieza con una lección! 💗</p>";
+  } else {
+    quizIds.forEach(function (qid) {
+      var lid = qid.replace("quiz-", "");
+      var lesson = findLesson("nursing", lid) || findLesson("english", lid) || findLesson("medical", lid);
+      var titulo = lesson ? lesson.title : lid;
+      var totalQ = lesson ? lesson.quiz.length : 0;
+      html += "<p>📝 " + esc(titulo) + ": <b>" + progress.quizzes[qid] + " de " + totalQ + "</b></p>";
+    });
+  }
+  html += "</div>";
+  var deckIds = Object.keys(progress.cards);
+  html += '<div class="card"><h3>🗂️ Tarjetas repasadas</h3>';
+  if (deckIds.length === 0) {
+    html += "<p>Aún no has repasado tarjetas.</p>";
+  } else {
+    deckIds.forEach(function (did) {
+      var deck = getDeck(did);
+      var reg = progress.cards[did];
+      var vistas = reg.seen ? Object.keys(reg.seen).length : 0;
+      html += "<p>🗂️ " + esc(deck ? deck.title : did) + ": " + vistas + " vistas · " + (reg.known || 0) + " que ya sabes · " + (reg.review || 0) + " para repasar</p>";
+    });
+  }
+  html += "</div>";
+  $("progress-content").innerHTML = html;
+}
+
+/* ---- Inicio ---- */
+renderHome();
+renderNursingList();
+renderEnglishList();
+renderMedicalList();
+renderDecksList();
+
+/* ---- Service worker (PWA offline) ---- */
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function () {
+    try {
+      navigator.serviceWorker.register("sw.js").then(function () {
+        console.log("Service worker registrado: la app funcionará sin internet.");
+      }).catch(function (err) {
+        console.log("No se pudo registrar el service worker: " + err);
+      });
+    } catch (e) {
+      console.log("Service worker no disponible en este navegador.");
+    }
+  });
+} else {
+  console.log("Este navegador no soporta service workers; la app funciona, pero sin modo offline.");
+}
+</script>
+</body>
+</html>

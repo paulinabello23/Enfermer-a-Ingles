@@ -433,6 +433,2387 @@ window.NURSING_1 = [
             }
           }
         ]
+      },
+      {
+        "id": "fund-historia",
+        "subject": "Fundamentos de enfermería",
+        "title": "Historia y evolución de la Enfermería",
+        "intro": "La Enfermería que hoy se estudia en la universidad no apareció de un día para otro: es el resultado de siglos de cuidado humano, de mujeres y hombres que acompañaron a las personas enfermas, que nacían o que morían, mucho antes de que existieran los hospitales modernos o los títulos profesionales. Conocer esa historia no es un adorno cultural: es entender por qué cuidamos como cuidamos, de dónde vienen nuestras funciones y por qué la Enfermería es hoy una disciplina científica y no solo una serie de tareas.\n\nEn esta lección recorrerás el camino del cuidado desde las prácticas antiguas hasta la profesionalización con Florence Nightingale, la llegada de la Enfermería a México y su evolución hasta convertirse en una profesión universitaria con cuerpo de conocimientos propio. Al final sabrás definir qué es la Enfermería, cuáles son sus objetivos y en qué campos actúa, y podrás explicar por qué el pasado sigue presente en cada valoración, cada cuidado y cada decisión que tomas en la práctica.",
+        "objetivos": [
+          "Describir las etapas principales de la historia del cuidado y de la Enfermería, desde la antigüedad hasta la profesionalización.",
+          "Explicar la aportación de Florence Nightingale y su influencia en la Enfermería moderna.",
+          "Definir la Enfermería, sus objetivos y sus campos de actuación según el Consejo Internacional de Enfermeras.",
+          "Relacionar la evolución histórica de la profesión con el papel actual de la enfermera en México y en el mundo."
+        ],
+        "previos": "Conviene tener una idea general de qué hace una enfermera en un hospital o en la comunidad y haber leído la definición actual de Enfermería. No se necesitan conocimientos de historia previos: cada etapa se explica desde el principio y se conecta con la práctica actual.",
+        "def": "La Enfermería es una disciplina y una profesión de la salud dedicada al cuidado de las personas, las familias y las comunidades. El Consejo Internacional de Enfermeras (CIE) la define como el cuidado autónomo y en colaboración de personas de todas las edades, familias, grupos y comunidades, enfermas o sanas, en todos los contextos, e incluye la promoción de la salud, la prevención de la enfermedad y el cuidado de las personas enfermas, discapacitadas y moribundas. Esta definición subraya tres ideas: el cuidado es el centro de la profesión, la enfermera actúa con autonomía y también en equipo, y su campo abarca desde la salud hasta el final de la vida.\n\nEl objeto de estudio de la Enfermería es el cuidado de la experiencia de salud de la persona. No es lo mismo que la Medicina: mientras la Medicina se centra en el diagnóstico y el tratamiento de la enfermedad, la Enfermería se centra en la respuesta de la persona ante su situación de salud, en su capacidad de autocuidado, en su entorno y en su bienestar. Por eso la enfermera valora cómo vive la persona su enfermedad, qué necesita para recuperarse o para vivir con dignidad, y qué puede hacer por sí misma.\n\nLos objetivos de la Enfermería se resumen en cuatro: promover la salud, prevenir la enfermedad, restaurar la salud cuando se ha perdido y aliviar el sufrimiento, acompañando también a la persona al final de la vida. Estos objetivos se concretan en funciones que la tradición clasifica en asistencial, docente, investigadora y administrativa o de gestión, y que hoy se ejercen en hospitales, centros de salud, escuelas, empresas, domicilios y comunidades. Comprender estos conceptos es la base de toda la asignatura: todo lo que se estudia después —teorías, método, proceso de atención de enfermería, ética— cuelga de esta definición.",
+        "expl": "El cuidado es tan antiguo como la humanidad. En las sociedades antiguas, cuidar a quien estaba enfermo o herido era una tarea familiar y comunitaria, a cargo sobre todo de las mujeres, y se mezclaba con creencias religiosas y mágicas sobre la enfermedad. En Egipto, Grecia y Roma ya existían figuras dedicadas a atender enfermos, y en el mundo cristiano medieval los monasterios y las órdenes religiosas crearon hospitales y hospicios donde el cuidado se entendía como una obra de caridad. Durante siglos, sin embargo, el cuidado no era una profesión: no había formación reglada, ni conocimientos sistemáticos, ni reconocimiento social.\n\nEl cambio decisivo llegó en el siglo XIX con Florence Nightingale (1820-1910). Durante la guerra de Crimea, Nightingale organizó la atención de los soldados heridos en el hospital de Scutari, donde la suciedad, el hacinamiento y la mala alimentación mataban más que las heridas. Ella introdujo medidas que hoy parecen obvias —ventilación, limpieza, agua potable, alimentación adecuada, registro sistemático de los enfermos y de las muertes— y demostró con datos estadísticos que esas medidas reducían la mortalidad. Su obra, Notas sobre enfermería (1859), defendió que el cuidado debía basarse en la observación y en el conocimiento, no solo en la buena voluntad. En 1860 fundó en Londres la primera escuela de Enfermería con formación organizada, y desde ahí el modelo se extendió por Europa y América. Por eso se la considera la fundadora de la Enfermería moderna.\n\nEn el siglo XX la Enfermería se profesionalizó: se crearon escuelas universitarias, se regularon los títulos, se fundaron asociaciones profesionales y se desarrolló la investigación enfermera. En México, la Enfermería se institucionalizó a principios del siglo XX con las primeras escuelas, y a lo largo del siglo fue ganando reconocimiento universitario hasta convertirse en licenciatura; hoy las enfermeras mexicanas trabajan en el primer, segundo y tercer nivel de atención y participan en la docencia, la investigación y la gestión de los servicios de salud. A escala mundial, la Organización Mundial de la Salud ha subrayado en su informe sobre el estado mundial de la Enfermería que sin enfermeras suficientes y bien formadas no hay cobertura universal de salud posible.\n\nEl concepto de Enfermería ha evolucionado con la profesión. En sus inicios se la definía por las tareas que realizaba; hoy se la define por su objeto —el cuidado de la persona— y por su cuerpo de conocimientos propio, organizado en teorías y modelos que se estudiarán en la siguiente lección. Sus objetivos se mantienen: promover la salud, prevenir la enfermedad, restaurar la salud y aliviar el sufrimiento. Y sus campos de actuación se han ampliado: el hospital sigue siendo central, pero la enfermera también actúa en la comunidad, en la salud pública, en la atención primaria, en la salud escolar y laboral, en la docencia y en la investigación.\n\nEn México, la Enfermería siguió un camino parecido: las primeras escuelas surgieron a principios del siglo XX, ligadas a los hospitales y a las órdenes religiosas, y con el tiempo la formación se fue trasladando a las universidades hasta consolidarse como licenciatura. Hoy las enfermeras mexicanas trabajan en los tres niveles de atención —la comunidad y la atención primaria, el hospital general y los servicios especializados—, y participan también en la docencia, la investigación y la gestión. Este crecimiento no fue automático: fue el resultado de generaciones de enfermeras que defendieron su formación, su título y su lugar en el equipo de salud.\n\nEntender esta evolución sirve para la práctica diaria. Cuando una enfermera se lava las manos antes de un procedimiento, está aplicando el legado de Nightingale sobre el entorno; cuando registra con precisión los signos vitales, está usando su idea de la observación sistemática; cuando educa a una familia sobre alimentación, está ejerciendo la función docente que nació con la profesionalización. La historia no es pasado muerto: es la explicación de por qué cada cuidado tiene un fundamento y por qué la enfermera de hoy es una profesional autónoma, con juicio propio, y no una auxiliar de otros profesionales.",
+        "aplicacion": "La historia de la Enfermería se aplica en la práctica cuando la estudiante entiende que cada cuidado que realiza tiene un origen y un porqué. Al conocer el legado de Nightingale sobre el entorno, la enfermera cuida la ventilación, la limpieza y la iluminación de la habitación del paciente, y no las considera detalles menores sino intervenciones con efecto real sobre la recuperación. Al conocer la profesionalización, defiende su autonomía: valora por sí misma, identifica diagnósticos de enfermería y decide cuidados dentro de su competencia, en lugar de limitarse a ejecutar órdenes.\n\nEn el trabajo diario, los objetivos de la profesión orientan las prioridades: ante una persona hospitalizada, la enfermera no solo administra el tratamiento, también promueve su movilidad, previene complicaciones como las úlceras por presión, educa a la familia y alivia el dolor y la ansiedad. Y los campos de actuación le recuerdan que su trabajo no termina en la cama del hospital: en la comunidad, la enfermera detecta riesgos, vacuna, educa y acompaña a las familias, que es donde se gana gran parte de la salud de la población.\n\nFinalmente, conocer la historia protege la identidad profesional. En equipos donde aún se ve a la enfermera como ayudante, la estudiante que conoce su historia puede explicar con argumentos que la Enfermería tiene objeto, método y conocimientos propios. Esa identidad se practica en gestos concretos: presentarse por el nombre y el rol, documentar el cuidado que se brinda, participar en las decisiones del equipo y seguir formándose. La historia, en resumen, no se memoriza para el examen: se usa para cuidar con fundamento y con orgullo profesional.",
+        "ejemplos": "Ejemplo 1: una estudiante en su primera práctica observa que la enfermera ventila la habitación, cambia la ropa de cama y ofrece agua a un paciente postoperado. Al preguntar por qué, la enfermera le explica que son medidas de cuidado del entorno heredadas de Nightingale, que favorecen el descanso y reducen el riesgo de infección. Ejemplo 2: en una comunidad rural, una enfermera organiza una charla sobre higiene de manos y agua segura; está ejerciendo la función docente y preventiva, uno de los objetivos históricos de la profesión. Ejemplo 3: un paciente pregunta por qué la enfermera le hace tantas preguntas sobre su sueño, su apetito y su ánimo si ya le tomaron la presión. La enfermera explica que ella valora a la persona completa, no solo su enfermedad, porque el objeto de la Enfermería es la respuesta de la persona ante su salud. Ejemplo 4: en una reunión de equipo, un médico propone un plan y la enfermera aporta que el paciente no podrá seguirlo en casa por falta de apoyo familiar; está ejerciendo su autonomía profesional y su conocimiento del entorno del paciente.",
+        "termino": [
+          {
+            "t": "Cuidado",
+            "d": "Acción de atender, proteger y acompañar a una persona para mantener o recuperar su salud y su bienestar."
+          },
+          {
+            "t": "Profesionalización",
+            "d": "Proceso por el que una ocupación adquiere formación reglada, conocimientos propios, código ético y reconocimiento social y legal."
+          },
+          {
+            "t": "Florence Nightingale",
+            "d": "Enfermera británica (1820-1910), fundadora de la Enfermería moderna; demostró con datos que el entorno limpio y ordenado reduce la mortalidad."
+          },
+          {
+            "t": "Disciplina",
+            "d": "Campo de conocimiento con objeto de estudio, teorías y métodos propios, que en Enfermería es el cuidado de la experiencia de salud."
+          },
+          {
+            "t": "Campo de actuación",
+            "d": "Ámbitos donde la enfermera ejerce su profesión: hospital, comunidad, atención primaria, docencia, investigación y gestión."
+          },
+          {
+            "t": "Promoción de la salud",
+            "d": "Conjunto de acciones que permiten a las personas aumentar el control sobre su salud y mejorarla, uno de los objetivos de la Enfermería."
+          }
+        ],
+        "caso": {
+          "titulo": "La estudiante que creía que cuidar era solo ejecutar órdenes",
+          "texto": "Mariana, estudiante de primer año, llega a su primera práctica hospitalaria. Observa que la enfermera de turno, además de administrar los medicamentos indicados, pasa tiempo hablando con un paciente ansioso antes de una cirugía, revisa que su habitación esté ventilada y limpia, y anota con detalle cómo durmió y qué comió. Mariana comenta: «Yo pensaba que la enfermera solo hacía lo que el médico ordenaba». La enfermera le responde que cuidar es mucho más que ejecutar órdenes y le pide que investigue de dónde viene esa idea. Preguntas para razonar: 1) ¿Qué aportación de Florence Nightingale se reconoce en lo que hace la enfermera? 2) ¿Qué objetivos de la Enfermería se cumplen en esta escena además de administrar el tratamiento? 3) ¿Por qué es importante que Mariana entienda la autonomía de la Enfermería desde su primer año?"
+        },
+        "resumen": "El cuidado existe desde siempre, pero la Enfermería como profesión nace en el siglo XIX con Florence Nightingale, que basó el cuidado en la observación, el entorno y los datos. Nightingale demostró que la limpieza, la ventilación, la alimentación y el registro reducen la mortalidad, y fundó la primera escuela de Enfermería. En el siglo XX la profesión se universitarizó y en México se consolidó como licenciatura presente en todos los niveles de atención. La Enfermería es el cuidado autónomo y en colaboración de personas, familias y comunidades, con el objeto de atender la respuesta de la persona ante su salud. Sus objetivos son promover la salud, prevenir la enfermedad, restaurar la salud y aliviar el sufrimiento. Sus campos de actuación incluyen el hospital, la comunidad, la docencia, la investigación y la gestión.",
+        "biblio": [
+          {
+            "ref": "Organización Mundial de la Salud. Enfermería y partería. Ginebra: OMS. Consultado el 11 de diciembre de 2026.",
+            "url": "https://www.who.int/es/news-room/fact-sheets/detail/nursing-and-midwifery"
+          },
+          {
+            "ref": "Organización Mundial de la Salud. Estado mundial de la enfermería 2020: invertir en educación, empleo y liderazgo. Ginebra: OMS; 2020. Consultado el 11 de diciembre de 2026.",
+            "url": "https://www.who.int/publications/i/item/9789240003279"
+          },
+          {
+            "ref": "Consejo Internacional de Enfermeras. Definiciones de enfermería. Ginebra: CIE. Consultado el 11 de diciembre de 2026.",
+            "url": "https://www.icn.ch/nursing-policy/nursing-definitions"
+          },
+          {
+            "ref": "Potter, P. A., Perry, A. G., Stockert, P. A. y Hall, A. M. Fundamentos de enfermería. 10.ª ed. Barcelona: Elsevier."
+          },
+          {
+            "ref": "Organización Panamericana de la Salud. Enfermería. Washington, D. C.: OPS. Consultado el 11 de diciembre de 2026.",
+            "url": "https://www.paho.org/es/temas/enfermeria"
+          }
+        ],
+        "cards": [
+          {
+            "front": "¿Quién es considerada la fundadora de la Enfermería moderna?",
+            "back": "Florence Nightingale, por su trabajo en la guerra de Crimea y la fundación de la primera escuela de Enfermería en 1860."
+          },
+          {
+            "front": "¿Qué demostró Nightingale con sus registros estadísticos?",
+            "back": "Que mejorar el entorno (limpieza, ventilación, alimentación) reducía la mortalidad de los soldados heridos."
+          },
+          {
+            "front": "¿Cómo define el CIE a la Enfermería?",
+            "back": "Cuidado autónomo y en colaboración de personas, familias y comunidades, enfermas o sanas, en todos los contextos."
+          },
+          {
+            "front": "¿Cuál es el objeto de estudio de la Enfermería?",
+            "back": "El cuidado de la experiencia y la respuesta de la persona ante su situación de salud."
+          },
+          {
+            "front": "¿Cuáles son los cuatro objetivos de la Enfermería?",
+            "back": "Promover la salud, prevenir la enfermedad, restaurar la salud y aliviar el sufrimiento."
+          },
+          {
+            "front": "¿En qué se diferencia la Enfermería de la Medicina?",
+            "back": "La Medicina se centra en la enfermedad; la Enfermería, en la respuesta de la persona ante su salud y en su cuidado."
+          },
+          {
+            "front": "Nombra tres campos de actuación de la enfermera.",
+            "back": "Hospital, comunidad y atención primaria, docencia, investigación y gestión de servicios de salud."
+          },
+          {
+            "front": "¿Qué obra escribió Nightingale en 1859?",
+            "back": "Notas sobre enfermería, donde defendió el cuidado basado en la observación y el conocimiento."
+          }
+        ],
+        "quiz": [
+          {
+            "type": "mc",
+            "q": "¿Cuál fue la aportación central de Florence Nightingale a la Enfermería?",
+            "opts": [
+              "Inventar los primeros medicamentos para heridas de guerra.",
+              "Demostrar con datos que el entorno limpio y ordenado reduce la mortalidad y fundar la formación reglada.",
+              "Crear el primer hospital del mundo.",
+              "Descubrir la causa de las infecciones hospitalarias."
+            ],
+            "a": 1,
+            "why": "Nightingale usó registros y estadística para mostrar que la higiene, la ventilación y la alimentación reducían las muertes en Scutari, y en 1860 fundó la primera escuela de Enfermería.",
+            "ex": "En la práctica, ventilar una habitación y mantenerla limpia sigue siendo una intervención de enfermería con fundamento en su legado.",
+            "extra": {
+              "q": "¿En qué año fundó Nightingale su escuela de Enfermería en Londres?",
+              "opts": [
+                "1859",
+                "1860",
+                "1900",
+                "1820"
+              ],
+              "a": 1,
+              "why": "La escuela se fundó en 1860, un año después de publicar Notas sobre enfermería."
+            }
+          },
+          {
+            "type": "mc",
+            "q": "Según el CIE, ¿qué caracteriza mejor a la Enfermería?",
+            "opts": [
+              "Es la ejecución de las órdenes médicas en el hospital.",
+              "Es el cuidado autónomo y en colaboración de personas, familias y comunidades, enfermas o sanas.",
+              "Es solo la atención de personas hospitalizadas.",
+              "Es una técnica auxiliar sin conocimientos propios."
+            ],
+            "a": 1,
+            "why": "La definición del CIE subraya la autonomía, la colaboración y un campo que abarca la salud y la enfermedad en todos los contextos.",
+            "ex": "Una enfermera comunitaria que vacuna y educa ejerce la Enfermería aunque no haya un paciente hospitalizado.",
+            "extra": {
+              "q": "¿Cuál es el objeto de estudio de la Enfermería?",
+              "opts": [
+                "La enfermedad y su tratamiento farmacológico.",
+                "El cuidado de la respuesta de la persona ante su salud.",
+                "La anatomía humana.",
+                "La administración hospitalaria."
+              ],
+              "a": 1,
+              "why": "La Enfermería estudia cómo vive y responde la persona ante su situación de salud, no la enfermedad en sí misma."
+            }
+          },
+          {
+            "type": "mc",
+            "q": "Una enfermera organiza en su comunidad una charla sobre agua segura e higiene de manos. ¿Qué objetivo de la Enfermería está ejerciendo principalmente?",
+            "opts": [
+              "Restaurar la salud de un paciente operado.",
+              "Aliviar el sufrimiento al final de la vida.",
+              "Promover la salud y prevenir la enfermedad.",
+              "Gestionar el presupuesto del centro de salud."
+            ],
+            "a": 2,
+            "why": "La educación comunitaria sobre higiene busca que las personas se mantengan sanas y evitar enfermedades, que son dos objetivos clásicos de la profesión.",
+            "ex": "Lo mismo ocurre al enseñar a una familia a cuidar a un bebé o a prevenir caídas en una persona mayor.",
+            "extra": {
+              "q": "¿Cuál de estas es una función de la enfermera derivada de la profesionalización?",
+              "opts": [
+                "Solo administrar medicamentos.",
+                "Docencia, investigación, asistencia y gestión.",
+                "Solo acompañar al médico en sus visitas.",
+                "Solo registrar signos vitales."
+              ],
+              "a": 1,
+              "why": "La enfermera profesional ejerce funciones asistenciales, docentes, investigadoras y de gestión."
+            }
+          },
+          {
+            "type": "tf",
+            "q": "La Enfermería existió siempre como profesión universitaria, con título y formación reglada, desde la antigüedad.",
+            "a": false,
+            "why": "El cuidado es antiguo, pero la Enfermería como profesión con formación reglada nace en el siglo XIX con Nightingale y se universitariza en el siglo XX.",
+            "ex": "En la Edad Media el cuidado lo daban órdenes religiosas como obra de caridad, sin formación profesional reglada.",
+            "extra": {
+              "q": "¿Qué afirmó la OMS en su informe sobre el estado mundial de la Enfermería 2020?",
+              "opts": [
+                "Que las enfermeras solo son necesarias en los hospitales.",
+                "Que sin enfermeras suficientes y bien formadas no hay cobertura universal de salud.",
+                "Que la Enfermería debe desaparecer como profesión.",
+                "Que solo los médicos deben educar en salud."
+              ],
+              "a": 1,
+              "why": "El informe subraya que la Enfermería es esencial para lograr la cobertura universal de salud."
+            }
+          },
+          {
+            "type": "write",
+            "q": "Escribe los cuatro objetivos de la Enfermería.",
+            "accepted": [
+              "promover la salud, prevenir la enfermedad, restaurar la salud y aliviar el sufrimiento",
+              "promocion de la salud, prevencion de la enfermedad, restauracion de la salud y alivio del sufrimiento"
+            ],
+            "keywords": [
+              "promover",
+              "prevenir",
+              "restaurar",
+              "aliviar",
+              "salud",
+              "sufrimiento"
+            ],
+            "correct": "Promover la salud, prevenir la enfermedad, restaurar la salud y aliviar el sufrimiento.",
+            "why": "Estos cuatro objetivos, recogidos en la definición del CIE y en los textos de Fundamentos, orientan todo el cuidado enfermero.",
+            "ex": "Al educar sobre alimentación se promueve la salud; al vacunar se previene la enfermedad; al cuidar a un postoperado se restaura la salud; al acompañar en el final de la vida se alivia el sufrimiento.",
+            "extra": {
+              "q": "¿Qué significa que la enfermera actúe con autonomía?",
+              "opts": [
+                "Que trabaja sin equipo ni normas.",
+                "Que valora, diagnostica y decide cuidados dentro de su competencia profesional.",
+                "Que solo sigue órdenes médicas.",
+                "Que no necesita registrar lo que hace."
+              ],
+              "a": 1,
+              "why": "La autonomía es ejercer el juicio profesional propio dentro del campo de la Enfermería, colaborando con el resto del equipo."
+            }
+          },
+          {
+            "type": "match",
+            "q": "Relaciona cada concepto con su descripción.",
+            "pairs": [
+              {
+                "l": "Florence Nightingale",
+                "r": "Fundadora de la Enfermería moderna; entorno, observación y estadística."
+              },
+              {
+                "l": "Promoción de la salud",
+                "r": "Acciones para que las personas aumenten el control sobre su salud y la mejoren."
+              },
+              {
+                "l": "Profesionalización",
+                "r": "Proceso por el que el cuidado adquiere formación reglada y conocimientos propios."
+              },
+              {
+                "l": "Campo de actuación",
+                "r": "Ámbito donde ejerce la enfermera: hospital, comunidad, docencia o gestión."
+              }
+            ],
+            "why": "Cada concepto resume una idea clave de la historia y el concepto de la profesión.",
+            "ex": "Si puedes relacionar a Nightingale con el entorno y la estadística, ya entiendes por qué el cuidado actual se basa en la observación y la evidencia.",
+            "extra": {
+              "q": "¿Qué libro publicó Nightingale en 1859?",
+              "opts": [
+                "Notas sobre enfermería.",
+                "El origen de las especies.",
+                "Teoría del autocuidado.",
+                "Manual de cirugía."
+              ],
+              "a": 0,
+              "why": "Notas sobre enfermería defendió el cuidado basado en la observación y el conocimiento."
+            }
+          },
+          {
+            "type": "case",
+            "caso": "Don Luis, de 68 años, está hospitalizado tras una cirugía. La enfermera observa que su habitación está cerrada y calurosa, que no ha bebido agua en horas y que está ansioso porque nadie le ha explicado qué pasará mañana. Además de administrarle el medicamento indicado, la enfermera ventila la habitación, le ofrece agua, le explica el plan del día siguiente y anota cómo durmió y qué comió.",
+            "q": "¿Qué legado histórico está aplicando la enfermera y por qué es Enfermería y no solo ejecución de órdenes?",
+            "opts": [
+              "Solo está cumpliendo órdenes médicas sin aportar nada propio.",
+              "Aplica el legado de Nightingale sobre el entorno y la observación, y ejerce el cuidado autónomo centrado en la respuesta de la persona.",
+              "Está haciendo trabajo que corresponde solo a la familia.",
+              "Está perdiendo el tiempo: lo único importante es el medicamento."
+            ],
+            "a": 1,
+            "why": "Ventilar, hidratar, informar y registrar son cuidados de enfermería con fundamento histórico: Nightingale mostró que el entorno y la observación sistemática mejoran la recuperación, y la definición del CIE reconoce el cuidado autónomo de la persona completa.",
+            "ex": "En la práctica, una habitación ventilada y un paciente informado duermen mejor, se mueven antes y presentan menos ansiedad y complicaciones.",
+            "extra": {
+              "q": "¿Qué objetivo de la Enfermería se cumple al explicarle a don Luis qué pasará mañana?",
+              "opts": [
+                "Aliviar el sufrimiento y promover su bienestar y participación.",
+                "Prevenir la enfermedad en la comunidad.",
+                "Gestionar el hospital.",
+                "Diagnosticar la enfermedad."
+              ],
+              "a": 0,
+              "why": "Informar reduce la ansiedad y el sufrimiento y ayuda a la persona a participar en su propio cuidado."
+            }
+          }
+        ]
+      },
+      {
+        "id": "fund-teorias",
+        "subject": "Fundamentos de enfermería",
+        "title": "Metaparadigma y teorías de Enfermería",
+        "intro": "Si la Enfermería es una disciplina y no solo un conjunto de tareas, es porque tiene una forma propia de mirar a la persona y un cuerpo de teorías que explican qué es cuidar, cómo se cuida y por qué se cuida así. Sin teoría, cada enfermera cuidaría por intuición o por costumbre; con teoría, el cuidado tiene un fundamento, se puede enseñar, se puede evaluar y se puede mejorar.\n\nEn esta lección estudiarás el metaparadigma de la Enfermería —los cuatro conceptos que comparten todas las teorías: persona, salud, entorno y enfermería— y conocerás las teorías y modelos más influyentes, desde Nightingale hasta Orem, Peplau, Roy, Henderson, Leininger y Watson. No se trata de memorizar nombres: se trata de entender que cada teoría es una lente distinta para valorar a la persona y que elegir una u otra cambia lo que observas y lo que decides hacer.",
+        "objetivos": [
+          "Definir el metaparadigma de la Enfermería y sus cuatro conceptos: persona, salud, entorno y enfermería.",
+          "Distinguir los niveles de las teorías: filosofías, grandes teorías, teorías de rango medio y teorías de práctica.",
+          "Explicar las aportaciones de Nightingale, Peplau, Orem, Roy, Henderson, Leininger y Watson.",
+          "Aplicar una teoría para orientar la valoración y el plan de cuidados de una persona."
+        ],
+        "previos": "Es necesario conocer la definición de Enfermería y sus objetivos de la lección anterior. Ayuda haber visto en la práctica cómo una enfermera valora a un paciente, porque las teorías se entienden mejor cuando se imagina a una persona real detrás de cada concepto.",
+        "def": "El metaparadigma es el conjunto de los conceptos más generales y abstractos de una disciplina, aquellos que todas sus teorías comparten y que delimitan su campo. En Enfermería, el metaparadigma lo forman cuatro conceptos: persona, salud, entorno y enfermería. Persona es quien recibe el cuidado: un ser único, con cuerpo, mente, emociones, historia, cultura y relaciones. Salud no es solo ausencia de enfermedad, sino un estado de bienestar físico, mental y social que cambia con el tiempo y que la persona define en parte desde su propia experiencia. Entorno es todo lo que rodea a la persona y la influye: su familia, su vivienda, su comunidad, su cultura, el hospital donde está ingresada. Enfermería es el cuidado profesional que se brinda a la persona en su entorno para ayudarla a alcanzar o mantener su salud.\n\nUna teoría de Enfermería es un conjunto organizado de conceptos y afirmaciones que describe, explica o predice el cuidado. Las teorías se ordenan por su nivel de abstracción. Las filosofías son las más amplias: expresan valores y creencias sobre la Enfermería, como la filosofía de Nightingale o la del cuidado humano de Watson. Las grandes teorías ofrecen un marco general para toda la práctica, como la teoría del autocuidado de Orem o el modelo de adaptación de Roy. Las teorías de rango medio son más concretas y se centran en un fenómeno específico, como el dolor, la incertidumbre o la transición. Las teorías de práctica son las más operativas y guían intervenciones concretas. Esta jerarquía importa porque una gran teoría orienta la mirada general, mientras que una teoría de rango medio ayuda a decidir qué hacer ante un problema concreto.\n\nLas teorías no compiten entre sí como si solo una pudiera ser verdadera: son lentes complementarias. Una enfermera puede valorar a una persona con Orem para detectar su déficit de autocuidado, usar a Peplau para construir la relación terapéutica y apoyarse en Leininger para respetar sus valores culturales. El error sería no usar ninguna y cuidar sin fundamento, o aplicar una teoría como una receta rígida sin adaptarla a la persona real que se tiene delante.",
+        "expl": "El metaparadigma merece estudiarse concepto por concepto, porque cada uno cambia la práctica. La persona no es un cuerpo enfermo ni un número de cama: es un ser integral, con dimensiones biológica, psicológica, social y espiritual, y con capacidad para decidir sobre su propia vida. Por eso la valoración enfermera pregunta por el sueño, el apetito, el ánimo, la familia y las creencias, y no solo por los signos vitales. La salud se entiende como un proceso dinámico: una persona con una enfermedad crónica puede sentirse sana si controla su vida y participa en sus decisiones, y una persona sin enfermedad diagnosticada puede sentirse mal si vive con ansiedad o soledad. El entorno incluye el ambiente físico —luz, ruido, limpieza—, pero también el social y cultural: una habitación compartida, una familia lejana, una lengua distinta o una creencia sobre la enfermedad pueden influir más en la recuperación que un fármaco. Y la enfermería, como cuarto concepto, es la acción profesional que une los otros tres: cuidar a la persona en su entorno para ayudarla a lograr su salud.\n\nFlorence Nightingale aportó la primera teoría, centrada en el entorno: si el entorno es adecuado —aire puro, agua limpia, luz, silencio, higiene—, la naturaleza repara a la persona. Su idea sigue viva cada vez que una enfermera ventila una habitación o previene una infección. Hildegard Peplau, en los años cincuenta, definió la Enfermería como un proceso interpersonal terapéutico: la relación entre enfermera y paciente es en sí misma un instrumento de cuidado, que atraviesa fases de orientación, identificación, aprovechamiento y resolución. Su teoría enseña que escuchar, explicar y acompañar no son gestos amables extra, sino intervenciones que cambian el resultado.\n\nDorothea Orem propuso la teoría del autocuidado: las personas tienen capacidad para cuidar de sí mismas y la enfermera interviene cuando existe un déficit de autocuidado, es decir, cuando la persona no puede satisfacer por sí misma sus necesidades. Su modelo clasifica los sistemas de enfermería en totalmente compensatorio, parcialmente compensatorio y de apoyo educativo, según cuánto pueda hacer la persona. Es una de las teorías más usadas en la práctica porque orienta directamente la valoración: ¿qué puede hacer el paciente por sí mismo y en qué necesita ayuda? Virginia Henderson definió la función de la enfermera como ayudar a la persona, enferma o sana, a realizar las actividades que haría por sí misma si tuviera fuerza, voluntad o conocimiento, y lo hizo a través de catorce necesidades básicas que todavía se usan como guía de valoración.\n\nSor Callista Roy describió a la persona como un sistema de adaptación que responde a estímulos del entorno en cuatro modos: fisiológico, autoconcepto, función del rol e interdependencia. Su modelo orienta a buscar qué está dificultando la adaptación y a fortalecer las respuestas adaptativas. Madeleine Leininger, con su teoría de la diversidad y universalidad del cuidado cultural, recordó que el cuidado no es igual en todas las culturas: la enfermera debe conocer los valores, creencias y prácticas de cada persona para ofrecer un cuidado culturalmente congruente, sin imponer ni despreciar. Jean Watson, con su teoría del cuidado humano, puso en el centro la relación transpersonal, la dignidad y el sentido: cuidar es también estar presente, escuchar y respetar la experiencia de la otra persona. Otras aportaciones, como el modelo de sistemas de Betty Neuman o la teoría de la incertidumbre de Merle Mishel, amplían esta mirada.\n\nPara usar las teorías sin confundirse conviene seguir un orden: primero, identificar qué problema o necesidad tiene la persona; segundo, elegir la teoría cuya mirada ilumine mejor ese problema; tercero, valorar con sus conceptos; y cuarto, planear cuidados coherentes con ella y evaluar si funcionaron. Una teoría mal aplicada —por ejemplo, exigir autocuidado a una persona que aún no puede hacerlo, o ignorar la cultura de una familia— produce un mal cuidado, por muy buena que sea la teoría en el libro. Por eso el pensamiento crítico, que se estudia en la siguiente lección, es inseparable de la teoría: la teoría orienta, pero es la enfermera quien juzga, con la persona, qué conviene en cada caso.",
+        "aplicacion": "Las teorías se aplican en la práctica desde la valoración. Una enfermera que usa a Orem no pregunta solo por los síntomas: pregunta qué puede hacer el paciente por sí mismo —comer, vestirse, ir al baño, tomar su medicación— y qué necesita que se haga por él. Esa valoración produce directamente el plan: si el déficit es de conocimiento, la intervención es educar; si es de fuerza, es ayudar físicamente; si es de voluntad, es motivar y acompañar. Una enfermera que usa a Peplau, en cambio, pone especial atención a la relación: se presenta, explica, escucha las preocupaciones del paciente y revisa con él cómo va la relación terapéutica, porque sabe que sin confianza el paciente no contará lo que de verdad le pasa.\n\nEn un servicio de hospitalización, el modelo de Roy ayuda a organizar la valoración por modos de adaptación: cómo está el cuerpo, cómo se ve a sí misma la persona, qué roles ha perdido o ganado con la enfermedad y con quién cuenta. El modelo de Henderson, con sus catorce necesidades, funciona como una lista de comprobación para no olvidar nada: respirar, comer, eliminar, moverse, dormir, vestirse, mantener la temperatura, la higiene, evitar peligros, comunicarse, creer, trabajar, recrearse y aprender. Y la teoría de Leininger recuerda preguntar por las prácticas de salud de la familia y por lo que la persona considera un buen cuidado, para no imponer rutinas que choquen con su cultura.\n\nEl uso de teorías también se nota en la documentación y en el trabajo en equipo. Cuando la enfermera escribe un diagnóstico de enfermería —tema que se desarrolla en la lección del proceso de atención de enfermería— y lo fundamenta en una teoría, el resto del equipo entiende por qué eligió esos cuidados y no otros. Y cuando evalúa, puede decir si el paciente ganó autonomía, si se adaptó mejor o si la relación terapéutica avanzó, que son resultados propios de la Enfermería. Así, la teoría deja de ser un capítulo del examen y se convierte en la forma profesional de mirar, decidir y explicar el cuidado.",
+        "valor": "La valoración guiada por la teoría es más completa que la valoración por costumbre. Con Orem, la enfermera valora la capacidad de autocuidado y sus requisitos: aire, agua, alimentación, eliminación, actividad y descanso, soledad e interacción social, prevención de peligros y promoción del desarrollo. Con Henderson, valora las catorce necesidades básicas y detecta cuáles están alteradas. Con Roy, valora los estímulos que exigen adaptación y las respuestas de la persona en los cuatro modos. Con Leininger, valora la cultura: lengua, creencias sobre la salud y la enfermedad, prácticas familiares, religión y estructura social. En todos los casos, la teoría indica qué preguntar, qué observar y qué no olvidar, y por eso dos enfermeras que usan la misma teoría llegan a valoraciones comparables de la misma persona.",
+        "ejemplos": "Ejemplo 1: una paciente diabética recién diagnosticada no sabe inyectarse insulina. Con Orem, la enfermera identifica un déficit de autocuidado por falta de conocimiento y planea enseñanza con demostración y práctica supervisada, en lugar de inyectarla siempre ella. Ejemplo 2: un paciente hospitalizado por primera vez está callado y no pregunta nada. Con Peplau, la enfermera reconoce la fase de orientación y dedica tiempo a presentarse, explicar el servicio y generar confianza, en lugar de interpretar el silencio como desinterés. Ejemplo 3: una mujer indígena rechaza ciertos alimentos del hospital. Con Leininger, la enfermera pregunta por sus costumbres alimentarias y negocia un menú respetuoso, en lugar de registrar un simple rechazo a la dieta. Ejemplo 4: un joven tras un accidente ha perdido su trabajo y se siente inútil. Con Roy, la enfermera valora el modo de autoconcepto y de función del rol, y planea cuidados para apoyar su adaptación a la nueva situación.",
+        "termino": [
+          {
+            "t": "Metaparadigma",
+            "d": "Conjunto de los conceptos más generales de una disciplina; en Enfermería: persona, salud, entorno y enfermería."
+          },
+          {
+            "t": "Teoría de Enfermería",
+            "d": "Conjunto organizado de conceptos y afirmaciones que describe, explica o predice el cuidado."
+          },
+          {
+            "t": "Autocuidado",
+            "d": "Capacidad y práctica de la persona para cuidar de su propia salud y bienestar; concepto central de Orem."
+          },
+          {
+            "t": "Relación terapéutica",
+            "d": "Relación profesional entre enfermera y paciente que en sí misma ayuda a la recuperación; concepto central de Peplau."
+          },
+          {
+            "t": "Adaptación",
+            "d": "Proceso por el que la persona responde a los cambios de su entorno para mantener su integridad; concepto central de Roy."
+          },
+          {
+            "t": "Cuidado culturalmente congruente",
+            "d": "Cuidado que respeta y se ajusta a los valores, creencias y prácticas culturales de la persona; concepto central de Leininger."
+          }
+        ],
+        "caso": {
+          "titulo": "Dos enfermeras, dos miradas sobre la misma paciente",
+          "texto": "La señora Carmen, de 72 años, vive sola, tiene insuficiencia cardiaca y ha ingresado por tercera vez en seis meses por descompensación. Toma cinco medicamentos, pero reconoce que a veces se le olvida alguno y que no entiende bien la dieta baja en sal. Su hija vive en otra ciudad y la llama por teléfono cada noche. Una enfermera valora a la señora Carmen con la teoría de Orem y otra con el modelo de Roy. Preguntas para razonar: 1) ¿Qué detectaría cada una como problema principal? 2) ¿Qué cuidados propondría cada una y en qué se diferenciarían? 3) ¿Pueden combinarse ambas miradas en un mismo plan de cuidados? ¿Cómo?"
+        },
+        "resumen": "El metaparadigma de la Enfermería lo forman persona, salud, entorno y enfermería, los cuatro conceptos que comparten todas las teorías. La persona es un ser integral; la salud es un proceso dinámico de bienestar; el entorno incluye lo físico, lo social y lo cultural; y la enfermería es el cuidado profesional que los une. Las teorías se ordenan en filosofías, grandes teorías, teorías de rango medio y teorías de práctica. Nightingale centró el cuidado en el entorno; Peplau, en la relación terapéutica; Orem, en el autocuidado; Henderson, en catorce necesidades básicas; Roy, en la adaptación; Leininger, en el cuidado cultural; y Watson, en el cuidado humano. Las teorías son lentes complementarias que orientan la valoración, el plan de cuidados y la evaluación, y se eligen según el problema de la persona.",
+        "biblio": [
+          {
+            "ref": "Alligood, M. R. Nursing Theorists and Their Work. 10.ª ed. St. Louis: Elsevier; 2022."
+          },
+          {
+            "ref": "Potter, P. A., Perry, A. G., Stockert, P. A. y Hall, A. M. Fundamentos de enfermería. 10.ª ed. Barcelona: Elsevier."
+          },
+          {
+            "ref": "Consejo Internacional de Enfermeras. Definiciones de enfermería. Ginebra: CIE. Consultado el 11 de diciembre de 2026.",
+            "url": "https://www.icn.ch/nursing-policy/nursing-definitions"
+          },
+          {
+            "ref": "Organización Mundial de la Salud. Enfermería y partería. Ginebra: OMS. Consultado el 11 de diciembre de 2026.",
+            "url": "https://www.who.int/es/news-room/fact-sheets/detail/nursing-and-midwifery"
+          }
+        ],
+        "cards": [
+          {
+            "front": "¿Cuáles son los cuatro conceptos del metaparadigma?",
+            "back": "Persona, salud, entorno y enfermería."
+          },
+          {
+            "front": "¿Qué es una teoría de Enfermería?",
+            "back": "Un conjunto organizado de conceptos que describe, explica o predice el cuidado."
+          },
+          {
+            "front": "¿Qué propuso Dorothea Orem?",
+            "back": "La teoría del autocuidado: la enfermera interviene cuando hay un déficit de autocuidado."
+          },
+          {
+            "front": "¿Qué propuso Hildegard Peplau?",
+            "back": "La Enfermería como proceso interpersonal terapéutico, con fases de orientación, identificación, aprovechamiento y resolución."
+          },
+          {
+            "front": "¿Qué propuso Sor Callista Roy?",
+            "back": "El modelo de adaptación: la persona responde a estímulos del entorno en cuatro modos."
+          },
+          {
+            "front": "¿Qué propuso Virginia Henderson?",
+            "back": "Ayudar a la persona a realizar las actividades que haría por sí misma, según catorce necesidades básicas."
+          },
+          {
+            "front": "¿Qué propuso Madeleine Leininger?",
+            "back": "El cuidado culturalmente congruente, que respeta los valores y creencias de cada persona."
+          },
+          {
+            "front": "¿Qué es una teoría de rango medio?",
+            "back": "Una teoría concreta centrada en un fenómeno específico, como el dolor o la incertidumbre."
+          }
+        ],
+        "quiz": [
+          {
+            "type": "mc",
+            "q": "¿Qué es el metaparadigma de la Enfermería?",
+            "opts": [
+              "La lista de medicamentos que usa la enfermera.",
+              "Los cuatro conceptos que comparten todas las teorías: persona, salud, entorno y enfermería.",
+              "El plan de estudios de la licenciatura.",
+              "El código de ética de la profesión."
+            ],
+            "a": 1,
+            "why": "El metaparadigma delimita el campo de la disciplina con sus conceptos más generales, y en Enfermería son persona, salud, entorno y enfermería.",
+            "ex": "Si una teoría no habla de la persona ni de su entorno, difícilmente es una teoría de Enfermería.",
+            "extra": {
+              "q": "¿Cuál de estos es un concepto del metaparadigma?",
+              "opts": [
+                "La enfermedad.",
+                "El entorno.",
+                "El medicamento.",
+                "El hospital."
+              ],
+              "a": 1,
+              "why": "Entorno es uno de los cuatro conceptos; la enfermedad, el medicamento y el hospital son elementos más concretos."
+            }
+          },
+          {
+            "type": "mc",
+            "q": "Una paciente no sabe administrarse su insulina tras el diagnóstico de diabetes. Según Orem, ¿qué ocurre?",
+            "opts": [
+              "Un problema médico que solo el médico puede resolver.",
+              "Un déficit de autocuidado por falta de conocimiento, que la enfermera debe compensar con enseñanza.",
+              "Una falta de voluntad que no tiene solución.",
+              "Un problema sin relación con la Enfermería."
+            ],
+            "a": 1,
+            "why": "Para Orem, la enfermera interviene cuando la persona no puede satisfacer por sí misma un requisito de autocuidado; aquí el déficit es de conocimiento y el sistema adecuado es el de apoyo educativo.",
+            "ex": "La enfermera enseña, demuestra y supervisa la práctica hasta que la paciente lo hace sola.",
+            "extra": {
+              "q": "¿Qué sistema de Orem corresponde a enseñar a la paciente a inyectarse?",
+              "opts": [
+                "Totalmente compensatorio.",
+                "De apoyo educativo.",
+                "Parcialmente compensatorio sin enseñanza.",
+                "Ninguno."
+              ],
+              "a": 1,
+              "why": "En el sistema de apoyo educativo la persona puede hacer el cuidado y solo necesita conocimiento y guía."
+            }
+          },
+          {
+            "type": "mc",
+            "q": "¿Por qué la teoría de Leininger es importante en la práctica?",
+            "opts": [
+              "Porque permite imponer la dieta del hospital a todos por igual.",
+              "Porque el cuidado debe ajustarse a los valores y creencias culturales de cada persona.",
+              "Porque las culturas no influyen en la salud.",
+              "Porque sustituye a la valoración física."
+            ],
+            "a": 1,
+            "why": "Leininger mostró que el cuidado no es igual en todas las culturas y que un cuidado que choca con las creencias de la persona fracasa o genera rechazo.",
+            "ex": "Negociar un menú respetuoso con las costumbres de una paciente es aplicar su teoría.",
+            "extra": {
+              "q": "¿Qué busca el cuidado culturalmente congruente?",
+              "opts": [
+                "Ignorar la cultura del paciente.",
+                "Ajustar el cuidado a sus valores y prácticas.",
+                "Imponer las costumbres de la enfermera.",
+                "Evitar hablar de cultura."
+              ],
+              "a": 1,
+              "why": "Lo congruente es lo que encaja con la forma de vivir y entender la salud de esa persona."
+            }
+          },
+          {
+            "type": "tf",
+            "q": "Todas las teorías de Enfermería dicen lo mismo y basta con memorizar una de ellas.",
+            "a": false,
+            "why": "Cada teoría ilumina un aspecto distinto —entorno, relación, autocuidado, adaptación, cultura— y son complementarias; elegir una u otra cambia lo que se valora y lo que se decide.",
+            "ex": "Orem detecta déficit de autocuidado; Roy detecta problemas de adaptación: ambas pueden ser ciertas a la vez en la misma persona.",
+            "extra": {
+              "q": "¿Qué nivel de teoría es más general y abstracto?",
+              "opts": [
+                "La teoría de práctica.",
+                "La filosofía.",
+                "La teoría de rango medio.",
+                "El protocolo."
+              ],
+              "a": 1,
+              "why": "Las filosofías expresan los valores y creencias más amplios sobre la Enfermería."
+            }
+          },
+          {
+            "type": "write",
+            "q": "Escribe los cuatro conceptos del metaparadigma de la Enfermería.",
+            "accepted": [
+              "persona, salud, entorno y enfermeria",
+              "persona, salud, entorno, enfermeria"
+            ],
+            "keywords": [
+              "persona",
+              "salud",
+              "entorno",
+              "enfermeria"
+            ],
+            "correct": "Persona, salud, entorno y enfermería.",
+            "why": "Son los cuatro conceptos que comparten todas las teorías de Enfermería y delimitan su campo de estudio.",
+            "ex": "Al valorar a una persona, la enfermera mira a la persona, su salud, su entorno y el cuidado que necesita.",
+            "extra": {
+              "q": "¿Quién propuso la teoría del cuidado humano?",
+              "opts": [
+                "Jean Watson.",
+                "Dorothea Orem.",
+                "Florence Nightingale.",
+                "Virginia Henderson."
+              ],
+              "a": 0,
+              "why": "Watson puso en el centro la relación transpersonal, la dignidad y el sentido del cuidado."
+            }
+          },
+          {
+            "type": "match",
+            "q": "Relaciona cada teórica con su aportación.",
+            "pairs": [
+              {
+                "l": "Nightingale",
+                "r": "El entorno como centro del cuidado."
+              },
+              {
+                "l": "Peplau",
+                "r": "La relación interpersonal terapéutica."
+              },
+              {
+                "l": "Orem",
+                "r": "El autocuidado y su déficit."
+              },
+              {
+                "l": "Roy",
+                "r": "La adaptación de la persona a los estímulos."
+              }
+            ],
+            "why": "Cada teórica dio a la Enfermería una lente distinta para mirar a la persona.",
+            "ex": "Si recuerdas «Orem = autocuidado» y «Roy = adaptación», ya tienes dos herramientas para valorar.",
+            "extra": {
+              "q": "¿Qué teórica definió catorce necesidades básicas?",
+              "opts": [
+                "Virginia Henderson.",
+                "Madeleine Leininger.",
+                "Betty Neuman.",
+                "Merle Mishel."
+              ],
+              "a": 0,
+              "why": "Henderson describió la función enfermera a través de catorce necesidades básicas."
+            }
+          },
+          {
+            "type": "case",
+            "caso": "La señora Carmen, de 72 años, con insuficiencia cardiaca, ha ingresado tres veces en seis meses. Se le olvida algún medicamento, no entiende la dieta baja en sal y su hija vive lejos. Una enfermera la valora con Orem y otra con Roy.",
+            "q": "¿Cuál es la mejor forma de usar ambas teorías en su plan de cuidados?",
+            "opts": [
+              "Elegir solo una y desechar la otra, porque se contradicen.",
+              "Usar Orem para detectar el déficit de autocuidado y planear enseñanza, y Roy para apoyar su adaptación a la enfermedad crónica y a vivir sola.",
+              "Aplicar solo la teoría de Nightingale, porque es la más antigua.",
+              "No usar ninguna teoría y cuidar por costumbre."
+            ],
+            "a": 1,
+            "why": "Las teorías son complementarias: Orem orienta la enseñanza del autocuidado y Roy orienta la adaptación a la enfermedad crónica, la soledad y los cambios de rol; juntas dan un plan más completo.",
+            "ex": "Enseñar a organizar los medicamentos con un pastillero es Orem; ayudarla a reorganizar su vida diaria y su red de apoyo es Roy.",
+            "extra": {
+              "q": "¿Qué haría una enfermera guiada por Peplau con la señora Carmen?",
+              "opts": [
+                "Ignorar su situación familiar.",
+                "Construir una relación de confianza para que exprese sus dificultades reales.",
+                "Darle solo una hoja con la dieta.",
+                "Decirle que su hija debería mudarse."
+              ],
+              "a": 1,
+              "why": "Para Peplau, la relación terapéutica es el instrumento que permite conocer y ayudar a la persona."
+            }
+          }
+        ]
+      },
+      {
+        "id": "fund-metodo",
+        "subject": "Fundamentos de enfermería",
+        "title": "Método científico y pensamiento crítico",
+        "intro": "Una enfermera toma decenas de decisiones cada día: si un paciente puede levantarse, si un dolor es esperado o es una señal de alarma, si una familia entendió las indicaciones o si hay que llamar al médico. Esas decisiones no pueden dejarse a la intuición ni a la costumbre: necesitan un método para obtener conocimiento fiable y una forma de pensar que distinga lo importante de lo accesorio, lo cierto de lo supuesto y lo urgente de lo que puede esperar.\n\nEn esta lección estudiarás el método científico aplicado a la Enfermería y el pensamiento crítico como su compañero inseparable. Aprenderás los pasos del método, las habilidades y actitudes del pensador crítico, la diferencia entre razonamiento clínico y juicio clínico, y cómo la práctica basada en la evidencia convierte la investigación en mejores cuidados. Al final, no solo sabrás definir estos conceptos: sabrás usarlos para razonar ante un paciente real.",
+        "objetivos": [
+          "Describir los pasos del método científico y su aplicación a los problemas de Enfermería.",
+          "Definir el pensamiento crítico y sus habilidades y actitudes principales.",
+          "Diferenciar razonamiento clínico, juicio clínico e intuición.",
+          "Explicar qué es la práctica basada en la evidencia y cómo se usa para decidir un cuidado."
+        ],
+        "previos": "Conviene conocer la definición de Enfermería y las teorías de la lección anterior, porque el método científico es la forma de poner a prueba lo que las teorías proponen. También ayuda haber observado en la práctica una situación en la que una enfermera tuvo que decidir qué hacer ante un cambio en un paciente.",
+        "def": "El método científico es un proceso sistemático y ordenado para generar conocimiento fiable: observar un fenómeno, formular una pregunta o un problema, revisar lo que ya se sabe, proponer una hipótesis o una explicación, recoger datos de forma ordenada, analizarlos y llegar a una conclusión que pueda ser revisada por otros. En Enfermería, el método científico es la base de la investigación enfermera: es lo que permite afirmar, por ejemplo, que una forma de prevenir las úlceras por presión funciona mejor que otra, y no solo creerlo por costumbre. Sus características son la objetividad, la sistematicidad, la posibilidad de comprobación y la revisión por parte de otros profesionales.\n\nEl pensamiento crítico es el pensamiento reflexivo, razonado y orientado a decidir qué creer y qué hacer. En Enfermería significa no aceptar la primera impresión ni la costumbre del servicio sin examinarla: observar con atención, preguntarse qué datos faltan, distinguir hechos de suposiciones, considerar alternativas y prever las consecuencias de cada decisión. El pensamiento crítico tiene habilidades —análisis, interpretación, inferencia, evaluación, explicación y autorregulación— y actitudes —curiosidad, humildad intelectual, honestidad, perseverancia y mente abierta—; sin las actitudes, las habilidades se usan mal, y sin las habilidades, las actitudes no bastan.\n\nEl razonamiento clínico es la aplicación del pensamiento crítico a una situación concreta de un paciente: es el proceso mental por el que la enfermera recoge datos, los interpreta, reconoce patrones, formula hipótesis sobre lo que le pasa a la persona y decide qué hacer. El juicio clínico es la conclusión de ese proceso: la decisión o la valoración final, por ejemplo, decidir que un paciente presenta un riesgo alto de caída y que hay que actuar ahora. La intuición, en cambio, es una impresión rápida sin análisis explícito; puede ser útil en enfermeras expertas que reconocen patrones por experiencia, pero no sustituye al razonamiento y debe comprobarse con datos. La práctica basada en la evidencia (PBE) es la toma de decisiones que integra la mejor investigación disponible, la experiencia clínica de la enfermera y las preferencias y valores de la persona cuidada.",
+        "expl": "Los pasos del método científico se entienden mejor con un ejemplo enfermero. Primero, la observación: una enfermera nota que varios pacientes encamados desarrollan enrojecimiento en la zona sacra. Segundo, la pregunta: ¿qué está causando ese enrojecimiento y cómo se puede prevenir? Tercero, la revisión de lo que ya se sabe: busca en la literatura qué factores producen úlceras por presión y qué medidas las previenen. Cuarto, la hipótesis: si se cambia de posición a los pacientes cada dos horas, aparecerán menos lesiones. Quinto, la recogida de datos: registra de forma ordenada quiénes reciben los cambios posturales y quiénes desarrollan lesiones. Sexto, el análisis: compara los grupos. Séptimo, la conclusión: si los datos apoyan la hipótesis, la medida se incorpora a la práctica; si no, se revisa la hipótesis. Este ciclo no termina nunca: cada conclusión genera nuevas preguntas.\n\nEl método científico en Enfermería se aplica sobre todo en dos formas: la investigación cuantitativa, que mide y compara —por ejemplo, cuántas infecciones se producen con un protocolo u otro—, y la investigación cualitativa, que explora experiencias y significados —por ejemplo, cómo viven las familias el cuidado de un enfermo en casa—. Ambas son necesarias: la primera dice qué funciona, la segunda dice por qué funciona o por qué una medida aceptada en teoría se rechaza en la práctica. La investigación enfermera no es un lujo académico: es lo que permite dejar de hacer cosas por costumbre y empezar a hacerlas porque hay evidencia de que ayudan.\n\nEl pensamiento crítico se entrena con preguntas. Ante un paciente con dolor, el pensador crítico no se limita a anotar la intensidad: pregunta desde cuándo, qué lo alivia y qué lo empeora, si es igual que otras veces, qué otros datos acompañan al dolor y qué podría significar. Distingue hechos —«la frecuencia cardiaca es de 110»— de inferencias —«está ansioso»— y de suposiciones —«seguro que exagera»—. Reconoce sus sesgos: el sesgo de confirmación, que hace buscar solo datos que apoyan la primera idea; el anclaje, que hace quedarse con la primera hipótesis aunque aparezcan datos en contra; y la prisa, que hace cerrar el razonamiento antes de tiempo. Para evitarlos, el pensador crítico busca activamente datos que contradigan su hipótesis y revisa su conclusión cuando aparecen datos nuevos.\n\nEl razonamiento clínico tiene un orden práctico que la estudiante puede practicar desde el primer año. Primero, recoger datos relevantes y fiables: entrevista, exploración, historia clínica y observación. Segundo, agrupar los datos y reconocer patrones: ¿qué datos van juntos? Tercero, formular hipótesis: ¿qué problemas de enfermería podrían explicar este patrón? Cuarto, contrastar las hipótesis con más datos: ¿qué falta por preguntar o explorar? Quinto, decidir el plan y actuar. Sexto, evaluar: ¿mejoró la persona? ¿La hipótesis era correcta? Este ciclo es el mismo que estructura el proceso de atención de enfermería, que se estudia en su propia lección: valorar, diagnosticar, planear, ejecutar y evaluar es, en el fondo, pensar críticamente de forma organizada.\n\nLa práctica basada en la evidencia cierra el círculo entre método y pensamiento crítico. Sus pasos son: formular una pregunta clínica clara; buscar la mejor evidencia disponible en fuentes fiables; valorar críticamente si esa evidencia es válida y aplicable a esta persona; integrar la evidencia con la experiencia clínica y con las preferencias de la persona; y evaluar el resultado. Un ejemplo: ante la duda de cómo cuidar una herida, la enfermera no sigue la rutina del servicio sin más, sino que consulta guías y estudios, valora si aplican a su paciente y decide con él. La evidencia no sustituye el juicio: una medida eficaz en un estudio puede no convenir a una persona concreta por su estado, su cultura o sus deseos, y ahí es donde el pensamiento crítico decide.",
+        "aplicacion": "El método científico y el pensamiento crítico se aplican en cada turno de trabajo. Al recibir a un paciente, la enfermera recoge datos, los agrupa y formula hipótesis antes de actuar: si un paciente operado tiene taquicardia, fiebre y dolor creciente, no lo registra como «datos normales del postoperatorio» sin más, sino que razona qué puede significar y qué debe descartarse. Al administrar un cuidado, se pregunta si hay evidencia de que esa forma de hacerlo sea la mejor, y si la persona está de acuerdo con ella. Al evaluar, compara el resultado con lo esperado y decide si el plan continúa o cambia.\n\nEn la práctica, el pensamiento crítico se nota en gestos concretos: verificar un dato que no encaja en lugar de ignorarlo, preguntar al paciente qué siente en lugar de suponerlo, consultar una guía antes de repetir una rutina, pedir una segunda opinión cuando algo no está claro y documentar el razonamiento, no solo el resultado. También se nota en lo que la enfermera no hace: no etiqueta a un paciente como «difícil» por quejarse, no atribuye un cambio a una sola causa sin descartar otras y no presenta una suposición como si fuera un hecho en el informe.\n\nPara la estudiante, el entrenamiento es diario: ante cada caso, escribir la pregunta, los datos, las hipótesis posibles, los datos que faltan y la decisión con su fundamento. Con el tiempo, ese ejercicio se vuelve rápido y casi automático, pero su estructura sigue siendo la misma. La enfermera experta no es la que nunca duda, sino la que duda de forma ordenada, busca datos y decide con fundamento, y es capaz de explicar por qué hizo lo que hizo.",
+        "valor": "La valoración es el primer acto de razonamiento clínico: la enfermera decide qué datos recoger, en qué orden y con qué profundidad. Una valoración crítica incluye la entrevista —qué le pasa a la persona, desde cuándo, cómo lo vive—, la exploración física, la revisión de la historia y la observación del entorno y de la familia. La enfermera pensadora crítica valora también lo que la persona no dice: un silencio, una mirada, una contradicción entre lo que dice y lo que muestra. Y registra los datos separando hechos de interpretaciones, para que quien lea la valoración pueda razonar sobre ella y no solo aceptar una conclusión ajena.",
+        "ejemplos": "Ejemplo 1: un paciente dice que su dolor es de 8 sobre 10, pero está hablando tranquilamente por teléfono. La enfermera no concluye que miente: pregunta por el tipo de dolor, su localización y qué lo modifica, porque el dolor es subjetivo y la conducta no siempre lo refleja. Ejemplo 2: en un servicio se cambia la cura de heridas siempre de la misma forma «porque así se ha hecho siempre». Una enfermera busca la guía actualizada y propone un cambio basado en evidencia, explicando su fundamento al equipo. Ejemplo 3: una estudiante anota «paciente ansioso» en la valoración; su tutora le pide que escriba los datos observables —llora, se muerde las uñas, pregunta repetidamente por su familia— y que reserve la interpretación para el diagnóstico. Ejemplo 4: un paciente con fiebre tras una cirugía es valorado por la enfermera, que agrupa fiebre, taquicardia y dolor en la herida, formula la hipótesis de infección y avisa al equipo para descartarla.",
+        "termino": [
+          {
+            "t": "Método científico",
+            "d": "Proceso sistemático para generar conocimiento fiable: observar, preguntar, revisar, hipotetizar, recoger datos, analizar y concluir."
+          },
+          {
+            "t": "Pensamiento crítico",
+            "d": "Pensamiento reflexivo y razonado orientado a decidir qué creer y qué hacer, examinando datos, supuestos y consecuencias."
+          },
+          {
+            "t": "Razonamiento clínico",
+            "d": "Proceso por el que la enfermera recoge e interpreta datos de un paciente, formula hipótesis y decide qué hacer."
+          },
+          {
+            "t": "Juicio clínico",
+            "d": "Conclusión o decisión que resulta del razonamiento clínico sobre un paciente concreto."
+          },
+          {
+            "t": "Hipótesis",
+            "d": "Explicación provisional de un fenómeno que se pone a prueba con datos."
+          },
+          {
+            "t": "Práctica basada en la evidencia",
+            "d": "Decidir cuidados integrando la mejor investigación disponible, la experiencia clínica y las preferencias de la persona."
+          }
+        ],
+        "caso": {
+          "titulo": "El dolor que no encajaba",
+          "texto": "Don Pedro, de 55 años, está en su segundo día tras una cirugía abdominal. Dice que el dolor es de 8 sobre 10, pero la enfermera lo ve hablando por teléfono y riéndose con su hijo. Su frecuencia cardiaca es de 108 y su presión arterial está algo elevada. La enfermera de turno comenta: «Exagera, está distraído y no parece tener tanto dolor». La estudiante, Ana, recuerda lo estudiado sobre pensamiento crítico y decide valorar mejor antes de concluir. Preguntas para razonar: 1) ¿Qué datos son hechos, cuáles son inferencias y cuál es una suposición en esta escena? 2) ¿Qué datos faltan para razonar bien sobre el dolor de don Pedro? 3) ¿Qué haría una enfermera con pensamiento crítico en este caso y por qué?"
+        },
+        "resumen": "El método científico es el proceso ordenado para generar conocimiento fiable: observar, preguntar, revisar lo que se sabe, hipotetizar, recoger datos, analizar y concluir. La investigación cuantitativa mide y compara; la cualitativa explora experiencias y significados; ambas son necesarias en Enfermería. El pensamiento crítico es pensar de forma reflexiva para decidir qué creer y qué hacer, con habilidades como el análisis y la inferencia, y actitudes como la curiosidad y la mente abierta. El razonamiento clínico aplica ese pensamiento a un paciente: recoger datos, agruparlos, formular hipótesis, contrastarlas, decidir y evaluar; el juicio clínico es la decisión resultante. La intuición no sustituye al razonamiento y debe comprobarse. La práctica basada en la evidencia integra la mejor investigación, la experiencia clínica y las preferencias de la persona.",
+        "biblio": [
+          {
+            "ref": "Polit, D. F. y Beck, C. T. Investigación en enfermería. 11.ª ed. Filadelfia: Wolters Kluwer; 2021."
+          },
+          {
+            "ref": "Potter, P. A., Perry, A. G., Stockert, P. A. y Hall, A. M. Fundamentos de enfermería. 10.ª ed. Barcelona: Elsevier."
+          },
+          {
+            "ref": "Organización Mundial de la Salud. Enfermería y partería. Ginebra: OMS. Consultado el 11 de diciembre de 2026.",
+            "url": "https://www.who.int/es/news-room/fact-sheets/detail/nursing-and-midwifery"
+          },
+          {
+            "ref": "Organización Panamericana de la Salud. Enfermería. Washington, D. C.: OPS. Consultado el 11 de diciembre de 2026.",
+            "url": "https://www.paho.org/es/temas/enfermeria"
+          }
+        ],
+        "cards": [
+          {
+            "front": "¿Cuáles son los pasos del método científico?",
+            "back": "Observar, formular una pregunta, revisar lo conocido, hipotetizar, recoger datos, analizar y concluir."
+          },
+          {
+            "front": "¿Qué es el pensamiento crítico?",
+            "back": "El pensamiento reflexivo y razonado para decidir qué creer y qué hacer, examinando datos y supuestos."
+          },
+          {
+            "front": "¿Qué diferencia hay entre razonamiento clínico y juicio clínico?",
+            "back": "El razonamiento es el proceso de pensar sobre el paciente; el juicio es la decisión o conclusión resultante."
+          },
+          {
+            "front": "¿Qué es una hipótesis?",
+            "back": "Una explicación provisional que se pone a prueba recogiendo y analizando datos."
+          },
+          {
+            "front": "¿Qué integra la práctica basada en la evidencia?",
+            "back": "La mejor investigación, la experiencia clínica y las preferencias de la persona cuidada."
+          },
+          {
+            "front": "¿Qué es el sesgo de confirmación?",
+            "back": "Buscar solo los datos que apoyan la primera idea e ignorar los que la contradicen."
+          },
+          {
+            "front": "¿Para qué sirve la investigación cualitativa en Enfermería?",
+            "back": "Para explorar experiencias y significados, como cómo viven las familias el cuidado en casa."
+          },
+          {
+            "front": "¿Por qué la intuición no basta en Enfermería?",
+            "back": "Porque es una impresión rápida sin análisis explícito y debe comprobarse con datos."
+          }
+        ],
+        "quiz": [
+          {
+            "type": "mc",
+            "q": "Una enfermera observa enrojecimiento en la zona sacra de varios pacientes encamados y se pregunta cómo prevenirlo. ¿Qué paso del método científico está dando?",
+            "opts": [
+              "La conclusión final del estudio.",
+              "La observación y la formulación de la pregunta.",
+              "El análisis estadístico de los datos.",
+              "La publicación de los resultados."
+            ],
+            "a": 1,
+            "why": "Todo proceso científico empieza por observar un fenómeno y formular una pregunta sobre él; sin pregunta no hay hipótesis ni recogida de datos.",
+            "ex": "Después vendrían revisar la literatura, hipotetizar y recoger datos de forma ordenada.",
+            "extra": {
+              "q": "¿Qué característica debe tener el conocimiento generado por el método científico?",
+              "opts": [
+                "Basarse solo en la costumbre.",
+                "Ser comprobable y revisable por otros.",
+                "Ser secreto.",
+                "No poder discutirse."
+              ],
+              "a": 1,
+              "why": "La ciencia exige que las conclusiones puedan comprobarse y revisarse; si no, son opiniones, no conocimiento científico."
+            }
+          },
+          {
+            "type": "mc",
+            "q": "¿Qué es el razonamiento clínico?",
+            "opts": [
+              "Repetir lo que siempre se ha hecho en el servicio.",
+              "El proceso de recoger e interpretar datos de un paciente, formular hipótesis y decidir qué hacer.",
+              "Adivinar lo que le pasa al paciente.",
+              "Seguir órdenes sin preguntarse nada."
+            ],
+            "a": 1,
+            "why": "El razonamiento clínico es el pensamiento crítico aplicado a un paciente concreto, con datos, hipótesis y decisión.",
+            "ex": "Agrupar fiebre, taquicardia y dolor en una herida para sospechar una infección es razonar clínicamente.",
+            "extra": {
+              "q": "¿Qué es el juicio clínico?",
+              "opts": [
+                "La decisión o conclusión que resulta del razonamiento clínico.",
+                "La intuición sin datos.",
+                "La primera impresión.",
+                "La opinión de la familia."
+              ],
+              "a": 0,
+              "why": "El juicio es el producto del razonamiento: la valoración final y la decisión de actuar."
+            }
+          },
+          {
+            "type": "mc",
+            "q": "¿Qué debe hacer una enfermera que sigue la práctica basada en la evidencia ante una duda sobre cómo cuidar una herida?",
+            "opts": [
+              "Hacerlo como siempre, sin preguntarse nada.",
+              "Buscar la mejor evidencia, valorarla, integrarla con su experiencia y con las preferencias del paciente, y evaluar el resultado.",
+              "Elegir el método más rápido sin comprobar nada.",
+              "Preguntar solo a la persona con más años en el servicio."
+            ],
+            "a": 1,
+            "why": "La PBE no es seguir un estudio ciegamente: es integrar evidencia válida, experiencia clínica y preferencias de la persona, y luego evaluar.",
+            "ex": "Una guía puede recomendar un apósito, pero si el paciente es alérgico a él, el juicio clínico debe adaptarlo.",
+            "extra": {
+              "q": "¿Cuál de estos NO forma parte de la práctica basada en la evidencia?",
+              "opts": [
+                "La mejor investigación disponible.",
+                "La experiencia clínica.",
+                "Las preferencias de la persona.",
+                "La costumbre del servicio sin revisar."
+              ],
+              "a": 3,
+              "why": "La costumbre sin revisar es justo lo contrario de la evidencia: la PBE exige comprobar, no repetir por tradición."
+            }
+          },
+          {
+            "type": "tf",
+            "q": "La intuición de una enfermera experta sustituye al razonamiento clínico y no necesita comprobarse con datos.",
+            "a": false,
+            "why": "La intuición puede orientar porque reconoce patrones por experiencia, pero debe comprobarse con datos; sin comprobación es solo una impresión.",
+            "ex": "Una enfermera experta puede intuir que un paciente empeora, pero lo confirma midiendo signos vitales y valorando al paciente.",
+            "extra": {
+              "q": "¿Qué es el sesgo de anclaje?",
+              "opts": [
+                "Quedarse con la primera hipótesis aunque aparezcan datos en contra.",
+                "Buscar muchos datos.",
+                "Preguntar al paciente.",
+                "Cambiar de opinión con cada dato."
+              ],
+              "a": 0,
+              "why": "El anclaje es aferrarse a la primera idea; el pensador crítico revisa su hipótesis cuando llegan datos nuevos."
+            }
+          },
+          {
+            "type": "write",
+            "q": "Escribe qué tres elementos integra la práctica basada en la evidencia.",
+            "accepted": [
+              "la mejor investigacion disponible, la experiencia clinica y las preferencias de la persona",
+              "mejor evidencia, experiencia clinica y preferencias del paciente"
+            ],
+            "keywords": [
+              "evidencia",
+              "investigacion",
+              "experiencia",
+              "preferencias",
+              "persona",
+              "clinica"
+            ],
+            "correct": "La mejor investigación disponible, la experiencia clínica y las preferencias y valores de la persona cuidada.",
+            "why": "La PBE no es solo leer estudios: es combinar evidencia, experiencia y lo que la persona quiere y necesita.",
+            "ex": "Ante dos curas con evidencia similar, se elige la que el paciente tolera mejor y prefiere.",
+            "extra": {
+              "q": "¿Qué hace el pensador crítico ante un dato que contradice su hipótesis?",
+              "opts": [
+                "Lo ignora.",
+                "Lo busca y revisa su hipótesis.",
+                "Lo oculta en el registro.",
+                "Cambia de paciente."
+              ],
+              "a": 1,
+              "why": "El pensamiento crítico busca activamente los datos que contradicen la primera idea, para no engañarse."
+            }
+          },
+          {
+            "type": "match",
+            "q": "Relaciona cada concepto con su descripción.",
+            "pairs": [
+              {
+                "l": "Método científico",
+                "r": "Proceso ordenado para generar conocimiento fiable y comprobable."
+              },
+              {
+                "l": "Pensamiento crítico",
+                "r": "Pensar de forma reflexiva para decidir qué creer y qué hacer."
+              },
+              {
+                "l": "Razonamiento clínico",
+                "r": "Recoger e interpretar datos de un paciente y formular hipótesis."
+              },
+              {
+                "l": "Juicio clínico",
+                "r": "Decisión o conclusión que resulta del razonamiento clínico."
+              }
+            ],
+            "why": "Estos cuatro conceptos forman una cadena: el método genera conocimiento, el pensamiento crítico lo usa, el razonamiento lo aplica al paciente y el juicio decide.",
+            "ex": "Si los distingues, podrás explicar por qué hiciste lo que hiciste ante un paciente.",
+            "extra": {
+              "q": "¿Qué tipo de investigación mide y compara resultados?",
+              "opts": [
+                "La investigación cuantitativa.",
+                "La investigación cualitativa.",
+                "La opinión personal.",
+                "La tradición oral."
+              ],
+              "a": 0,
+              "why": "La investigación cuantitativa mide y compara; la cualitativa explora experiencias y significados."
+            }
+          },
+          {
+            "type": "case",
+            "caso": "Don Pedro, de 55 años, en su segundo día tras una cirugía abdominal, dice que su dolor es de 8 sobre 10, pero se le ve hablando por teléfono y riéndose. Su frecuencia cardiaca es de 108 y su presión arterial está algo elevada. Una enfermera comenta que exagera.",
+            "q": "¿Qué debe hacer la enfermera con pensamiento crítico?",
+            "opts": [
+              "Aceptar que exagera y no registrar el dolor.",
+              "Valorar el dolor completo —tipo, localización, qué lo modifica— y contrastar los datos antes de concluir, separando hechos de suposiciones.",
+              "Darle el analgésico más fuerte sin valorar nada más.",
+              "Decirle que no se queje tanto."
+            ],
+            "a": 1,
+            "why": "El dolor es subjetivo y la conducta no lo refleja siempre; el pensamiento crítico exige recoger más datos, distinguir hechos de inferencias y comprobar antes de etiquetar al paciente.",
+            "ex": "Preguntar desde cuándo duele, qué lo alivia y qué lo empeora puede revelar un dolor distinto al esperado o una complicación incipiente.",
+            "extra": {
+              "q": "En esta escena, ¿qué es una suposición y no un hecho?",
+              "opts": [
+                "La frecuencia cardiaca de 108.",
+                "El dolor referido de 8 sobre 10.",
+                "Que el paciente exagera.",
+                "Que está en su segundo día postoperatorio."
+              ],
+              "a": 2,
+              "why": "«Exagera» es una interpretación sin datos; los demás son datos observables o referidos por el paciente."
+            }
+          }
+        ]
+      },
+      {
+        "id": "fund-etica",
+        "subject": "Fundamentos de enfermería",
+        "title": "Principios éticos y cuidado humanístico",
+        "intro": "Cuidar a una persona es entrar en su vida en un momento de vulnerabilidad: cuando tiene dolor, cuando no puede valerse por sí misma, cuando tiene miedo o cuando depende de otros para lo más íntimo. Por eso la Enfermería no se agota en la técnica: cada cuidado lleva una decisión ética, aunque no se note. Respetar o no la intimidad al asear a un paciente, informar o no antes de un procedimiento, escuchar o no a una familia que duda, son decisiones que se toman todos los días y que dicen qué tipo de profesional se es.\n\nEn esta lección estudiarás los principios éticos aplicados al cuidado diario —autonomía, beneficencia, no maleficencia, justicia, veracidad, fidelidad y confidencialidad— y el cuidado humanístico: la dignidad, el trato humanizado y la presencia. El enfoque es el de Fundamentos: la ética vivida en la cama del paciente, en la conversación y en los pequeños gestos. La bioética profunda y el marco legal y de responsabilidad profesional se estudian en su propia asignatura, Ética, legislación y responsabilidad profesional; aquí lo que importa es cómo se cuida bien a una persona, cada día.",
+        "objetivos": [
+          "Explicar los principios éticos aplicados al cuidado diario: autonomía, beneficencia, no maleficencia, justicia, veracidad, fidelidad y confidencialidad.",
+          "Aplicar el respeto a la dignidad y el trato humanizado en situaciones concretas de cuidado.",
+          "Reconocer los dilemas éticos cotidianos y razonar cómo afrontarlos con la persona y el equipo.",
+          "Describir el cuidado humanístico y la relación de ayuda como parte del cuidado enfermero."
+        ],
+        "previos": "Conviene conocer la definición de Enfermería, el metaparadigma y el pensamiento crítico de las lecciones anteriores, porque los principios éticos se aplican valorando a la persona completa y razonando cada situación. No se necesitan conocimientos de derecho: esta lección se centra en la ética del cuidado diario.",
+        "def": "La ética de la Enfermería es la reflexión sobre lo que está bien y lo que está mal en el cuidado, y sobre cómo debe actuar la enfermera ante las personas que cuida. No es un conjunto de reglas abstractas: es una guía para decidir en situaciones reales, donde a menudo hay que elegir entre dos bienes o entre dos males. El Código de Ética del Consejo Internacional de Enfermeras recoge los deberes de la enfermera hacia las personas, hacia la práctica, hacia la profesión y hacia la salud global, y subraya el respeto a los derechos humanos, la dignidad y la confidencialidad.\n\nLos principios éticos que orientan el cuidado diario son cuatro clásicos, más otros tres que los concretan. La autonomía es el respeto a la capacidad de la persona para decidir sobre su propia vida y su propio cuerpo: informarla, escuchar su voluntad y no decidir por ella. La beneficencia es actuar en beneficio de la persona, buscando su bien. La no maleficencia es no hacerle daño, ni por acción ni por omisión, y prevenir los daños evitables. La justicia es tratar a todas las personas con equidad, sin discriminar y distribuyendo los recursos y la atención de forma justa. La veracidad es decir la verdad y no engañar. La fidelidad es cumplir los compromisos adquiridos con la persona, ser leal y constante. La confidencialidad es proteger la información privada de la persona y no revelarla sin su permiso.\n\nEl cuidado humanístico es el cuidado que reconoce a la persona como un ser digno, único y con historia, y no como un cuerpo enfermo o un número de cama. Jean Watson lo describió como una relación transpersonal en la que la enfermera está presente de forma auténtica, escucha, respeta y acompaña, y ayuda a la persona a encontrar sentido en su experiencia de salud. El trato humanizado se concreta en gestos: llamar a la persona por su nombre, presentarse, explicar antes de tocar, pedir permiso, proteger su intimidad, escuchar sin prisa y reconocer sus emociones. La dignidad es el valor inherente de cada persona, que no depende de su edad, su enfermedad, su origen ni su condición: cuidar con dignidad es cuidar como si la persona que tenemos delante fuera alguien a quien queremos.",
+        "expl": "La autonomía se ejerce en lo cotidiano. Antes de un procedimiento, la enfermera explica qué va a hacer, por qué y qué puede sentir la persona, y le pide su consentimiento; si la persona dice que no, la enfermera no la presiona ni la juzga, sino que explora sus motivos, ofrece alternativas e informa al equipo. La autonomía también se respeta cuando la persona decide sobre su alimentación, su higiene o sus visitas, dentro de lo posible: elegir la hora del baño o qué ropa ponerse son decisiones pequeñas que devuelven el control a quien está hospitalizado. El consentimiento informado no es solo una firma: es un proceso de información, comprensión y decisión libre, y en el cuidado diario se renueva en cada procedimiento.\n\nLa beneficencia y la no maleficencia van juntas y a veces tiran en direcciones opuestas. Hacer el bien puede exigir un procedimiento molesto, y evitar el daño puede exigir no hacer algo que la persona pide. Por ejemplo, movilizar a un paciente postoperado duele, pero beneficia su recuperación y previene complicaciones; la enfermera lo hace con analgesia, con explicación y con acompañamiento, buscando el mayor bien con el menor daño. La no maleficencia también es no hacer daño por omisión: no revisar a un paciente, no avisar de un cambio o no proteger su intimidad son daños reales aunque no haya mala intención. Por eso la diligencia, la actualización y la comunicación son deberes éticos, no solo profesionales.\n\nLa justicia en el cuidado diario se juega en el reparto de la atención: ¿a quién se atiende primero, a quién se dedica más tiempo, a quién se escucha? La enfermera justa no atiende mejor al paciente simpático o al que tiene más recursos, ni peor al que se queja o al que no habla su lengua. La equidad no es tratar a todos exactamente igual, sino dar a cada uno lo que necesita: una persona que no entiende el idioma necesita más tiempo y un intérprete; una persona con discapacidad necesita adaptaciones; una persona sola necesita más acompañamiento. La justicia también es defender el acceso a los recursos y avisar cuando un paciente no recibe lo que necesita por razones ajenas a su salud.\n\nLa veracidad, la fidelidad y la confidencialidad sostienen la confianza. Decir la verdad no significa decirlo todo de golpe ni sin tacto: significa no mentir, no ocultar información que la persona necesita para decidir y no dar falsas seguridades. Si una enfermera no sabe la respuesta a una pregunta, lo honesto es decirlo y buscar quién puede responderla. La fidelidad es cumplir lo prometido: si se dice «vuelvo en diez minutos», se vuelve; si se dice «te avisaré cuando lleguen los resultados», se avisa. La confidencialidad es no comentar la situación de un paciente en el pasillo, en el comedor o en las redes sociales, y compartir información solo con el equipo que la necesita para cuidarlo.\n\nEl cuidado humanístico une todos estos principios en una forma de estar. Watson habla de la presencia auténtica: estar con la persona, no solo estar haciendo cosas a su alrededor. La relación de ayuda es la relación profesional en la que la enfermera escucha, acoge las emociones y ayuda a la persona a encontrar sus propios recursos, sin imponer ni resolver por ella. En la práctica, el cuidado humanístico se reconoce en detalles: llamar por el nombre y no por el diagnóstico o el número de cama, cubrir el cuerpo durante el aseo, bajar la voz, mirar a los ojos, preguntar cómo se siente y esperar la respuesta, reconocer el miedo sin minimizarlo y acompañar a la familia. Estos gestos no quitan tiempo al cuidado técnico: lo hacen posible, porque una persona tratada con dignidad colabora, confía y se recupera mejor.\n\nLos dilemas éticos cotidianos rara vez tienen una respuesta única. Una familia pide que no se le diga la verdad al paciente; un paciente rechaza un cuidado que la enfermera cree necesario; dos pacientes necesitan atención a la vez y solo hay una enfermera. Ante estos dilemas, la forma ética de razonar es: identificar los hechos y lo que la persona quiere, reconocer qué principios están en tensión, considerar las alternativas y sus consecuencias, consultar con la persona, la familia y el equipo, decidir con fundamento y documentar la decisión. Y cuando la situación supera lo cotidiano —conflictos graves de valores, decisiones de final de la vida o responsabilidades legales—, la enfermera no decide sola: lo plantea al equipo y a las instancias correspondientes. El estudio profundo de esos marcos corresponde a la asignatura de Ética, legislación y responsabilidad profesional; en Fundamentos, lo esencial es aprender a detectar el dilema, no mirar hacia otro lado y razonar con la persona en el centro.",
+        "aplicacion": "Los principios éticos se aplican desde el primer contacto. Al entrar a una habitación, la enfermera se presenta, llama a la persona por su nombre, explica lo que va a hacer y pide permiso antes de tocarla o de descubrir su cuerpo: eso es autonomía, dignidad y no maleficencia en un solo gesto. Al asear a una persona, protege su intimidad con biombos y toallas, trabaja con delicadeza y conversa con respeto: eso es cuidado humanístico. Al informar, usa palabras claras, comprueba que la persona entendió y le da tiempo para preguntar: eso es veracidad y autonomía.\n\nEn el trabajo en equipo, la ética se aplica en la comunicación: no hablar de un paciente en el pasillo, no burlarse de sus creencias ni de su cuerpo, no registrar juicios personales en la historia y avisar cuando algo no está bien. También se aplica en la defensa de la persona: si un paciente no recibe la atención que necesita, si una familia no entiende las indicaciones o si una rutina del servicio humilla a alguien, la enfermera lo señala y propone un cambio. Defender a la persona que no puede defenderse es una de las funciones éticas más importantes de la profesión.\n\nPara la estudiante, la práctica ética empieza por la autorreflexión: ¿cómo me gustaría que cuidaran a mi madre, a mi abuelo o a mí? ¿Estoy tratando a esta persona como trataría a alguien que quiero? Si la respuesta es no, algo hay que cambiar. Esa pregunta, hecha con honestidad cada día, es el mejor entrenamiento ético que existe, y es la que convierte la técnica en cuidado.",
+        "valor": "La valoración ética forma parte de la valoración de enfermería: la enfermera pregunta por las preferencias y valores de la persona, por sus creencias y prácticas, por quién toma las decisiones en su familia, por lo que le preocupa y por lo que considera un buen cuidado. También valora su capacidad para decidir: ¿entiende la información? ¿Puede expresar su voluntad? ¿Hay alguien que la presione? Y valora el entorno ético: ¿se respeta su intimidad? ¿Se le informa? ¿Se le trata con dignidad? Estos datos no son un añadido: son los que permiten planear un cuidado que la persona acepte y que respete quién es.",
+        "cuidados": [
+          {
+            "c": "Presentarse por el nombre y el rol, llamar a la persona por su nombre y explicar cada procedimiento antes de realizarlo, pidiendo su consentimiento.",
+            "j": "La presentación y la información previa respetan la autonomía y la dignidad, reducen la ansiedad y permiten una decisión libre e informada."
+          },
+          {
+            "c": "Proteger la intimidad durante el aseo, la exploración y los procedimientos, usando biombos, cortinas y toallas, y descubriendo solo la zona necesaria.",
+            "j": "La exposición innecesaria del cuerpo vulnera la dignidad y genera vergüenza y desconfianza; protegerla es un deber de no maleficencia y de respeto."
+          },
+          {
+            "c": "Escuchar sin interrumpir, mirar a la persona, reconocer sus emociones y dar tiempo para preguntas y respuestas.",
+            "j": "La escucha activa es la base de la relación de ayuda y del cuidado humanístico: permite conocer lo que la persona necesita y fortalece la confianza terapéutica."
+          },
+          {
+            "c": "No comentar información privada del paciente fuera del equipo de cuidado ni en lugares públicos, y compartirla solo con quien la necesita para cuidarlo.",
+            "j": "La confidencialidad protege la dignidad y la confianza; su violación daña la relación terapéutica y puede perjudicar a la persona."
+          },
+          {
+            "c": "Cumplir lo prometido a la persona y avisar cuando algo va a retrasarse o cambiar.",
+            "j": "La fidelidad sostiene la confianza: una promesa incumplida sin aviso hace que la persona deje de creer en el equipo y en el cuidado."
+          }
+        ],
+        "ejemplos": "Ejemplo 1: una enfermera va a asear a una señora mayor y, antes de empezar, le dice su nombre, le explica qué hará, corre la cortina, le pregunta si prefiere que le ayude su hija y cubre su cuerpo con una toalla, descubriendo solo la zona que lava. Ejemplo 2: un paciente pregunta si su operación es grave; la enfermera no le miente ni le da falsas seguridades: le dice que esa información se la dará el médico, que ella le acompañará y que puede preguntarle lo que quiera sobre el cuidado. Ejemplo 3: dos pacientes llaman a la vez; la enfermera atiende primero al que tiene un signo de alarma, explica al otro que volverá en unos minutos y cumple su palabra. Ejemplo 4: una familia pide que no se le diga nada al paciente sobre su diagnóstico; la enfermera escucha su preocupación, explica que el paciente tiene derecho a saber y acuerda con el equipo y la familia cómo informar con tacto y acompañamiento.",
+        "termino": [
+          {
+            "t": "Autonomía",
+            "d": "Respeto a la capacidad de la persona para decidir sobre su propia vida y su cuerpo, con información y sin coacción."
+          },
+          {
+            "t": "Beneficencia",
+            "d": "Principio de actuar en beneficio de la persona, buscando su bien."
+          },
+          {
+            "t": "No maleficencia",
+            "d": "Principio de no hacer daño a la persona, ni por acción ni por omisión."
+          },
+          {
+            "t": "Justicia",
+            "d": "Principio de tratar a todas las personas con equidad, sin discriminar, dando a cada una lo que necesita."
+          },
+          {
+            "t": "Confidencialidad",
+            "d": "Deber de proteger la información privada de la persona y no revelarla sin su permiso."
+          },
+          {
+            "t": "Dignidad",
+            "d": "Valor inherente de cada persona, que no depende de su edad, enfermedad ni condición y que el cuidado debe respetar siempre."
+          }
+        ],
+        "caso": {
+          "titulo": "La cortina abierta y la promesa incumplida",
+          "texto": "La señora Rosa, de 80 años, está hospitalizada y necesita ayuda para el aseo. La enfermera entra sin presentarse, no corre la cortina y empieza a descubrirla mientras habla con otra compañera sobre otro paciente. La señora Rosa se cubre con la sábana y se queda en silencio, avergonzada. Además, la enfermera le había prometido volver en diez minutos para ayudarla a levantarse y no volvió hasta dos horas después, sin avisar. La estudiante que observa la escena se pregunta qué principios se han vulnerado y qué habría hecho una enfermera con cuidado humanístico. Preguntas para razonar: 1) ¿Qué principios éticos se vulneran en esta escena y cómo? 2) ¿Qué gestos concretos habrían cambiado la experiencia de la señora Rosa? 3) ¿Qué debería hacer la estudiante si observa esta situación en su práctica?"
+        },
+        "resumen": "La ética del cuidado diario se apoya en la autonomía, la beneficencia, la no maleficencia y la justicia, concretadas en la veracidad, la fidelidad y la confidencialidad. La autonomía es respetar las decisiones informadas de la persona; la beneficencia, buscar su bien; la no maleficencia, no hacerle daño ni por omisión; y la justicia, tratar a todos con equidad, dando a cada uno lo que necesita. El cuidado humanístico reconoce la dignidad de la persona y se concreta en presentarse, llamar por el nombre, explicar y pedir permiso, proteger la intimidad, escuchar y cumplir lo prometido. Ante los dilemas cotidianos se razona con los hechos, los principios en tensión, las alternativas y la persona en el centro, y se consulta al equipo. La bioética profunda y el marco legal se estudian en la asignatura de Ética, legislación y responsabilidad profesional.",
+        "biblio": [
+          {
+            "ref": "Consejo Internacional de Enfermeras. Código de ética del CIE para las enfermeras. Ginebra: CIE. Consultado el 11 de diciembre de 2026.",
+            "url": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses"
+          },
+          {
+            "ref": "Potter, P. A., Perry, A. G., Stockert, P. A. y Hall, A. M. Fundamentos de enfermería. 10.ª ed. Barcelona: Elsevier."
+          },
+          {
+            "ref": "Alligood, M. R. Nursing Theorists and Their Work. 10.ª ed. St. Louis: Elsevier; 2022."
+          },
+          {
+            "ref": "Organización Mundial de la Salud. Enfermería y partería. Ginebra: OMS. Consultado el 11 de diciembre de 2026.",
+            "url": "https://www.who.int/es/news-room/fact-sheets/detail/nursing-and-midwifery"
+          },
+          {
+            "ref": "Consejo Internacional de Enfermeras. Definiciones de enfermería. Ginebra: CIE. Consultado el 11 de diciembre de 2026.",
+            "url": "https://www.icn.ch/nursing-policy/nursing-definitions"
+          }
+        ],
+        "cards": [
+          {
+            "front": "¿Qué es la autonomía en el cuidado?",
+            "back": "Respetar la capacidad de la persona para decidir sobre su vida y su cuerpo, con información y sin coacción."
+          },
+          {
+            "front": "¿Qué es la no maleficencia?",
+            "back": "No hacer daño a la persona, ni por acción ni por omisión, y prevenir los daños evitables."
+          },
+          {
+            "front": "¿Qué es la beneficencia?",
+            "back": "Actuar en beneficio de la persona, buscando su bien."
+          },
+          {
+            "front": "¿Qué es la justicia en Enfermería?",
+            "back": "Tratar a todas las personas con equidad, sin discriminar, dando a cada una lo que necesita."
+          },
+          {
+            "front": "¿Qué es la confidencialidad?",
+            "back": "Proteger la información privada de la persona y no revelarla sin su permiso."
+          },
+          {
+            "front": "¿Qué es el cuidado humanístico?",
+            "back": "El cuidado que reconoce la dignidad de la persona y se basa en la presencia, la escucha y el respeto."
+          },
+          {
+            "front": "¿Qué es la fidelidad?",
+            "back": "Cumplir los compromisos adquiridos con la persona, ser leal y constante."
+          },
+          {
+            "front": "¿Qué es la veracidad?",
+            "back": "Decir la verdad, no engañar y no dar falsas seguridades."
+          }
+        ],
+        "quiz": [
+          {
+            "type": "mc",
+            "q": "Antes de un procedimiento, una enfermera explica qué va a hacer, por qué y qué puede sentir la persona, y le pide su permiso. ¿Qué principio está ejerciendo principalmente?",
+            "opts": [
+              "La justicia.",
+              "La autonomía.",
+              "La confidencialidad.",
+              "La fidelidad."
+            ],
+            "a": 1,
+            "why": "Informar y pedir consentimiento respeta la capacidad de la persona para decidir sobre su propio cuerpo; eso es autonomía.",
+            "ex": "Si la persona dice que no, la enfermera explora sus motivos y ofrece alternativas, en lugar de presionarla.",
+            "extra": {
+              "q": "¿Qué es el consentimiento informado?",
+              "opts": [
+                "Una firma sin explicación.",
+                "Un proceso de información, comprensión y decisión libre.",
+                "Una orden del médico.",
+                "Un trámite sin importancia."
+              ],
+              "a": 1,
+              "why": "El consentimiento no es solo firmar: es entender lo que se va a hacer y decidir libremente."
+            }
+          },
+          {
+            "type": "mc",
+            "q": "Una enfermera atiende primero al paciente con un signo de alarma y explica al otro que volverá en unos minutos, y cumple su palabra. ¿Qué principios se combinan aquí?",
+            "opts": [
+              "Solo la beneficencia.",
+              "La justicia, la no maleficencia y la fidelidad.",
+              "Solo la confidencialidad.",
+              "Ninguno: es solo organización del trabajo."
+            ],
+            "a": 1,
+            "why": "Priorizar por necesidad es justicia; no dejar sin atender al que espera es no maleficencia; y volver cuando se prometió es fidelidad.",
+            "ex": "La equidad no es atender a todos a la vez, sino dar a cada uno lo que necesita en cada momento.",
+            "extra": {
+              "q": "¿Qué es la equidad en el cuidado?",
+              "opts": [
+                "Tratar a todos exactamente igual.",
+                "Dar a cada persona lo que necesita.",
+                "Atender primero al más simpático.",
+                "Atender solo a quien lo pide."
+              ],
+              "a": 1,
+              "why": "La equidad ajusta la atención a las necesidades de cada persona, en lugar de repartirla igual sin mirar quién necesita más."
+            }
+          },
+          {
+            "type": "mc",
+            "q": "¿Cuál de estas acciones es un ejemplo de cuidado humanístico?",
+            "opts": [
+              "Llamar al paciente por su número de cama.",
+              "Presentarse, llamar a la persona por su nombre, proteger su intimidad y escuchar sin prisa.",
+              "Hablar del paciente en el pasillo con otros compañeros.",
+              "Hacer el procedimiento lo más rápido posible sin explicar nada."
+            ],
+            "a": 1,
+            "why": "El cuidado humanístico reconoce la dignidad de la persona y se concreta en gestos de respeto, presencia y escucha.",
+            "ex": "Cubrir el cuerpo durante el aseo o mirar a los ojos al hablar son gestos humanísticos con efecto real en la confianza.",
+            "extra": {
+              "q": "¿Quién describió la teoría del cuidado humano?",
+              "opts": [
+                "Jean Watson.",
+                "Dorothea Orem.",
+                "Florence Nightingale.",
+                "Hildegard Peplau."
+              ],
+              "a": 0,
+              "why": "Watson puso en el centro la relación transpersonal, la dignidad y la presencia auténtica."
+            }
+          },
+          {
+            "type": "tf",
+            "q": "La confidencialidad significa no compartir nunca ninguna información del paciente con nadie, ni siquiera con el equipo que lo cuida.",
+            "a": false,
+            "why": "La confidencialidad protege la información privada, pero compartirla con el equipo que necesita cuidarlo es necesario y legítimo; lo que se prohíbe es revelarla fuera de ese ámbito.",
+            "ex": "Comentar el caso de un paciente en el comedor o en redes sociales sí vulnera la confidencialidad.",
+            "extra": {
+              "q": "¿Qué vulnera la confidencialidad?",
+              "opts": [
+                "Informar al médico del equipo sobre un cambio del paciente.",
+                "Comentar la situación de un paciente en el pasillo.",
+                "Registrar los datos en la historia clínica.",
+                "Preguntar al paciente por sus preferencias."
+              ],
+              "a": 1,
+              "why": "Hablar en el pasillo expone información privada a personas que no necesitan conocerla."
+            }
+          },
+          {
+            "type": "write",
+            "q": "Escribe los cuatro principios éticos clásicos del cuidado.",
+            "accepted": [
+              "autonomia, beneficencia, no maleficencia y justicia",
+              "autonomia, beneficencia, no-maleficencia y justicia"
+            ],
+            "keywords": [
+              "autonomia",
+              "beneficencia",
+              "maleficencia",
+              "justicia"
+            ],
+            "correct": "Autonomía, beneficencia, no maleficencia y justicia.",
+            "why": "Son los cuatro principios clásicos que orientan el cuidado, concretados además por la veracidad, la fidelidad y la confidencialidad.",
+            "ex": "Ante un paciente que rechaza un cuidado, la autonomía pide respetar su decisión y la beneficencia pide explorar cómo ayudarle de otra forma.",
+            "extra": {
+              "q": "¿Qué principio se vulnera al exponer innecesariamente el cuerpo de un paciente?",
+              "opts": [
+                "La dignidad y la no maleficencia.",
+                "La justicia.",
+                "La veracidad.",
+                "Ninguno."
+              ],
+              "a": 0,
+              "why": "Exponer el cuerpo sin necesidad vulnera la dignidad y causa un daño evitable a la persona."
+            }
+          },
+          {
+            "type": "match",
+            "q": "Relaciona cada principio con su significado.",
+            "pairs": [
+              {
+                "l": "Autonomía",
+                "r": "Respetar las decisiones informadas de la persona."
+              },
+              {
+                "l": "Beneficencia",
+                "r": "Actuar buscando el bien de la persona."
+              },
+              {
+                "l": "No maleficencia",
+                "r": "No hacer daño, ni por acción ni por omisión."
+              },
+              {
+                "l": "Justicia",
+                "r": "Tratar a todos con equidad, sin discriminar."
+              }
+            ],
+            "why": "Estos cuatro principios son la base para razonar cualquier dilema del cuidado diario.",
+            "ex": "Si los sabes relacionar, podrás explicar por qué una decisión es ética y no solo decir que «se siente mal».",
+            "extra": {
+              "q": "¿Qué documento del CIE recoge los deberes éticos de la enfermera?",
+              "opts": [
+                "El Código de Ética del CIE para las enfermeras.",
+                "La historia clínica.",
+                "El plan de estudios.",
+                "El contrato laboral."
+              ],
+              "a": 0,
+              "why": "El Código de Ética del CIE recoge los deberes hacia las personas, la práctica, la profesión y la salud global."
+            }
+          },
+          {
+            "type": "case",
+            "caso": "La señora Rosa, de 80 años, necesita ayuda para el aseo. La enfermera entra sin presentarse, no corre la cortina y empieza a descubrirla mientras habla con otra compañera sobre otro paciente. La señora Rosa se cubre con la sábana, avergonzada. Además, la enfermera le prometió volver en diez minutos para ayudarla a levantarse y no volvió hasta dos horas después, sin avisar.",
+            "q": "¿Qué se vulneró en esta escena y qué habría hecho una enfermera con cuidado humanístico?",
+            "opts": [
+              "No se vulneró nada: el aseo es un procedimiento técnico sin dimensión ética.",
+              "Se vulneraron la dignidad, la autonomía, la no maleficencia y la fidelidad; una enfermera humanística se habría presentado, protegido su intimidad, pedido permiso y cumplido su promesa.",
+              "Solo se vulneró la justicia.",
+              "La culpa es de la señora Rosa por avergonzarse."
+            ],
+            "a": 1,
+            "why": "No presentarse ni proteger la intimidad vulnera la dignidad y la autonomía; hablar de otro paciente delante de ella rompe la confidencialidad; y no cumplir la promesa sin avisar vulnera la fidelidad.",
+            "ex": "Presentarse, correr la cortina, explicar, pedir permiso y avisar de un retraso son gestos pequeños que cambian por completo la experiencia del cuidado.",
+            "extra": {
+              "q": "¿Qué debería hacer la estudiante que observa esta escena?",
+              "opts": [
+                "Ignorarla, porque no es su paciente.",
+                "Reflexionar, comentarla con su tutora y aprender qué haría distinto, sin humillar a la enfermera delante de la paciente.",
+                "Reírse con la enfermera.",
+                "Contarlo en redes sociales."
+              ],
+              "a": 1,
+              "why": "La estudiante aprende también de lo que ve mal: lo razona con su tutora y decide cómo cuidará ella, sin vulnerar a nadie más."
+            }
+          }
+        ]
+      },
+      {
+        "id": "fund-comunicacion",
+        "subject": "Fundamentos de enfermería",
+        "title": "Comunicación terapéutica y relación enfermera-paciente",
+        "intro": "La comunicación es la herramienta más usada y más poderosa de la enfermería: antes de tocar, medir o administrar cualquier cosa, la enfermera habla, escucha y observa. Gran parte del cuidado ocurre a través de las palabras, los gestos y los silencios, y la calidad de esa comunicación decide si el paciente confía, comprende su tratamiento y colabora con él.\n\nLa comunicación terapéutica es el uso intencionado de la comunicación para ayudar al paciente: no es charlar por charlar, sino escuchar, preguntar y responder de forma que el paciente se sienta comprendido, conserve su dignidad y participe en sus decisiones. Esta lección enseña sus bases, sus técnicas, sus barreras y cómo se construye una relación enfermera-paciente basada en el respeto y la confianza.",
+        "objetivos": [
+          "Definir la comunicación terapéutica y explicar sus objetivos en el cuidado de enfermería.",
+          "Identificar los elementos del proceso de comunicación y las formas verbal y no verbal.",
+          "Aplicar las técnicas de comunicación terapéutica y reconocer las respuestas no terapéuticas.",
+          "Analizar las barreras de la comunicación y las estrategias para superarlas en situaciones clínicas reales."
+        ],
+        "previos": "La estudiante debe conocer el proceso de enfermería y la etapa de valoración, porque gran parte de la información se obtiene comunicándose con el paciente. También conviene recordar los conceptos de empatía, respeto y dignidad de la persona, y que la comunicación es un intercambio en el que tanto la enfermera como el paciente envían y reciben mensajes al mismo tiempo.",
+        "def": "La comunicación es el proceso por el cual dos o más personas intercambian información, ideas, sentimientos y significados. Sus elementos son: el emisor, que inicia el mensaje; el mensaje, que es el contenido que se transmite; el canal o medio, como la voz, la escritura o los gestos; el receptor, que recibe e interpreta el mensaje; la retroalimentación, que es la respuesta del receptor y confirma si el mensaje se entendió; y el contexto, que es el entorno físico, social y emocional en el que ocurre el intercambio. El ruido es cualquier interferencia que distorsiona el mensaje, por ejemplo, un ambiente ruidoso, el dolor, la ansiedad o las diferencias de idioma.\n\nLa comunicación terapéutica es una forma de comunicación profesional, intencionada y centrada en el paciente, cuyo propósito es favorecer su bienestar, ayudarle a expresar lo que siente y piensa, y apoyar su participación en el cuidado. No es una conversación social: tiene un objetivo clínico, se guía por el respeto y la empatía, y la enfermera asume la responsabilidad de que el mensaje sea claro y comprensible. La relación enfermera-paciente es el vínculo profesional de confianza que se construye con esa comunicación: el paciente confía en la competencia y la buena intención de la enfermera, y la enfermera responde con cuidado competente, honestidad y respeto por la autonomía del paciente. Hildegard Peplau describió esta relación como un proceso con fases de orientación, identificación, aprovechamiento y resolución, que se mencionan aquí solo como referencia, porque su teoría se estudia en la lección de teorías de enfermería.",
+        "expl": "El proceso de comunicación en enfermería\n\nToda comunicación tiene un propósito y un efecto. Cuando la enfermera entra a una habitación, comunica antes de hablar: su postura, su expresión y su forma de acercarse ya dicen al paciente si está disponible o apurada, si le importa o si solo cumple un trámite. Por eso el primer paso es la conciencia de una misma: la enfermera debe observar su propio lenguaje no verbal y su actitud, porque el paciente interpreta ambos. Un mensaje claro requiere además un lenguaje adaptado a la persona: palabras sencillas, sin jerga técnica innecesaria, con un ritmo pausado y comprobando que se ha comprendido. La retroalimentación es lo que cierra el círculo: pedir al paciente que repita con sus palabras lo entendido permite detectar malentendidos antes de que causen daño.\n\nLa comunicación verbal y la no verbal\n\nLa comunicación verbal es lo que se dice con palabras, oralmente o por escrito. La no verbal incluye la expresión facial, el contacto visual, la postura, los gestos, el tono y el volumen de la voz, el uso del espacio y el contacto físico, como tomar la mano de un paciente. En el cuidado, lo no verbal con frecuencia pesa más que las palabras: decir «estoy aquí para ayudarte» con los brazos cruzados y mirando el reloj transmite lo contrario. La congruencia entre lo verbal y lo no verbal genera confianza; la incongruencia genera duda y ansiedad. La enfermera observa también la comunicación no verbal del paciente, porque el dolor, el miedo o la tristeza se expresan muchas veces sin palabras, con una mirada, un gesto de tensión o el silencio.\n\nQué es la comunicación terapéutica y para qué sirve\n\nLa comunicación terapéutica es el intercambio entre la enfermera y el paciente mediante métodos verbales y no verbales, con el objetivo de ayudar al paciente a superar alguna forma de malestar emocional o psicológico y a participar en su cuidado. Sus objetivos son concretos: establecer una relación de confianza, conocer al paciente como persona y no solo como enfermedad, obtener información necesaria para la valoración, ayudarle a expresar sentimientos y preocupaciones, informarle de forma comprensible, apoyar sus decisiones y reducir su ansiedad. A diferencia de la conversación social, la comunicación terapéutica se centra en el paciente, no en la enfermera: la enfermera no cuenta sus problemas ni busca que el paciente la consuele. También es distinta de la comunicación informativa simple, porque no solo transmite datos: crea un espacio seguro donde el paciente puede hablar de lo que le preocupa.\n\nTécnicas de comunicación terapéutica\n\nLas técnicas terapéuticas son herramientas concretas. La escucha activa es prestar atención completa, sin interrumpir, mostrando con la mirada y la postura que se está escuchando. El silencio terapéutico da tiempo al paciente para pensar y sentir. Las preguntas abiertas, que empiezan con «qué» o «cómo», invitan a respuestas amplias; las cerradas, de sí o no, precisan datos concretos. La clarificación pide explicar algo ambiguo, el parafraseo repite con otras palabras lo dicho para confirmar que se entendió, y el reflejo devuelve el sentimiento que se percibe: «parece que esto le da mucho miedo». Resumir ordena lo principal de la conversación y validar reconoce que los sentimientos del paciente son comprensibles. Ninguna técnica funciona por sí sola: su valor está en usarla con sinceridad y en el momento adecuado.\n\nRespuestas no terapéuticas y barreras\n\nHay respuestas que cierran la comunicación y deben evitarse. Dar falsas seguridades, como «no se preocupe, todo saldrá bien», minimiza el miedo del paciente y rompe la confianza cuando la realidad es distinta. Juzgar o moralizar, como «usted debería cuidarse más», hace que el paciente se calle. Dar consejos prematuros sin escuchar primero impide conocer el problema real. Cambiar de tema cuando el paciente expresa algo doloroso le enseña que ese tema no se puede hablar. Hacer preguntas de «por qué» de forma acusatoria, como «¿por qué no tomó su medicamento?», suena a interrogatorio. Las barreras también vienen del paciente y del entorno: el dolor, la ansiedad, la fatiga, las diferencias de idioma y cultura, la pérdida de audición, el ruido ambiental, la falta de privacidad y la prisa. La enfermera no siempre puede eliminar la barrera, pero sí puede reconocerla y adaptarse: hablar más despacio, buscar un lugar privado, usar un intérprete cuando hace falta o escribir las ideas clave.\n\nLa relación enfermera-paciente y la comunicación en situaciones especiales\n\nLa relación enfermera-paciente es profesional, no de amistad: se basa en la confianza, el respeto, la confidencialidad y unos límites claros. La enfermera es cercana y cálida, pero no comparte su vida personal como lo haría una amiga, no promete lo que no puede cumplir y no decide por el paciente. La relación se construye en cada encuentro: cumpliendo lo prometido, explicando lo que se va a hacer y pidiendo permiso antes de tocar o de realizar un procedimiento. En situaciones especiales la comunicación exige más cuidado: con niños se usan palabras sencillas; con adultos mayores se habla despacio y de frente; con pérdida auditiva se reduce el ruido de fondo y se apoya el mensaje con gestos o escritura; y cuando hay barrera de idioma se usa un intérprete profesional para la información clínica importante. En todos los casos la regla es la misma: tratar al paciente como una persona con historia, valores y capacidad de decidir, y no como un caso clínico.",
+        "aplicacion": "En la práctica diaria, la comunicación terapéutica se usa en cada contacto: al ingresar a un paciente, la enfermera se presenta por su nombre, explica quién es y qué va a hacer, y pregunta cómo se siente, lo que reduce la ansiedad del primer encuentro. Durante la valoración, las preguntas abiertas permiten descubrir preocupaciones que ningún formulario recoge, como el miedo a una cirugía o la dificultad para pagar un medicamento, y esa información cambia el plan de cuidados.\n\nCuando hay que dar información difícil, como explicar un procedimiento doloroso o una mala noticia, la comunicación terapéutica marca la diferencia: se busca un lugar privado, se usa un lenguaje claro, se da la información poco a poco y se deja espacio para las preguntas y el silencio. La enfermera no abandona al paciente después de dar la información; se queda, escucha y acompaña.\n\nTambién es esencial en el trabajo en equipo: la enfermera comunica al médico y a sus colegas los cambios del paciente con información clara, ordenada y oportuna, y escucha sus aportaciones sin interrumpir. Una mala comunicación entre profesionales es una causa frecuente de errores, por lo que la claridad al transmitir y al recibir información forma parte del cuidado seguro.\n\nPor último, la comunicación terapéutica se usa con la familia: explicar, escuchar sus dudas y reconocer su esfuerzo les ayuda a apoyar al paciente en casa. En el alta, comprobar con el teach-back, es decir, pedir al paciente que explique con sus palabras cómo tomará su medicamento o cómo cuidará su herida, confirma que la enseñanza fue comprendida y previene reingresos.",
+        "valor": "La valoración de la comunicación del paciente incluye observar su capacidad para expresarse, el idioma que habla, su nivel de comprensión, su audición y su visión, y su estado emocional. La enfermera pregunta al paciente cómo prefiere comunicarse, si necesita un intérprete, lentes o un auxiliar auditivo, y registra estas necesidades para que todo el equipo las respete. También valora la comunicación no verbal: la expresión facial, la postura, el contacto visual y los silencios, que pueden revelar dolor, miedo o tristeza que el paciente no dice con palabras. Se exploran las barreras: dolor, ansiedad, fatiga, efectos de medicamentos, diferencias culturales y creencias sobre la enfermedad. Esta valoración se repite en cada turno, porque la capacidad de comunicarse cambia con el estado del paciente.",
+        "cuidados": [
+          {
+            "c": "Presentarse por el nombre y el papel profesional al iniciar cada contacto con el paciente, explicando qué se va a hacer.",
+            "j": "Presentarse reduce la ansiedad del paciente, establece la confianza y le permite saber a quién dirigirse, lo que favorece la colaboración con el cuidado."
+          },
+          {
+            "c": "Practicar la escucha activa: mirar al paciente, no interrumpir, adoptar una postura abierta y dedicar tiempo suficiente a la conversación.",
+            "j": "La escucha activa hace que el paciente se sienta comprendido y revela información clínica y emocional que no aparece en los formularios, lo que mejora la valoración."
+          },
+          {
+            "c": "Usar preguntas abiertas para explorar preocupaciones y preguntas cerradas solo para precisar datos concretos.",
+            "j": "Las preguntas abiertas permiten que el paciente exprese lo que realmente le preocupa, mientras que las cerradas confirman datos; combinarlas da una valoración completa sin convertir la entrevista en un interrogatorio."
+          },
+          {
+            "c": "Aplicar el teach-back: pedir al paciente que explique con sus palabras la información o la enseñanza recibida.",
+            "j": "El teach-back comprueba la comprensión real en lugar de suponerla, detecta malentendidos antes del alta y reduce errores en la toma de medicamentos y en el autocuidado."
+          },
+          {
+            "c": "Garantizar privacidad y un entorno adecuado antes de conversaciones sensibles: cerrar la puerta, bajar la voz y evitar interrupciones.",
+            "j": "La privacidad protege la dignidad y la confidencialidad del paciente y hace más probable que comparta información sensible, lo que mejora la valoración y la relación de confianza."
+          },
+          {
+            "c": "Adaptar la comunicación a las necesidades del paciente: hablar despacio y de frente, usar intérprete profesional cuando hay barrera de idioma, y apoyar el mensaje con escritura o gestos si hay pérdida auditiva.",
+            "j": "Adaptar el mensaje asegura que la información llegue y se comprenda, evita errores por malentendidos y respeta el derecho del paciente a participar en sus decisiones."
+          }
+        ],
+        "compl": "La mala comunicación tiene consecuencias reales y prevenibles. Un mensaje mal comprendido puede llevar a que el paciente tome mal un medicamento, no siga las indicaciones del alta o no reconozca los signos de alarma, lo que aumenta el riesgo de complicaciones y reingresos. La falta de escucha puede hacer que se pase por alto un síntoma importante, como un dolor nuevo o un cambio en el estado de ánimo, y retrasar la atención. En el equipo de salud, una transmisión incompleta o confusa de la información favorece errores y omisiones en el cuidado. La prevención está en las mismas técnicas de esta lección: escuchar sin interrumpir, comprobar la comprensión con el teach-back, documentar lo acordado, usar un lenguaje claro y crear un entorno sin prisas ni interrupciones para las conversaciones importantes.",
+        "ejemplos": "Una paciente de 68 años va a ser operada por primera vez y dice que no durmió en toda la noche. La enfermera se sienta, la mira y le pregunta: «¿qué es lo que más le preocupa de la cirugía?». La paciente explica que tiene miedo de no despertar de la anestesia. La enfermera escucha, valida su miedo, le explica con palabras sencillas qué hace el anestesiólogo y qué medidas de vigilancia existen, y le ofrece que su hija la acompañe hasta la puerta del quirófano.\n\nUn paciente joven con diabetes recién diagnosticada asiente a todo lo que se le explica sobre la insulina, pero la enfermera sospecha que no lo ha comprendido. Le pide que le explique con sus palabras cómo se aplicará la insulina y qué hará si su glucosa baja demasiado. El paciente se equivoca en la dosis y en los síntomas de hipoglucemia, por lo que la enfermera repite la enseñanza con una demostración práctica y le entrega las instrucciones por escrito.\n\nDurante el cambio de turno, una enfermera entrega a su colega la información de un paciente con dolor torácico nuevo usando datos desordenados y sin mencionar la hora exacta del inicio. Su colega le pide que repita la información de forma ordenada, con los signos vitales y la hora del síntoma, y ambas registran lo acordado, evitando que el dato se pierda.",
+        "termino": [
+          {
+            "t": "Comunicación terapéutica",
+            "d": "Comunicación profesional e intencionada, centrada en el paciente, que busca favorecer su bienestar, ayudarle a expresar lo que siente y apoyar su participación en el cuidado."
+          },
+          {
+            "t": "Escucha activa",
+            "d": "Atención completa al mensaje del paciente, sin interrumpir, con contacto visual, postura abierta y señales de que se está comprendiendo lo que dice."
+          },
+          {
+            "t": "Empatía",
+            "d": "Capacidad de comprender los sentimientos y la perspectiva de otra persona, sin juzgarla, y de comunicarle esa comprensión."
+          },
+          {
+            "t": "Retroalimentación",
+            "d": "Respuesta del receptor que confirma si el mensaje fue recibido y comprendido, y que permite corregir malentendidos."
+          },
+          {
+            "t": "Teach-back",
+            "d": "Técnica de comprobación en la que se pide al paciente que explique con sus propias palabras la información o enseñanza recibida, para confirmar su comprensión."
+          }
+        ],
+        "caso": {
+          "titulo": "La señora que asentía a todo",
+          "texto": "La señora Marta, de 74 años, fue dada de alta después de una hospitalización por insuficiencia cardiaca. Durante la enseñanza del alta, la enfermera le explicó la dieta baja en sal, los medicamentos y los signos de alarma. La señora Marta asentía a todo y sonreía, pero no hacía preguntas. Al día siguiente, su hija llama al hospital porque su mamá tomó dos veces la dosis del diurético y no sabe qué alimentos debe evitar. La enfermera revisa el registro y encuentra que la enseñanza se documentó como «comprendida». ¿Qué falló en la comunicación durante el alta? ¿Qué técnica habría permitido comprobar la comprensión real de la señora Marta? ¿Qué barreras pudieron influir en que ella asintiera sin haber comprendido?"
+        },
+        "resumen": "La comunicación es un proceso con emisor, mensaje, canal, receptor, retroalimentación y contexto, y el ruido puede distorsionarla. La comunicación terapéutica es intencionada y centrada en el paciente, y su objetivo es ayudarle a expresarse, comprender su situación y participar en su cuidado. Sus técnicas incluyen la escucha activa, el silencio terapéutico, las preguntas abiertas, la clarificación, el parafraseo, el reflejo y el teach-back. Las respuestas no terapéuticas, como las falsas seguridades, los juicios y los consejos prematuros, cierran la comunicación y deben evitarse. La relación enfermera-paciente se basa en la confianza, el respeto, la confidencialidad y los límites profesionales. Adaptar la comunicación a cada persona, garantizar privacidad y comprobar la comprensión son formas concretas de prevenir errores y de cuidar mejor.",
+        "biblio": [
+          {
+            "ref": "Fite RO, Assefa M, Demissie A, Belachew T. Predictors of therapeutic communication between nurses and hospitalized patients. Heliyon. 2019;5(10):e02665. doi:10.1016/j.heliyon.2019.e02665. Consultado el 11 de diciembre de 2026.",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6838810/"
+          },
+          {
+            "ref": "Consejo Internacional de Enfermeras (CIE). Código de ética del CIE para las enfermeras. Edición revisada 2021. Ginebra: CIE; 2021. Consultado el 11 de diciembre de 2026.",
+            "url": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses"
+          },
+          {
+            "ref": "Potter PA, Perry AG, Stockert PA, Hall AM. Fundamentos de enfermería. Elsevier."
+          }
+        ],
+        "cards": [
+          {
+            "front": "¿Qué es la comunicación terapéutica?",
+            "back": "Comunicación profesional e intencionada, centrada en el paciente, para ayudarle a expresarse, comprender su situación y participar en su cuidado."
+          },
+          {
+            "front": "¿Cuáles son los elementos del proceso de comunicación?",
+            "back": "Emisor, mensaje, canal, receptor, retroalimentación y contexto; el ruido puede interferir."
+          },
+          {
+            "front": "¿Qué es la escucha activa?",
+            "back": "Atención completa sin interrumpir, con contacto visual y postura abierta, mostrando que se comprende el mensaje."
+          },
+          {
+            "front": "¿Para qué sirve el teach-back?",
+            "back": "Para comprobar la comprensión real pidiendo al paciente que explique con sus palabras lo enseñado."
+          },
+          {
+            "front": "¿Qué es una respuesta no terapéutica? Da un ejemplo.",
+            "back": "Una respuesta que cierra la comunicación, como dar falsas seguridades: «no se preocupe, todo saldrá bien»."
+          },
+          {
+            "front": "¿Qué diferencia hay entre una pregunta abierta y una cerrada?",
+            "back": "La abierta invita a respuestas amplias («¿cómo se siente?»); la cerrada busca datos precisos de sí o no."
+          },
+          {
+            "front": "¿Qué es el reflejo en comunicación terapéutica?",
+            "back": "Devolver al paciente el sentimiento que se percibe en él, por ejemplo: «parece que esto le da mucho miedo»."
+          },
+          {
+            "front": "¿Por qué importa la congruencia entre lo verbal y lo no verbal?",
+            "back": "Porque si las palabras dicen una cosa y el cuerpo otra, el paciente confía en lo no verbal y pierde confianza."
+          }
+        ],
+        "quiz": [
+          {
+            "type": "mc",
+            "q": "Una enfermera le dice a un paciente ansioso antes de una cirugía: «Cuénteme, ¿qué es lo que más le preocupa?». ¿Qué técnica está usando?",
+            "opts": [
+              "Una pregunta cerrada para obtener datos rápidos",
+              "Una pregunta abierta para explorar las preocupaciones del paciente",
+              "Una falsa seguridad para tranquilizarlo",
+              "Un consejo prematuro sin escuchar primero"
+            ],
+            "a": 1,
+            "why": "Las preguntas abiertas, que empiezan con «qué» o «cómo», invitan a respuestas amplias y permiten conocer lo que realmente preocupa al paciente.",
+            "ex": "Si el paciente responde que teme no despertar de la anestesia, la enfermera ya sabe qué información necesita y puede explicarle las medidas de vigilancia.",
+            "extra": {
+              "q": "¿Cuál de estas respuestas es una falsa seguridad?",
+              "opts": [
+                "«Parece que esto le preocupa mucho»",
+                "«No se preocupe, todo saldrá bien»",
+                "«¿Me puede explicar a qué se refiere?»",
+                "«Vamos a revisar juntos lo que le expliqué»"
+              ],
+              "a": 1,
+              "why": "Decir «todo saldrá bien» promete algo que no se puede garantizar y minimiza el miedo del paciente en lugar de escucharlo."
+            }
+          },
+          {
+            "type": "mc",
+            "q": "Durante una enseñanza sobre insulina, el paciente asiente a todo pero la enfermera duda de que haya comprendido. ¿Qué debe hacer?",
+            "opts": [
+              "Repetir la explicación más rápido para no quitarle tiempo",
+              "Pedirle que explique con sus palabras cómo se aplicará la insulina",
+              "Anotar que la enseñanza fue comprendida porque asintió",
+              "Darle el folleto y terminar la enseñanza"
+            ],
+            "a": 1,
+            "why": "El teach-back comprueba la comprensión real: asentir no significa comprender, y pedirle que lo explique revela los malentendidos antes del alta.",
+            "ex": "Si el paciente se equivoca en la dosis al explicarla, la enfermera puede repetir la enseñanza con una demostración práctica.",
+            "extra": {
+              "q": "¿Qué indica la retroalimentación en el proceso de comunicación?",
+              "opts": [
+                "Que el mensaje fue enviado",
+                "Que el receptor recibió y comprendió el mensaje",
+                "Que el emisor habló con claridad",
+                "Que no hubo ruido en el ambiente"
+              ],
+              "a": 1,
+              "why": "La retroalimentación es la respuesta del receptor que confirma si el mensaje se recibió y se comprendió."
+            }
+          },
+          {
+            "type": "mc",
+            "q": "Una enfermera dice «estoy aquí para ayudarte» mientras mira el reloj y mantiene los brazos cruzados. ¿Qué es lo más probable que perciba el paciente?",
+            "opts": [
+              "Que la enfermera está disponible y le importa",
+              "Que el mensaje no verbal contradice las palabras y genera desconfianza",
+              "Que la enfermera es eficiente y profesional",
+              "Que no hay ningún problema de comunicación"
+            ],
+            "a": 1,
+            "why": "La comunicación no verbal con frecuencia pesa más que las palabras; la incongruencia entre ambas genera duda y desconfianza.",
+            "ex": "La misma frase, dicha sentándose, mirando al paciente y con tono tranquilo, transmite disponibilidad real.",
+            "extra": {
+              "q": "¿Qué forma parte de la comunicación no verbal?",
+              "opts": [
+                "Las palabras escritas en un folleto",
+                "La expresión facial, la postura y el tono de voz",
+                "El contenido de una pregunta cerrada",
+                "El idioma que habla el paciente"
+              ],
+              "a": 1,
+              "why": "La comunicación no verbal incluye la expresión facial, el contacto visual, la postura, los gestos y el tono de voz."
+            }
+          },
+          {
+            "type": "tf",
+            "q": "La comunicación terapéutica es una conversación social sin objetivo clínico, en la que la enfermera puede contar sus propios problemas para que el paciente se sienta acompañado.",
+            "a": false,
+            "why": "La comunicación terapéutica es intencionada, tiene un objetivo clínico y se centra en el paciente, no en la enfermera.",
+            "ex": "Si la enfermera cuenta sus problemas, el foco deja de estar en el paciente y la relación profesional se distorsiona.",
+            "extra": {
+              "q": "¿Cuál es el objetivo principal de la comunicación terapéutica?",
+              "opts": [
+                "Entretener al paciente durante su estancia",
+                "Ayudar al paciente a expresarse y participar en su cuidado",
+                "Que la enfermera se sienta escuchada",
+                "Evitar que el paciente haga preguntas"
+              ],
+              "a": 1,
+              "why": "Su objetivo es favorecer el bienestar del paciente, ayudarle a expresar lo que siente y apoyar su participación en el cuidado."
+            }
+          },
+          {
+            "type": "write",
+            "q": "Escribe el nombre de la técnica que consiste en pedir al paciente que explique con sus propias palabras la información recibida para comprobar que la comprendió.",
+            "accepted": [
+              "teach-back",
+              "teach back",
+              "tecnica teach-back",
+              "tecnica de teach-back",
+              "metodo teach-back",
+              "retroensenanza",
+              "retro-ensenanza"
+            ],
+            "keywords": [
+              "teach",
+              "back",
+              "explicar",
+              "palabras",
+              "comprension",
+              "comprobar"
+            ],
+            "correct": "Teach-back: pedir al paciente que explique con sus propias palabras la información o enseñanza recibida, para comprobar su comprensión real.",
+            "why": "El teach-back es la técnica de comprobación de la comprensión: asentir no basta, hay que verificar que el paciente puede explicar lo aprendido.",
+            "ex": "Después de enseñar el uso del inhalador, la enfermera le pide al paciente que le muestre y le explique los pasos.",
+            "extra": {
+              "q": "¿Qué técnica repite con otras palabras lo que el paciente dijo para confirmar que se entendió?",
+              "opts": [
+                "El parafraseo",
+                "El consejo prematuro",
+                "La falsa seguridad",
+                "El cambio de tema"
+              ],
+              "a": 0,
+              "why": "El parafraseo repite con otras palabras lo dicho por el paciente para confirmar la comprensión."
+            }
+          },
+          {
+            "type": "match",
+            "q": "Relaciona cada técnica con su descripción.",
+            "pairs": [
+              {
+                "l": "Escucha activa",
+                "r": "Atención completa sin interrumpir, mostrando que se comprende el mensaje"
+              },
+              {
+                "l": "Silencio terapéutico",
+                "r": "Dar tiempo al paciente para pensar y sentir, comunicando que no hay prisa"
+              },
+              {
+                "l": "Clarificación",
+                "r": "Pedir que el paciente explique algo ambiguo que dijo"
+              },
+              {
+                "l": "Reflejo",
+                "r": "Devolver al paciente el sentimiento que se percibe en él"
+              }
+            ],
+            "why": "Cada técnica tiene una función distinta: escuchar, dar tiempo, precisar el significado o nombrar el sentimiento del paciente.",
+            "ex": "Ante un paciente que dice «me siento mal», la clarificación pregunta a qué se refiere, y el reflejo nombra el miedo que se percibe.",
+            "extra": {
+              "q": "¿Qué técnica consiste en resumir lo principal de la conversación para ordenarlo?",
+              "opts": [
+                "El resumen",
+                "El juicio",
+                "La interrupción",
+                "La pregunta de «por qué»"
+              ],
+              "a": 0,
+              "why": "Resumir recoge lo principal de la conversación y lo ordena, confirmando lo acordado."
+            }
+          },
+          {
+            "type": "case",
+            "caso": "El señor Luis, de 59 años, está hospitalizado por una exacerbación de su enfermedad pulmonar. Cuando la enfermera le explica el uso del inhalador, él mira hacia otro lado, responde con monosílabos y dice «sí, sí, ya entendí». La enfermera nota que tiene la respiración agitada y que no ha dormido bien.",
+            "q": "¿Cuál es la mejor respuesta de la enfermera en este momento?",
+            "opts": [
+              "Terminar la enseñanza rápido porque el paciente ya dijo que entendió",
+              "Decirle «no se preocupe, es muy fácil» y dejarle el folleto",
+              "Detenerse, reconocer que parece cansado y preocupado, y preguntarle qué le inquieta del tratamiento",
+              "Preguntarle «¿por qué no pone atención?» para que se concentre"
+            ],
+            "a": 2,
+            "why": "Detenerse y nombrar lo que se observa —cansancio y preocupación— abre la comunicación, valida al paciente y permite descubrir la barrera real antes de seguir enseñando.",
+            "ex": "Si el paciente confiesa que teme no poder pagar el inhalador, la enfermera puede buscar alternativas con el equipo en lugar de repetir una enseñanza que no se está recibiendo.",
+            "extra": {
+              "q": "¿Qué barrera de comunicación está presente en el señor Luis?",
+              "opts": [
+                "La falta de privacidad",
+                "La diferencia de idioma",
+                "La fatiga y la dificultad respiratoria",
+                "El exceso de información escrita"
+              ],
+              "a": 2,
+              "why": "La agitación respiratoria y la falta de sueño son barreras físicas que dificultan la atención y la comprensión."
+            }
+          }
+        ]
+      },
+      {
+        "id": "fund-registros",
+        "subject": "Fundamentos de enfermería",
+        "title": "Registros y documentación clínica",
+        "intro": "Lo que no está registrado es como si no se hubiera hecho: esa frase, repetida en todas las escuelas de enfermería, resume por qué la documentación es una parte central del cuidado. El registro es la memoria del equipo de salud, la prueba de lo que se hizo y la base para decidir lo que sigue.\n\nEn México, el expediente clínico está regulado por la NOM-004-SSA3-2012, que sigue vigente y establece qué documentos lo forman, qué debe contener cada nota y cómo debe conservarse. Esta lección enseña la norma, los principios de un buen registro y cómo escribir notas de enfermería claras, objetivas y oportunas, que protegen al paciente y también a quien cuida.",
+        "objetivos": [
+          "Explicar qué es el expediente clínico y qué establece la NOM-004-SSA3-2012 sobre su integración y conservación.",
+          "Identificar los documentos del expediente clínico y el contenido mínimo de las notas.",
+          "Aplicar los principios de un registro de enfermería correcto: objetivo, exacto, oportuno, claro y confidencial.",
+          "Redactar notas de enfermería y corregir errores de registro según la norma, sin enmendaduras ni tachaduras."
+        ],
+        "previos": "La estudiante debe conocer el proceso de enfermería, porque el registro refleja sus cinco etapas: lo que se valoró, lo que se diagnosticó, lo que se planeó, lo que se hizo y cómo respondió el paciente. También conviene recordar los conceptos de confidencialidad y de consentimiento informado, que aparecen en el expediente clínico.",
+        "def": "El expediente clínico es el conjunto único de información y datos personales de un paciente, que puede estar integrado por documentos escritos, gráficos, de imagen, electrónicos y de otras tecnologías, mediante los cuales se documenta la atención que recibe. Es un instrumento de gran relevancia para hacer efectivo el derecho a la protección de la salud, y su integración es obligatoria para el personal de salud de los sectores público, social y privado.\n\nLa NOM-004-SSA3-2012, Del expediente clínico, publicada en el Diario Oficial de la Federación el 15 de octubre de 2012 y en vigor desde el 13 de diciembre de 2012, establece los criterios científicos, éticos, tecnológicos y administrativos obligatorios para la elaboración, integración, uso, manejo, archivo, conservación, propiedad, titularidad y confidencialidad del expediente clínico. Su estado es vigente: la revisión sistemática del 15 de enero de 2018 la confirmó sin cambios, según el catálogo de normas de la Secretaría de Economía. La nota de enfermería es el registro escrito que el personal de enfermería elabora sobre la valoración, los cuidados proporcionados, la respuesta del paciente y las observaciones relevantes, y forma parte de los reportes del personal profesional y técnico que regula el numeral 9 de la norma.",
+        "expl": "Por qué importa el expediente clínico\n\nEl expediente clínico cumple varias funciones a la vez. Es un instrumento de comunicación: permite que el médico, la enfermera y los demás profesionales conozcan lo que ya se hizo y lo que falta por hacer, sin depender de la memoria. Es un instrumento de continuidad: un paciente puede ser atendido por distintos turnos y servicios, y el expediente es el hilo que une esas atenciones. Es un instrumento de evaluación de la calidad, porque permite revisar si la atención se dio como debía. Y es un documento con valor legal: ante una reclamación o una investigación, el expediente es la evidencia de lo que ocurrió. Por eso una nota incompleta o confusa no es un detalle administrativo: puede afectar la seguridad del paciente y la capacidad del equipo para cuidarlo bien.\n\nLa NOM-004-SSA3-2012: objetivo y campo de aplicación\n\nEl objetivo de la norma es establecer los criterios obligatorios para la elaboración, integración, uso, manejo, archivo, conservación, propiedad, titularidad y confidencialidad del expediente clínico. Su campo de aplicación abarca a todo el personal del área de la salud y a los establecimientos prestadores de servicios de atención médica de los sectores público, social y privado, incluidos los consultorios. Esto significa que la norma no es solo para los hospitales grandes: obliga también en una clínica pequeña o en un consultorio particular. La norma regula el contenido del expediente, no la tecnología con la que se elabora: el expediente puede ser en papel o electrónico, y en este último caso debe cumplir las mismas reglas de contenido, además de las disposiciones específicas para los medios electrónicos.\n\nReglas generales para todas las notas\n\nEl numeral 5 de la norma fija las reglas que valen para todo el expediente. Los datos de identificación del paciente y del establecimiento deben estar completos. Las notas deben escribirse con lenguaje técnico-médico, sin abreviaturas, con letra legible, sin enmendaduras ni tachaduras, y deben contener fecha, hora, nombre completo de quien las elabora y su firma. Estas reglas tienen un porqué práctico: una abreviatura puede interpretarse de varias formas, una tachadura hace sospechar que se ocultó algo, y una nota sin fecha ni firma no permite saber quién hizo qué ni cuándo. El expediente debe conservarse como mínimo cinco años contados a partir de la fecha del último acto médico, y su información es confidencial: solo pueden consultarlo el paciente, sus representantes legales y el personal autorizado, y su uso indebido tiene consecuencias. Cuando el expediente es electrónico, la norma permite el uso de firma electrónica y exige que el sistema garantice la integridad y la confidencialidad de la información.\n\nLos documentos del expediente y las notas de enfermería\n\nLa norma describe los documentos según el tipo de atención. En consulta se integran la historia clínica, elaborada en la primera consulta, y las notas de evolución, una por cada atención, además de las notas de interconsulta y de referencia o traslado cuando las hay. En urgencias se elaboran la nota inicial, con signos vitales, motivo, interrogatorio, exploración, estudios, diagnósticos y tratamiento, y las notas de evolución. En hospitalización se agregan la nota de ingreso, las notas preoperatorias y postoperatorias, y la nota de egreso. El numeral 9 regula los reportes del personal profesional y técnico, entre ellos la hoja de enfermería, con datos de identificación, signos vitales, observaciones, medicamentos administrados y procedimientos, con fecha, hora y firma. El numeral 10 regula otros documentos, como las cartas de consentimiento informado.\n\nLa nota de enfermería es el registro propio de la profesión. Una buena nota es objetiva, es decir, describe lo observado y medido sin opiniones ni juicios: «refiere dolor 8 de 10 en el abdomen» y no «se queja mucho». Es exacta, con datos precisos y cifras correctas. Es oportuna, porque se escribe lo antes posible después de realizar el cuidado, no horas después, cuando la memoria falla. Es clara y completa, con el orden de los hechos y sin dejar huecos. Y es confidencial: nunca se comenta fuera del equipo ni se deja el expediente abierto en un lugar visible. Un formato frecuente para organizar la nota es el SOAPIE: datos subjetivos, datos objetivos, análisis o diagnósticos, plan, intervenciones y evaluación. Este formato no lo exige la norma, pero ayuda a que la nota refleje el proceso de enfermería completo y a que cualquier colega la entienda.\n\nErrores frecuentes y cómo corregirlos\n\nLos errores más frecuentes son registrar tarde, registrar lo que no se hizo, usar abreviaturas, escribir opiniones en lugar de hechos, omitir la hora o la firma, y copiar la nota del turno anterior sin verificar. Un error grave es registrar un medicamento que no se administró, porque otro profesional puede creer que ya se dio y no administrarlo. Al cometer un error, la norma prohíbe borrar, tachar o usar corrector: se traza una sola línea sobre lo erróneo de modo que siga leyéndose, se anota «error», se escribe lo correcto y se firma con fecha y hora. Si falta información, se agrega una nota posterior con la fecha y hora reales. En el expediente electrónico, las correcciones se hacen con una nueva entrada, nunca eliminando la anterior.",
+        "aplicacion": "En la práctica, la documentación acompaña cada cuidado. Al recibir a un paciente, la enfermera verifica que el expediente tenga sus datos de identificación y registra la valoración inicial: signos vitales, motivo de ingreso y observaciones. Cada vez que administra un medicamento, registra el nombre, la dosis, la vía, la hora y la respuesta del paciente, porque ese registro es lo que permite al siguiente turno saber qué se dio y qué falta.\n\nDurante el turno, la enfermera anota los cambios: un dolor nuevo, una fiebre, una caída, una reacción a un medicamento. Esos registros oportunos son los que permiten al médico actuar a tiempo. Al final del turno, la entrega de guardia se apoya en lo registrado: la enfermera saliente resume lo importante y la entrante verifica el expediente, de modo que nada se pierda entre turnos.\n\nLa documentación también protege al paciente en el alta: la nota de egreso y las indicaciones por escrito le dicen qué medicamentos tomar, qué signos vigilar y cuándo regresar. Y protege a la enfermera: un registro completo y honesto es la mejor evidencia de que el cuidado se dio como debía. Por eso, aunque la carga de trabajo apremie, el registro no es un trámite que se deja para el final: es parte del cuidado mismo.",
+        "cuidados": [
+          {
+            "c": "Registrar cada cuidado inmediatamente después de realizarlo, con fecha, hora, nombre completo y firma.",
+            "j": "El registro oportuno evita olvidos y errores de memoria, y permite que el resto del equipo sepa en todo momento qué se hizo y qué falta por hacer."
+          },
+          {
+            "c": "Escribir notas objetivas, con datos medidos y observados, sin juicios ni opiniones personales.",
+            "j": "La objetividad hace que el registro sea confiable para decidir el tratamiento y para evaluar la evolución real del paciente, sin distorsiones."
+          },
+          {
+            "c": "No usar abreviaturas y escribir con letra legible en los registros en papel.",
+            "j": "Las abreviaturas pueden interpretarse de varias formas y la letra ilegible provoca errores de lectura; la norma lo exige porque un malentendido en el expediente puede dañar al paciente."
+          },
+          {
+            "c": "Verificar la identidad del paciente y la correspondencia del expediente antes de registrar o administrar.",
+            "j": "Registrar en el expediente equivocado es un error grave: el cuidado y los datos quedan asociados a la persona incorrecta, con riesgo para ambos pacientes."
+          },
+          {
+            "c": "Corregir un error trazando una sola línea sobre lo escrito, anotando «error», escribiendo lo correcto y firmando con fecha y hora, sin borrar ni tachar.",
+            "j": "Este procedimiento mantiene la trazabilidad del registro: lo erróneo sigue leyéndose, queda claro qué se corrigió y se preserva la confianza en el documento."
+          },
+          {
+            "c": "Proteger la confidencialidad: no comentar el contenido del expediente fuera del equipo, no dejarlo abierto y cerrar la sesión del expediente electrónico.",
+            "j": "La información del paciente es confidencial por norma y por ética; su filtración daña la confianza, vulnera su privacidad y puede tener consecuencias legales."
+          }
+        ],
+        "compl": "Un mal registro puede tener consecuencias graves. Omitir la administración de un medicamento en la nota puede llevar a una doble dosis; registrar un medicamento no administrado puede llevar a omitirlo. Una nota ilegible o con abreviaturas puede interpretarse mal y provocar un error de tratamiento. La falta de registro de un cambio, como una fiebre o un dolor nuevo, retrasa la atención y puede empeorar el pronóstico. Además, un expediente incompleto deja al equipo sin defensa ante una reclamación, porque lo no registrado se considera no realizado. La prevención es registrar en el momento, verificar antes de escribir, usar lenguaje claro, no copiar notas sin verificar y revisar el expediente antes de entregar el turno.",
+        "ejemplos": "Una enfermera administra un analgésico a las 10:00 pero lo registra hasta las 14:00, después de que su colega ya había administrado otra dosis creyendo que no se había dado. El paciente recibe una doble dosis. El incidente muestra por qué el registro debe hacerse inmediatamente después del cuidado.\n\nAl revisar el expediente de un paciente, una enfermera encuentra la abreviatura «U» para unidades de insulina, que puede leerse como cero o como cuatro. Recuerda que la norma prohíbe las abreviaturas, escribe la palabra completa y avisa al equipo para que nadie vuelva a usarla.\n\nUn estudiante escribe por error una temperatura de 39 °C en lugar de 36,9 °C. Su tutora le enseña a corregirla trazando una sola línea sobre el error, anotando «error», escribiendo el valor correcto y firmando con fecha y hora, sin usar corrector ni tachar hasta hacerlo ilegible.",
+        "termino": [
+          {
+            "t": "Expediente clínico",
+            "d": "Conjunto único de información y datos personales de un paciente, en cualquier soporte, que documenta la atención que recibe."
+          },
+          {
+            "t": "Nota de enfermería",
+            "d": "Registro escrito del personal de enfermería sobre la valoración, los cuidados proporcionados, la respuesta del paciente y las observaciones relevantes."
+          },
+          {
+            "t": "Nota de evolución",
+            "d": "Nota que se elabora en cada atención para registrar los cambios en el estado del paciente, el tratamiento y la respuesta."
+          },
+          {
+            "t": "Historia clínica",
+            "d": "Documento elaborado en la primera consulta que recoge el interrogatorio, la exploración física, los estudios, los diagnósticos y el plan terapéutico."
+          },
+          {
+            "t": "Confidencialidad",
+            "d": "Obligación de no revelar la información del expediente clínico a personas no autorizadas, protegiendo la privacidad del paciente."
+          },
+          {
+            "t": "SOAPIE",
+            "d": "Formato para organizar la nota de enfermería: datos subjetivos, objetivos, análisis, plan, intervenciones y evaluación."
+          }
+        ],
+        "caso": {
+          "titulo": "La doble dosis que nadie registró",
+          "texto": "En un servicio de hospitalización, el señor Jorge, de 62 años, tiene indicada una dosis de anticoagulante cada 12 horas. La enfermera del turno matutino administra la dosis de las 8:00, pero no la registra porque «ya lo haré al final del turno». A las 12:00 el paciente se queja de sangrado de encías. La enfermera del turno vespertino revisa el expediente, no encuentra el registro de la dosis y, pensando que no se administró, se la aplica de nuevo. ¿Qué reglas de la NOM-004-SSA3-2012 se incumplieron? ¿Qué principio de registro se violó al posponer la anotación? ¿Cómo debería corregirse el expediente y qué se debe hacer ante el sangrado del paciente?"
+        },
+        "resumen": "El expediente clínico es el conjunto único de información del paciente y su integración es obligatoria en los sectores público, social y privado. La NOM-004-SSA3-2012, vigente, establece sus criterios de elaboración, manejo, conservación y confidencialidad, y exige conservarlo al menos cinco años desde el último acto médico. Toda nota debe tener fecha, hora, nombre y firma, escribirse con lenguaje técnico, sin abreviaturas, con letra legible y sin enmendaduras ni tachaduras. La nota de enfermería registra la valoración, los cuidados y la respuesta del paciente, y debe ser objetiva, exacta, oportuna, clara y confidencial. Los errores se corrigen con una sola línea, la palabra «error», lo correcto y la firma, nunca borrando. Un buen registro protege al paciente, da continuidad al cuidado y es la evidencia del trabajo de enfermería.",
+        "biblio": [
+          {
+            "ref": "Secretaría de Salud. NORMA Oficial Mexicana NOM-004-SSA3-2012, Del expediente clínico. Diario Oficial de la Federación, 15 de octubre de 2012. Consultado el 11 de diciembre de 2026.",
+            "url": "https://dof.gob.mx/nota_detalle.php?codigo=5272787&fecha=15/10/2012"
+          },
+          {
+            "ref": "Secretaría de Economía. NOM-004-SSA3-2012, Del expediente clínico. Ficha de normalización: estado vigente, entrada en vigor 13 de diciembre de 2012, revisión sistemática del 15 de enero de 2018 con resultado de confirmación. Consultado el 11 de diciembre de 2026.",
+            "url": "https://platiica.economia.gob.mx/normalizacion/NOM-004-SSA3-2012/"
+          },
+          {
+            "ref": "Potter PA, Perry AG, Stockert PA, Hall AM. Fundamentos de enfermería. Elsevier."
+          }
+        ],
+        "cards": [
+          {
+            "front": "¿Qué es el expediente clínico?",
+            "back": "El conjunto único de información y datos personales de un paciente que documenta la atención que recibe."
+          },
+          {
+            "front": "¿Qué regula la NOM-004-SSA3-2012?",
+            "back": "Los criterios obligatorios de elaboración, integración, uso, manejo, archivo, conservación y confidencialidad del expediente clínico."
+          },
+          {
+            "front": "¿Cuánto tiempo debe conservarse el expediente clínico?",
+            "back": "Como mínimo cinco años contados a partir del último acto médico."
+          },
+          {
+            "front": "¿Qué debe tener toda nota del expediente?",
+            "back": "Fecha, hora, nombre completo de quien la elabora y su firma; lenguaje técnico, sin abreviaturas, letra legible y sin enmendaduras ni tachaduras."
+          },
+          {
+            "front": "¿Qué es una nota de enfermería?",
+            "back": "El registro de la valoración, los cuidados proporcionados, la respuesta del paciente y las observaciones relevantes."
+          },
+          {
+            "front": "¿Cómo se corrige un error en un registro en papel?",
+            "back": "Con una sola línea sobre lo erróneo, la palabra «error», lo correcto escrito, y firma con fecha y hora; nunca borrando ni tachando."
+          },
+          {
+            "front": "¿Qué significa SOAPIE?",
+            "back": "Subjetivos, objetivos, análisis, plan, intervenciones y evaluación: un formato para organizar la nota de enfermería."
+          },
+          {
+            "front": "¿La NOM-004-SSA3-2012 sigue vigente?",
+            "back": "Sí: publicada el 15 de octubre de 2012, en vigor desde el 13 de diciembre de 2012 y confirmada en la revisión sistemática del 15 de enero de 2018."
+          }
+        ],
+        "quiz": [
+          {
+            "type": "mc",
+            "q": "¿Qué establece la NOM-004-SSA3-2012 sobre la conservación del expediente clínico?",
+            "opts": [
+              "Debe conservarse un año desde el último acto médico",
+              "Debe conservarse como mínimo cinco años desde el último acto médico",
+              "Puede destruirse al dar de alta al paciente",
+              "Solo se conserva si el paciente lo solicita"
+            ],
+            "a": 1,
+            "why": "El numeral 5.4 de la norma exige conservar el expediente al menos cinco años contados a partir del último acto médico.",
+            "ex": "Un paciente dado de alta en 2024 debe tener su expediente disponible al menos hasta 2029.",
+            "extra": {
+              "q": "¿Cuándo entró en vigor la NOM-004-SSA3-2012?",
+              "opts": [
+                "El 15 de octubre de 2012",
+                "El 13 de diciembre de 2012",
+                "El 15 de enero de 2018",
+                "El 2 de septiembre de 2013"
+              ],
+              "a": 1,
+              "why": "La norma se publicó el 15 de octubre de 2012 y entró en vigor 60 días después, el 13 de diciembre de 2012."
+            }
+          },
+          {
+            "type": "mc",
+            "q": "Una enfermera escribe una temperatura incorrecta en el expediente en papel. ¿Cómo debe corregirla?",
+            "opts": [
+              "Borrarla con corrector y escribir encima",
+              "Tacharla hasta hacerla ilegible y escribir al lado",
+              "Trazar una sola línea sobre el error, anotar «error», escribir lo correcto y firmar con fecha y hora",
+              "Arrancar la hoja y escribir una nueva"
+            ],
+            "a": 2,
+            "why": "La norma prohíbe las enmendaduras y tachaduras: el error debe seguir leyéndose y la corrección debe quedar firmada y fechada.",
+            "ex": "Si escribió 39 °C en lugar de 36,9 °C, traza una línea sobre 39 °C, escribe «error», anota 36,9 °C y firma.",
+            "extra": {
+              "q": "¿Qué está prohibido en las notas del expediente según la NOM-004?",
+              "opts": [
+                "Usar lenguaje técnico-médico",
+                "Escribir con letra legible",
+                "Usar abreviaturas y hacer enmendaduras o tachaduras",
+                "Poner fecha y hora en cada nota"
+              ],
+              "a": 2,
+              "why": "El numeral 5.11 exige lenguaje técnico-médico, sin abreviaturas, letra legible y sin enmendaduras ni tachaduras."
+            }
+          },
+          {
+            "type": "mc",
+            "q": "¿Cuál de estas notas es objetiva y correcta?",
+            "opts": [
+              "«El paciente se queja mucho y es muy difícil»",
+              "«Refiere dolor 8 de 10 en el abdomen, con sudoración, a las 10:30»",
+              "«Seguramente no tomó su medicamento porque no le importa»",
+              "«Está de mal humor como siempre»"
+            ],
+            "a": 1,
+            "why": "Una buena nota describe lo observado y medido, con datos precisos y hora, sin juicios ni opiniones personales.",
+            "ex": "«Refiere dolor 8 de 10» es un dato verificable; «se queja mucho» es una opinión que no ayuda a decidir el tratamiento.",
+            "extra": {
+              "q": "¿Qué documento recoge el interrogatorio, la exploración y el plan en la primera consulta?",
+              "opts": [
+                "La nota de egreso",
+                "La nota de interconsulta",
+                "La historia clínica",
+                "La hoja de enfermería"
+              ],
+              "a": 2,
+              "why": "La historia clínica se elabora en la primera consulta e incluye interrogatorio, exploración física, estudios, diagnósticos y plan terapéutico."
+            }
+          },
+          {
+            "type": "tf",
+            "q": "La información del expediente clínico puede comentarse libremente con cualquier persona, porque es un documento administrativo sin carácter confidencial.",
+            "a": false,
+            "why": "El expediente es confidencial por norma: solo pueden consultarlo el paciente, sus representantes legales y el personal autorizado.",
+            "ex": "Comentar el caso de un paciente en el pasillo o en redes sociales vulnera su privacidad y puede tener consecuencias.",
+            "extra": {
+              "q": "¿A quiénes obliga la NOM-004-SSA3-2012?",
+              "opts": [
+                "Solo a los hospitales públicos",
+                "Solo a los médicos",
+                "A todo el personal de salud y a los establecimientos de los sectores público, social y privado",
+                "Solo a las clínicas privadas"
+              ],
+              "a": 2,
+              "why": "Su campo de aplicación abarca a todo el personal de salud y a los establecimientos de los tres sectores, incluidos los consultorios."
+            }
+          },
+          {
+            "type": "write",
+            "q": "Escribe el nombre del documento que la NOM-004-SSA3-2012 regula y que reúne toda la información y los datos personales de un paciente.",
+            "accepted": [
+              "expediente clinico",
+              "el expediente clinico",
+              "expediente clinico del paciente",
+              "expediente"
+            ],
+            "keywords": [
+              "expediente",
+              "clinico",
+              "informacion",
+              "paciente",
+              "documentos",
+              "datos"
+            ],
+            "correct": "El expediente clínico: el conjunto único de información y datos personales de un paciente que documenta la atención que recibe.",
+            "why": "La norma define el expediente clínico como el conjunto único de información del paciente y regula su elaboración, manejo, conservación y confidencialidad.",
+            "ex": "La historia clínica, las notas de evolución y la hoja de enfermería forman parte del expediente clínico.",
+            "extra": {
+              "q": "¿Qué numeral de la NOM-004 regula los reportes del personal profesional y técnico, incluida la hoja de enfermería?",
+              "opts": [
+                "Numeral 5",
+                "Numeral 6",
+                "Numeral 9",
+                "Numeral 14"
+              ],
+              "a": 2,
+              "why": "El numeral 9 regula los reportes del personal profesional y técnico, entre ellos la hoja de enfermería."
+            }
+          },
+          {
+            "type": "match",
+            "q": "Relaciona cada documento con su contenido.",
+            "pairs": [
+              {
+                "l": "Historia clínica",
+                "r": "Interrogatorio, exploración, estudios, diagnósticos y plan, en la primera consulta"
+              },
+              {
+                "l": "Nota de evolución",
+                "r": "Cambios del paciente, tratamiento y respuesta, en cada atención"
+              },
+              {
+                "l": "Nota de ingreso",
+                "r": "Signos vitales, resumen de la exploración, estudios y tratamiento al hospitalizar"
+              },
+              {
+                "l": "Nota de egreso",
+                "r": "Resumen de la hospitalización, diagnósticos finales e indicaciones al alta"
+              }
+            ],
+            "why": "Cada documento tiene un momento y un contenido definidos por la norma, y conocerlos evita omitir información esencial.",
+            "ex": "La nota de egreso es la que el paciente se lleva: debe resumir qué pasó y qué debe hacer en casa.",
+            "extra": {
+              "q": "¿Qué debe contener la nota de urgencias inicial?",
+              "opts": [
+                "Solo el nombre del paciente",
+                "Fecha y hora, signos vitales, motivo, exploración, estudios, diagnósticos y tratamiento",
+                "Solo el tratamiento aplicado",
+                "Únicamente la firma del médico"
+              ],
+              "a": 1,
+              "why": "La nota inicial de urgencias debe contener fecha y hora, signos vitales, motivo, resumen del interrogatorio y la exploración, estudios, diagnósticos, tratamiento y pronóstico."
+            }
+          },
+          {
+            "type": "case",
+            "caso": "La enfermera Ana termina su turno a las 20:00 y tiene pendientes los registros de tres medicamentos administrados durante la tarde. Está cansada y decide escribirlos todos juntos al día siguiente, «porque se acuerda bien». Su colega del turno nocturno revisa el expediente, no encuentra los registros y no sabe si los medicamentos ya se dieron.",
+            "q": "¿Cuál es el problema principal y qué debe hacer Ana?",
+            "opts": [
+              "No hay problema, porque ella se acuerda bien de lo que hizo",
+              "El registro tardío genera riesgo de duplicar u omitir medicamentos; debe registrar inmediatamente después de cada cuidado",
+              "Debe pedirle a su colega que registre por ella",
+              "Debe borrar los registros del turno anterior para dejar espacio"
+            ],
+            "a": 1,
+            "why": "El registro debe ser oportuno: posponerlo depende de la memoria y deja al siguiente turno sin información, con riesgo de doble dosis u omisión.",
+            "ex": "Si Ana registra la dosis al momento, su colega ve que ya se administró y no la repite.",
+            "extra": {
+              "q": "¿Qué principio de un buen registro se viola al posponer la anotación?",
+              "opts": [
+                "La objetividad",
+                "La oportunidad",
+                "La confidencialidad",
+                "La legibilidad"
+              ],
+              "a": 1,
+              "why": "La oportunidad exige registrar lo antes posible después de realizar el cuidado, no horas después."
+            }
+          }
+        ]
+      },
+      {
+        "id": "fund-calidad",
+        "subject": "Fundamentos de enfermería",
+        "title": "Calidad de los cuidados",
+        "intro": "Que un cuidado se haga no basta: importa que se haga bien, en el momento adecuado, con los recursos necesarios y con el resultado que el paciente necesita. Esa es la idea central de la calidad en salud, y la enfermería está en el centro de ella, porque la enfermera es quien más tiempo pasa con el paciente y quien primero detecta cuando algo no funciona.\n\nEsta lección enseña qué es la calidad de los cuidados, cómo se mide con el modelo de Donabedian de estructura, proceso y resultado, qué son los indicadores y cómo funciona la mejora continua. La seguridad del paciente se menciona aquí solo como una dimensión de la calidad, porque sus contenidos ya se estudian en su propia lección.",
+        "objetivos": [
+          "Definir la calidad de los cuidados y sus dimensiones según la Organización Mundial de la Salud.",
+          "Explicar el modelo de Donabedian: estructura, proceso y resultado, con ejemplos de enfermería.",
+          "Identificar los tipos de indicadores de calidad y su utilidad para medir y mejorar el cuidado.",
+          "Aplicar el ciclo de mejora continua a un problema de calidad en un servicio de enfermería."
+        ],
+        "previos": "La estudiante debe conocer el proceso de enfermería, porque la calidad se evalúa en cada una de sus etapas, y recordar que la seguridad del paciente es una dimensión de la calidad cuyos contenidos se estudian en su propia lección. También conviene tener presente la idea de que medir no es un trámite: sin medición no se sabe si el cuidado mejora o empeora.",
+        "def": "La calidad de la atención es el grado en que los servicios de salud prestados a las personas y a las poblaciones mejoran los resultados de salud deseados. Para lograrlo, la atención debe ser eficaz, segura, oportuna, eficiente, equitativa y centrada en la persona, según las dimensiones que usa la Organización Mundial de la Salud. Un cuidado de calidad es, por tanto, el que se basa en la mejor evidencia disponible, no daña al paciente, se da cuando se necesita, no desperdicia recursos, no depende de quién sea el paciente y respeta sus preferencias, necesidades y valores.\n\nEl modelo más usado para entender y evaluar la calidad es el de Avedis Donabedian, propuesto en 1966. Donabedian propuso mirar la atención en tres partes relacionadas: la estructura, que es el entorno en el que se presta el cuidado, como las instalaciones, el personal, el equipo y los recursos; el proceso, que es lo que realmente se hace al dar y recibir el cuidado, como valorar, administrar, enseñar y comunicarse; y el resultado, que es el efecto medible del cuidado sobre la salud, como la recuperación, la funcionalidad y la experiencia del paciente. Un indicador de calidad es una medida que permite vigilar y evaluar un aspecto de la estructura, del proceso o del resultado, y compararlo en el tiempo o entre servicios.",
+        "expl": "Qué es la calidad y por qué es asunto de enfermería\n\nLa calidad no es un lujo ni un adorno: es la diferencia entre un cuidado que ayuda y uno que no ayuda, o que incluso daña. La enfermería es la profesión que más horas pasa junto al paciente, administra la mayoría de los tratamientos y detecta primero los cambios. Por eso gran parte de la calidad de un hospital depende directamente de la enfermería: de que la valoración sea completa, de que los medicamentos se administren bien, de que las heridas se cuiden como deben y de que el paciente entienda su tratamiento. Cuando la enfermera participa en medir y mejorar la calidad, no está haciendo trabajo administrativo extra: está cuidando.\n\nLas dimensiones de la calidad según la OMS\n\nLa Organización Mundial de la Salud describe la calidad a través de seis dimensiones. La eficacia es dar un cuidado basado en la evidencia a quien lo necesita. La seguridad es evitar daños; la seguridad del paciente se estudia en su propia lección. La oportunidad es dar el cuidado cuando se necesita, sin esperas que empeoren el estado del paciente. La eficiencia es no desperdiciar recursos, ni hacer estudios innecesarios ni repetir lo ya hecho. La equidad es que la calidad no dependa del sexo, la edad, el lugar de origen o la condición económica de la persona. Y la atención centrada en la persona es que el cuidado responda a sus preferencias, necesidades y valores. Estas dimensiones no compiten: un cuidado puede ser eficaz pero llegar tarde, o ser oportuno pero inequitativo.\n\nEl modelo de Donabedian: estructura, proceso y resultado\n\nDonabedian propuso evaluar la calidad mirando tres elementos relacionados. La estructura es el escenario del cuidado: el número de enfermeras por paciente, su formación, la disponibilidad de equipo y material, las guías y los sistemas de información. Una buena estructura hace posible un buen cuidado, pero no lo garantiza. El proceso es lo que realmente ocurre entre profesionales y pacientes: cómo se valora, cómo se comunica, cómo se administra un medicamento o cómo se enseña al alta. Donabedian lo consideraba la medida más directa de la calidad. El resultado es el efecto del cuidado en la salud: la recuperación, la supervivencia, la capacidad funcional y la experiencia del paciente. Los resultados son lo que más importa, pero dependen también de la gravedad de la enfermedad y de factores fuera del control del equipo, por lo que un mal resultado no siempre significa un mal cuidado. Por eso se miran las tres partes juntas.\n\nIndicadores de calidad: cómo se mide el cuidado\n\nUn indicador es una medida concreta que permite vigilar un aspecto del cuidado y compararlo en el tiempo o entre servicios. Los indicadores de estructura miden los recursos, como el porcentaje de enfermeras con especialidad o la disponibilidad de material de curación. Los de proceso miden lo que se hace, como el porcentaje de pacientes con el riesgo de caídas valorado al ingreso, o de medicamentos administrados en horario. Los de resultado miden el efecto, como la tasa de infecciones asociadas a la atención o la satisfacción de los pacientes. Un buen indicador es claro, medible, relevante y sensible a los cambios. Hay indicadores centinela, que miden sucesos graves que nunca deberían ocurrir. Lo importante es que la medición se use para mejorar, no para culpar: un indicador malo es una señal para investigar y corregir, no para castigar a una persona.\n\nLa mejora continua y el ciclo PHVA\n\nLa mejora continua es la idea de que la calidad no se alcanza de una vez, sino con cambios pequeños, medibles e iterativos. Su herramienta más conocida es el ciclo PHVA, también llamado ciclo de Deming o PDCA: planificar, hacer, verificar y actuar. En planificar se identifica el problema, se mide su magnitud y se propone un cambio concreto. En hacer se aplica el cambio en pequeña escala, por ejemplo en un solo servicio durante un mes. En verificar se mide de nuevo y se compara con el resultado anterior. En actuar se decide: si el cambio funcionó, se adopta y se extiende; si no, se ajusta y el ciclo vuelve a empezar. La mejora funciona cuando participan quienes hacen el trabajo diario y se mide con datos reales. La auditoría revisa los registros y la práctica para comprobar los estándares, y sus hallazgos sirven para corregir, no para sancionar. La satisfacción del paciente, medida con encuestas y con sus quejas y sugerencias, es una fuente valiosa, porque él vive la calidad del cuidado en primera persona.\n\nEl papel de la enfermera en la calidad\n\nLa enfermera contribuye a la calidad de varias formas. Primero, haciendo bien su trabajo diario: valorar bien, administrar con seguridad, registrar con claridad y enseñar de forma comprensible son calidad en acción. Segundo, detectando problemas y notificándolos: cuando falta material, un protocolo no se puede cumplir o un paciente sufre un daño, la enfermera es quien lo ve primero. Tercero, participando en la medición con rigor, porque un dato mal recogido lleva a decisiones equivocadas. Cuarto, proponiendo mejoras en los equipos de calidad del servicio. Y quinto, poniendo al paciente en el centro: preguntándole cómo se siente con el cuidado y respetando sus preferencias. La calidad no es tarea de un comité lejano: es el resultado de lo que cada enfermera hace en cada turno.",
+        "aplicacion": "En un servicio de hospitalización, la calidad se aplica todos los días. Al inicio del turno, la enfermera revisa si hay personal suficiente y material disponible: eso es mirar la estructura. Durante el turno, valora a sus pacientes, administra los tratamientos en horario y registra lo hecho: eso es el proceso. Al final, revisa si los pacientes mejoraron, si alguien tuvo una complicación y qué tan satisfechos están: eso es el resultado.\n\nCuando se detecta un problema, la mejora continua lo convierte en un proyecto. Por ejemplo, si en un servicio las heridas quirúrgicas se infectan más de lo esperado, el equipo revisa la estructura, el proceso de curación y los resultados, propone un cambio concreto, como una lista de verificación para la curación, lo prueba durante un mes y mide de nuevo. Si las infecciones bajan, el cambio se adopta.\n\nLa enfermera también usa los indicadores en su trabajo diario: sabe cuántos de sus pacientes tienen valorado el riesgo de caídas, cuántos recibieron su medicamento en horario y cuántos entendieron las indicaciones del alta. Y en el trabajo en equipo, comunica los problemas de calidad sin culpar a nadie, proponiendo soluciones: faltan bombas de infusión, el protocolo de curación está desactualizado, la entrega de guardia se hace con prisas. Esa actitud convierte la calidad en una práctica cotidiana y no en un informe que se escribe una vez al año.",
+        "cuidados": [
+          {
+            "c": "Valorar el riesgo de cada paciente al ingreso y en cada turno, por ejemplo el riesgo de caídas o de lesiones por presión, y registrarlo.",
+            "j": "La valoración sistemática detecta a los pacientes vulnerables antes de que ocurra el daño, lo que permite prevenirlo y es un indicador de proceso de calidad."
+          },
+          {
+            "c": "Administrar los medicamentos en el horario, la dosis, la vía y la persona correctos, verificando antes de cada administración.",
+            "j": "La administración correcta es el proceso de cuidado más frecuente y uno de los que más afectan el resultado: un error aquí puede anular el beneficio del tratamiento."
+          },
+          {
+            "c": "Aplicar las medidas de prevención de infecciones en cada procedimiento: higiene de manos, técnica aséptica y material estéril cuando corresponde.",
+            "j": "Las infecciones asociadas a la atención son un indicador de resultado clave; prevenirlas evita sufrimiento, prolonga menos la estancia y reduce costos."
+          },
+          {
+            "c": "Comprobar con el teach-back que el paciente comprendió las indicaciones del alta antes de que se vaya.",
+            "j": "Un alta mal comprendida lleva a errores en casa y a reingresos; verificar la comprensión es un indicador de proceso que mejora directamente el resultado."
+          },
+          {
+            "c": "Notificar los incidentes y los problemas del servicio, como la falta de material o un error detectado a tiempo, a través de los canales establecidos.",
+            "j": "Notificar permite aprender del error y corregir sus causas en lugar de ocultarlo, que es la base de la mejora continua y de una cultura de calidad."
+          },
+          {
+            "c": "Preguntar al paciente cómo se siente con el cuidado recibido y registrar sus sugerencias y quejas.",
+            "j": "La experiencia del paciente es una medida de resultado y una fuente directa de información sobre la calidad: nadie conoce mejor que él cómo fue tratado."
+          }
+        ],
+        "compl": "La falta de calidad tiene consecuencias concretas. Un proceso mal hecho, como una valoración incompleta o un medicamento administrado tarde, puede llevar a complicaciones que eran prevenibles: infecciones, caídas, lesiones por presión o reingresos. Una estructura insuficiente, como la falta de personal o de material, aumenta la carga de trabajo, los errores y el desgaste del equipo. Y un mal resultado, como la insatisfacción del paciente o la pérdida de confianza en el servicio, puede hacer que el paciente no vuelva o no siga su tratamiento. La prevención está en el mismo modelo de esta lección: revisar la estructura, mejorar el proceso con cambios medibles, vigilar los resultados con indicadores y actuar antes de que el problema crezca. La calidad se previene cuidando bien cada día, no corrigiendo después.",
+        "ejemplos": "En un servicio de medicina interna, la jefa de enfermería nota que varias pacientes desarrollan lesiones por presión durante su estancia. Revisa la estructura, hay colchones adecuados, y el proceso, la valoración del riesgo no se está registrando en todos los turnos. Propone un cambio: valorar el riesgo de lesiones por presión en cada turno y registrarlo en la hoja de enfermería. Después de un mes, la tasa de lesiones baja y el cambio se mantiene.\n\nUn hospital mide el porcentaje de pacientes que reciben su analgésico en el horario indicado y encuentra que es bajo en el turno nocturno. En lugar de culpar al personal, el equipo investiga y descubre que en ese turno hay menos enfermeras por paciente. La solución es ajustar la dotación de personal y reorganizar la entrega de guardia: un problema de estructura que se resolvía midiendo un proceso.\n\nUna paciente se queja de que nadie le explicó para qué eran sus medicamentos. La enfermera responsable revisa con ella cada medicamento, le explica su propósito con palabras sencillas y le entrega la información por escrito. Después, el servicio incorpora el teach-back como paso obligatorio antes del alta.",
+        "termino": [
+          {
+            "t": "Calidad de la atención",
+            "d": "Grado en que los servicios de salud mejoran los resultados de salud deseados, siendo eficaces, seguros, oportunos, eficientes, equitativos y centrados en la persona."
+          },
+          {
+            "t": "Estructura",
+            "d": "En el modelo de Donabedian, el entorno en el que se presta el cuidado: instalaciones, personal, equipo, recursos y sistemas de información."
+          },
+          {
+            "t": "Proceso",
+            "d": "En el modelo de Donabedian, lo que realmente se hace al dar y recibir el cuidado: valorar, administrar, enseñar y comunicarse."
+          },
+          {
+            "t": "Resultado",
+            "d": "En el modelo de Donabedian, el efecto medible del cuidado sobre la salud: recuperación, funcionalidad, calidad de vida y experiencia del paciente."
+          },
+          {
+            "t": "Indicador de calidad",
+            "d": "Medida concreta que permite vigilar y evaluar un aspecto de la estructura, del proceso o del resultado, y compararlo en el tiempo o entre servicios."
+          },
+          {
+            "t": "Ciclo PHVA",
+            "d": "Método de mejora continua con cuatro pasos: planificar, hacer, verificar y actuar, repitiéndose en cada ciclo."
+          }
+        ],
+        "caso": {
+          "titulo": "Las infecciones que nadie midió",
+          "texto": "En un servicio de cirugía, la enfermera Laura nota que en las últimas semanas varios pacientes con heridas quirúrgicas presentan enrojecimiento, dolor y secreción, y que dos tuvieron que reingresar por infección. Revisa los expedientes y encuentra que no hay un registro sistemático de la técnica de curación ni de la higiene de manos, y que nadie ha medido la tasa de infección de heridas en el servicio. El jefe del servicio dice que «siempre ha sido así» y que no hay tiempo para medir. ¿Qué partes del modelo de Donabedian debería revisar Laura? ¿Qué indicador de resultado propondría medir y por qué? ¿Qué primer paso del ciclo PHVA aplicaría y qué cambio pequeño podría probar durante un mes?"
+        },
+        "resumen": "La calidad de la atención es el grado en que los servicios mejoran los resultados de salud, siendo eficaces, seguros, oportunos, eficientes, equitativos y centrados en la persona. El modelo de Donabedian evalúa la calidad en tres partes relacionadas: la estructura, el proceso y el resultado. Los indicadores miden aspectos de la estructura, del proceso o del resultado y permiten comparar y detectar problemas. La mejora continua usa el ciclo PHVA: planificar, hacer, verificar y actuar, con cambios pequeños y medibles. La seguridad del paciente es una dimensión de la calidad y se estudia en su propia lección. La enfermera construye la calidad en cada turno: valorando bien, administrando con seguridad, registrando con claridad, notificando los problemas y escuchando al paciente.",
+        "biblio": [
+          {
+            "ref": "Organización Mundial de la Salud. How to address quality of health services. En: Quality toolkit. Ginebra: OMS. Consultado el 11 de diciembre de 2026.",
+            "url": "https://qualityhealthservices.who.int/quality-toolkit/new-to-health-system-quality-thinking/how-to-address-quality-of-health-services"
+          },
+          {
+            "ref": "Donabedian A. Evaluating the quality of medical care. Milbank Memorial Fund Quarterly. 1966;44(3, supl.):166-206. Reimpreso en: Milbank Quarterly. 2005;83(4):691-729."
+          },
+          {
+            "ref": "Potter PA, Perry AG, Stockert PA, Hall AM. Fundamentos de enfermería. Elsevier."
+          }
+        ],
+        "cards": [
+          {
+            "front": "¿Qué es la calidad de la atención?",
+            "back": "El grado en que los servicios de salud mejoran los resultados de salud deseados."
+          },
+          {
+            "front": "¿Cuáles son las tres partes del modelo de Donabedian?",
+            "back": "Estructura, proceso y resultado."
+          },
+          {
+            "front": "¿Qué es la estructura en el modelo de Donabedian?",
+            "back": "El entorno del cuidado: instalaciones, personal, equipo, recursos y sistemas de información."
+          },
+          {
+            "front": "¿Qué es el proceso en el modelo de Donabedian?",
+            "back": "Lo que realmente se hace al dar y recibir el cuidado: valorar, administrar, enseñar y comunicarse."
+          },
+          {
+            "front": "¿Qué es el resultado en el modelo de Donabedian?",
+            "back": "El efecto medible del cuidado en la salud: recuperación, funcionalidad, calidad de vida y experiencia del paciente."
+          },
+          {
+            "front": "¿Qué es un indicador de calidad?",
+            "back": "Una medida que permite vigilar y evaluar un aspecto de la estructura, del proceso o del resultado."
+          },
+          {
+            "front": "¿Cuáles son los pasos del ciclo PHVA?",
+            "back": "Planificar, hacer, verificar y actuar."
+          },
+          {
+            "front": "¿Cuáles son las seis dimensiones de la calidad según la OMS?",
+            "back": "Eficaz, segura, oportuna, eficiente, equitativa y centrada en la persona."
+          }
+        ],
+        "quiz": [
+          {
+            "type": "mc",
+            "q": "En un servicio se mide el porcentaje de pacientes a los que se les valoró el riesgo de caídas al ingreso. ¿Qué tipo de indicador es?",
+            "opts": [
+              "De estructura",
+              "De proceso",
+              "De resultado",
+              "Centinela"
+            ],
+            "a": 1,
+            "why": "Mide lo que se hace al dar el cuidado, la valoración del riesgo, por lo que es un indicador de proceso.",
+            "ex": "La tasa de caídas con lesión sería el indicador de resultado, y el número de enfermeras por paciente el de estructura.",
+            "extra": {
+              "q": "¿Qué mide un indicador de estructura?",
+              "opts": [
+                "El efecto del cuidado en la salud del paciente",
+                "Los recursos y el entorno: personal, equipo, instalaciones",
+                "La satisfacción del paciente con el trato",
+                "La tasa de infecciones del servicio"
+              ],
+              "a": 1,
+              "why": "La estructura es el escenario del cuidado: personal, formación, equipo, material e instalaciones."
+            }
+          },
+          {
+            "type": "mc",
+            "q": "Un servicio quiere mejorar la curación de heridas. Según el ciclo PHVA, ¿cuál es el primer paso?",
+            "opts": [
+              "Aplicar el cambio en todo el hospital",
+              "Planificar: identificar el problema, medir su magnitud y proponer un cambio concreto",
+              "Actuar: adoptar el cambio de forma definitiva",
+              "Verificar: medir de nuevo sin haber cambiado nada"
+            ],
+            "a": 1,
+            "why": "El ciclo PHVA empieza por planificar: conocer el problema y su magnitud antes de cambiar nada.",
+            "ex": "Primero se mide la tasa de infección de heridas; luego se prueba la lista de verificación de curación en un solo servicio durante un mes.",
+            "extra": {
+              "q": "Después de probar un cambio y medir de nuevo, ¿qué se hace en el paso «actuar»?",
+              "opts": [
+                "Se olvida el cambio y se vuelve a empezar sin decidir nada",
+                "Se decide si el cambio se adopta, se ajusta o se descarta",
+                "Se mide por primera vez el problema",
+                "Se culpa al personal por los resultados"
+              ],
+              "a": 1,
+              "why": "En «actuar» se decide con datos: si el cambio funcionó se adopta y se extiende, si no, se ajusta o se prueba otra cosa."
+            }
+          },
+          {
+            "type": "mc",
+            "q": "Donabedian consideraba que el proceso era la medida más directa de la calidad. ¿Por qué?",
+            "opts": [
+              "Porque el proceso es lo más fácil de medir",
+              "Porque refleja lo que los profesionales hacen realmente al cuidar",
+              "Porque el proceso no depende de los recursos",
+              "Porque los resultados no importan"
+            ],
+            "a": 1,
+            "why": "El proceso muestra lo que realmente ocurre entre profesionales y pacientes, mientras que los resultados también dependen de la gravedad de la enfermedad y de otros factores.",
+            "ex": "Dos pacientes pueden tener resultados distintos con el mismo proceso si uno está mucho más grave; por eso se miran las tres partes juntas.",
+            "extra": {
+              "q": "¿Por qué un mal resultado no siempre significa un mal cuidado?",
+              "opts": [
+                "Porque los resultados no se pueden medir",
+                "Porque el resultado depende también de la gravedad de la enfermedad y de factores fuera del control del equipo",
+                "Porque la estructura no influye en el resultado",
+                "Porque el proceso nunca falla"
+              ],
+              "a": 1,
+              "why": "El resultado depende de la gravedad, de la enfermedad y de factores externos, no solo de la calidad del cuidado."
+            }
+          },
+          {
+            "type": "tf",
+            "q": "La mejora de la calidad consiste en medir los indicadores una vez al año para culpar al personal cuando los resultados son malos.",
+            "a": false,
+            "why": "La mejora continua usa la medición para detectar problemas y corregir sus causas, no para culpar; es un ciclo de cambios pequeños y medibles.",
+            "ex": "Si la tasa de infecciones sube, se investiga el proceso de curación y los recursos, no se sanciona a una enfermera.",
+            "extra": {
+              "q": "¿Para qué sirve medir un indicador de calidad?",
+              "opts": [
+                "Para castigar a quien comete errores",
+                "Para detectar problemas, comparar y mejorar el cuidado",
+                "Para llenar informes sin usarlos",
+                "Para evitar que el paciente opine"
+              ],
+              "a": 1,
+              "why": "Medir permite detectar problemas, comparar en el tiempo y entre servicios, y guiar las mejoras."
+            }
+          },
+          {
+            "type": "write",
+            "q": "Escribe el nombre del modelo de calidad que evalúa la atención en tres partes: estructura, proceso y resultado.",
+            "accepted": [
+              "modelo de donabedian",
+              "donabedian",
+              "modelo donabedian",
+              "triada de donabedian",
+              "modelo estructura-proceso-resultado",
+              "modelo estructura proceso resultado"
+            ],
+            "keywords": [
+              "donabedian",
+              "estructura",
+              "proceso",
+              "resultado",
+              "modelo",
+              "calidad"
+            ],
+            "correct": "El modelo de Donabedian: estructura, proceso y resultado, propuesto por Avedis Donabedian en 1966.",
+            "why": "Donabedian propuso mirar la calidad en tres partes relacionadas: el entorno del cuidado, lo que se hace al cuidar y el efecto sobre la salud.",
+            "ex": "En un servicio, la estructura son las enfermeras y el material; el proceso, la curación de heridas; el resultado, la tasa de infección.",
+            "extra": {
+              "q": "¿En qué año propuso Donabedian su modelo de estructura, proceso y resultado?",
+              "opts": [
+                "1945",
+                "1966",
+                "1980",
+                "2005"
+              ],
+              "a": 1,
+              "why": "Donabedian publicó «Evaluating the Quality of Medical Care» en 1966, donde propuso la tríada estructura, proceso y resultado."
+            }
+          },
+          {
+            "type": "match",
+            "q": "Relaciona cada dimensión de la calidad según la OMS con su significado.",
+            "pairs": [
+              {
+                "l": "Eficaz",
+                "r": "Cuidado basado en la evidencia, dado a quien lo necesita"
+              },
+              {
+                "l": "Oportuna",
+                "r": "Cuidado dado cuando se necesita, sin esperas dañinas"
+              },
+              {
+                "l": "Equitativa",
+                "r": "Calidad que no depende de quién sea el paciente"
+              },
+              {
+                "l": "Centrada en la persona",
+                "r": "Cuidado que responde a las preferencias, necesidades y valores del paciente"
+              }
+            ],
+            "why": "Cada dimensión mira un aspecto distinto de la calidad, y un cuidado puede cumplir unas y fallar en otras.",
+            "ex": "Un tratamiento eficaz que llega tarde falla en oportunidad; un cuidado oportuno que ignora las preferencias del paciente falla en estar centrado en la persona.",
+            "extra": {
+              "q": "¿Qué dimensión de la calidad se refiere a no desperdiciar recursos?",
+              "opts": [
+                "La eficacia",
+                "La eficiencia",
+                "La equidad",
+                "La oportunidad"
+              ],
+              "a": 1,
+              "why": "La eficiencia significa no desperdiciar recursos: ni hacer estudios innecesarios ni repetir lo ya hecho."
+            }
+          },
+          {
+            "type": "case",
+            "caso": "En el servicio de pediatría, la tasa de infecciones asociadas a catéter venoso ha aumentado en los últimos dos meses. La enfermera coordinadora revisa los datos y encuentra que la higiene de manos se cumple en el 60 por ciento de las observaciones y que faltan dispensadores de gel en varias habitaciones.",
+            "q": "Aplicando el modelo de Donabedian, ¿cuál es la mejor interpretación y el primer cambio a probar?",
+            "opts": [
+              "Es solo un problema de resultado; no se puede hacer nada porque depende de los pacientes",
+              "Es un problema de proceso (higiene de manos) y de estructura (faltan dispensadores); probar instalar dispensadores y medir la higiene de manos durante un mes",
+              "Es un problema de las familias, que deben lavarse las manos por su cuenta",
+              "Basta con sancionar a las enfermeras que no se lavan las manos"
+            ],
+            "a": 1,
+            "why": "El aumento de infecciones es el resultado; sus causas están en el proceso, la higiene de manos, y en la estructura, la falta de dispensadores. La mejora continua prueba un cambio concreto y mide de nuevo.",
+            "ex": "Si tras instalar dispensadores y reforzar la técnica la higiene sube y las infecciones bajan, el cambio se adopta en todo el servicio.",
+            "extra": {
+              "q": "¿Qué indicador de resultado se está vigilando en este caso?",
+              "opts": [
+                "El número de dispensadores de gel",
+                "El porcentaje de higiene de manos",
+                "La tasa de infecciones asociadas a catéter venoso",
+                "El número de enfermeras por turno"
+              ],
+              "a": 2,
+              "why": "La tasa de infecciones es el efecto del cuidado sobre la salud, es decir, un indicador de resultado."
+            }
+          }
+        ]
+      },
+      {
+        "id": "fund-roles",
+        "subject": "Fundamentos de enfermería",
+        "title": "Roles y responsabilidades profesionales",
+        "intro": "La enfermera no hace una sola cosa: en un mismo día cuida a un paciente, enseña a una familia, investiga por qué un procedimiento no funciona y coordina el trabajo de un equipo. Esos son sus roles profesionales, y cada uno exige conocimientos, actitudes y responsabilidades distintas.\n\nEsta lección presenta los cinco grandes roles de la enfermería —asistencial, docente, investigador, gestor y defensor del paciente— y las responsabilidades que los acompañan: ser competente, actualizarse siempre, trabajar en equipo, delegar con prudencia y rendir cuentas de lo que se hace. La NOM-019-SSA3-2013 para la práctica de enfermería se menciona solo como referencia, y el marco legal profundo corresponde a otra asignatura.",
+        "objetivos": [
+          "Describir los cinco roles de la enfermería: asistencial, docente, investigador, gestor y defensor del paciente.",
+          "Explicar las responsabilidades profesionales de la enfermera: competencia, actualización, trabajo en equipo, delegación y rendición de cuentas.",
+          "Analizar cómo se combinan los roles en situaciones reales de cuidado.",
+          "Reconocer la NOM-019-SSA3-2013 y el Código de Ética del CIE como referencias de la práctica profesional."
+        ],
+        "previos": "La estudiante debe conocer el proceso de enfermería y los conceptos de comunicación terapéutica y de calidad de los cuidados, porque los roles se ejercen a través de ellos. También conviene recordar los valores de respeto, dignidad y autonomía del paciente, que orientan todos los roles de la profesión.",
+        "def": "Un rol profesional es el conjunto de funciones, responsabilidades y conductas que se esperan de una persona por su posición dentro de una profesión. La enfermería ejerce cinco roles principales. El rol asistencial es el cuidado directo de personas, familias y comunidades: valorar, diagnosticar, planificar, ejecutar y evaluar el cuidado. El rol docente es la enseñanza: educar al paciente y a su familia para el autocuidado, y formar a estudiantes y colegas. El rol investigador es la búsqueda sistemática de conocimiento para mejorar el cuidado, desde leer y aplicar la evidencia hasta participar en estudios. El rol gestor es la coordinación de personas, recursos y servicios para que el cuidado se dé de forma organizada y segura. El rol de defensor del paciente, también llamado de abogacía, es proteger los derechos, los intereses y la voz del paciente dentro del sistema de salud.\n\nLas responsabilidades profesionales son los deberes que acompañan a estos roles: mantener la competencia, actualizarse de forma continua, actuar con ética, trabajar en equipo, delegar solo lo que corresponde, supervisar lo delegado y rendir cuentas de las propias acciones. Como referencia, la NOM-019-SSA3-2013, Para la práctica de enfermería en el Sistema Nacional de Salud, publicada en el Diario Oficial de la Federación el 2 de septiembre de 2013, establece las características y especificaciones mínimas para la prestación de los servicios de enfermería y organiza las actividades según la formación académica, las competencias y el grado de responsabilidad del personal. El marco legal profundo, incluida la responsabilidad civil y penal, corresponde a la asignatura 27 y no se desarrolla en esta lección.",
+        "expl": "El rol asistencial: el centro de la profesión\n\nEl rol asistencial es el más visible y el que da sentido a los demás: el cuidado directo de la persona. La enfermera asistencial valora al paciente, identifica sus problemas, formula diagnósticos de enfermería, planifica los cuidados, los ejecuta y evalúa sus resultados. Exige conocimiento científico, habilidad técnica y juicio clínico: saber qué observar, qué significa y qué hacer con ello. También exige presencia humana: no es solo hacer procedimientos, es acompañar, escuchar, consolar y respetar la dignidad de la persona en momentos de vulnerabilidad. La enfermera asistencial trabaja en hospitales, centros de salud, la comunidad, el domicilio y las escuelas, adaptando el cuidado a cada lugar. Sin un rol asistencial sólido, los demás roles pierden su base, porque existen para que el cuidado directo sea mejor.\n\nEl rol docente: enseñar para que el paciente se cuide\n\nEl rol docente consiste en enseñar. Su destinatario principal es el paciente y su familia: la enfermera les enseña a tomar sus medicamentos, a cuidar una herida, a reconocer los signos de alarma o a convivir con una enfermedad crónica. La enseñanza no es dar un folleto: es valorar lo que la persona ya sabe, explicar con palabras claras, demostrar, comprobar con el teach-back y adaptarse a su edad, su idioma y su cultura. La enfermera también enseña a sus colegas y a los estudiantes, y a la comunidad, en charlas de salud y campañas de prevención. Un buen rol docente multiplica el cuidado, porque cada persona que aprende a cuidarse necesita menos ayuda después. Enseñar requiere paciencia y respeto, porque nadie aprende cuando se siente juzgado.\n\nEl rol investigador: preguntar para mejorar\n\nEl rol investigador es la búsqueda de respuestas para mejorar el cuidado. No significa que todas deban dirigir grandes estudios: significa, primero, tener actitud de pregunta, es decir, no aceptar que algo se hace «porque siempre se ha hecho así», sino preguntar si hay una mejor forma de hacerlo. Segundo, leer y usar la evidencia: buscar guías y estudios confiables y aplicarlos, lo que se llama práctica basada en la evidencia. Tercero, participar en la investigación: recoger datos con rigor e identificar problemas que merecen estudiarse. La investigación en enfermería ha cambiado la práctica muchas veces: ha mostrado qué medidas previenen las infecciones o cómo reducir las caídas. Cuando la enfermera investiga o aplica la evidencia, su cuidado deja de depender de la costumbre y se apoya en lo que se sabe que funciona.\n\nEl rol gestor: coordinar para que el cuidado funcione\n\nEl rol gestor es la coordinación de personas, recursos y servicios. La jefa de un servicio organiza los turnos, asigna pacientes según la complejidad y la experiencia del personal, gestiona el material y resuelve los problemas del día a día. Pero la gestión no es solo de las jefas: cada enfermera gestiona su turno, prioriza sus actividades y coordina con el médico, el laboratorio, farmacia y trabajo social, y organiza el alta con la familia. La gestión exige planificar, decidir con información y comunicarse con claridad. Un buen gestor crea las condiciones para que el equipo trabaje bien, escucha a su personal y distribuye las cargas con equidad. La mala gestión se nota en el cuidado: falta material, hay sobrecarga y se pierde información. Por eso la gestión es un rol de cuidado, no un trabajo separado de él.\n\nEl rol de defensor del paciente: dar voz a quien no la tiene\n\nEl rol de defensor del paciente, o de abogacía, consiste en proteger los derechos, los intereses y la voz del paciente dentro del sistema de salud. La enfermera es quien más tiempo pasa con el paciente y quien primero detecta cuando algo no está bien: un tratamiento que no comprende, una decisión tomada sin consultarle, un dolor no atendido o una barrera que le impide recibir atención. Defender es asegurarse de que reciba información clara para decidir, de que se respeten su autonomía y su dignidad, y de que su voz se escuche en el equipo. A veces la defensa es pequeña, como pedir que se explique de nuevo un procedimiento; a veces es grande, como comunicar que un paciente no recibe el cuidado que necesita. Este rol exige valor, porque puede significar discrepar con otros profesionales, y prudencia, porque se defiende con datos y por los canales adecuados. El Código de Ética del Consejo Internacional de Enfermeras, revisado en 2021, sitúa esta defensa como una responsabilidad central de la profesión.\n\nLas responsabilidades profesionales que sostienen los roles\n\nLos cinco roles se apoyan en responsabilidades comunes. La primera es la competencia: mantener los conocimientos y habilidades que el trabajo exige y reconocer los propios límites, pidiendo ayuda cuando algo los supera. La segunda es la actualización continua: la salud cambia rápido y lo aprendido en la escuela se queda corto si no se sigue estudiando. La tercera es el trabajo en equipo: ningún rol se ejerce solo, y la enfermera colabora con médicos, colegas y otros profesionales, con respeto y claridad. La cuarta es la delegación responsable: delegar solo lo que corresponde a la formación de quien recibe la tarea y supervisar que se haga bien. La quinta es la rendición de cuentas: responder por las propias acciones y omisiones, documentar lo hecho y asumir sus consecuencias. Estas responsabilidades convierten un conjunto de tareas en una profesión.",
+        "aplicacion": "En un día de trabajo, los cinco roles se entrelazan. Una enfermera en un servicio de medicina interna inicia su turno valorando a sus pacientes y administrando tratamientos: rol asistencial. Al enseñar a un paciente con diabetes cómo aplicarse la insulina y comprobarlo con el teach-back: rol docente. Al notar que varios pacientes tienen dudas sobre el mismo medicamento y buscar la guía más actualizada para responder: rol investigador. Al reorganizar las actividades del turno porque una compañera se ausentó y coordinar con el laboratorio unos estudios urgentes: rol gestor. Y al darse cuenta de que un paciente no ha comprendido el consentimiento que le piden firmar y pedir al médico que se lo explique de nuevo antes de la firma: rol de defensora del paciente.\n\nEn la comunidad, los roles se combinan de otra forma: la enfermera visita domicilios, valora a adultos mayores, enseña a las familias a prevenir caídas, organiza con el centro de salud las visitas de seguimiento y defiende que una paciente sin recursos reciba el material que necesita. En la escuela de enfermería, la docente enseña, investiga y gestiona un programa, mientras sigue cuidando. Ningún rol se ejerce en aislamiento: la enfermera cambia de uno a otro en el mismo día, y la calidad de su trabajo depende de ejercerlos todos con competencia y con ética.",
+        "cuidados": [
+          {
+            "c": "Valorar integralmente al paciente antes de actuar, integrando sus necesidades físicas, emocionales, sociales y sus preferencias.",
+            "j": "El rol asistencial exige una valoración completa: sin conocer a la persona en su conjunto, el cuidado se reduce a procedimientos y pierde su sentido."
+          },
+          {
+            "c": "Enseñar al paciente y a su familia con palabras claras y comprobar la comprensión con el teach-back antes del alta.",
+            "j": "El rol docente busca que el paciente pueda cuidarse en casa; sin comprobación, la enseñanza puede no haberse comprendido y el cuidado fracasa después del alta."
+          },
+          {
+            "c": "Buscar y aplicar la evidencia más actualizada cuando se duda sobre la mejor forma de cuidar.",
+            "j": "El rol investigador asegura que el cuidado se base en lo que se sabe que funciona y no solo en la costumbre, lo que mejora los resultados del paciente."
+          },
+          {
+            "c": "Priorizar y organizar las actividades del turno según la gravedad y la urgencia de cada paciente, coordinando con el resto del equipo.",
+            "j": "El rol gestor ordena el trabajo para que los pacientes más graves reciban atención primero y nada importante se pierda entre las tareas del día."
+          },
+          {
+            "c": "Asegurarse de que el paciente reciba información clara y comprensible antes de decidir, y comunicar al equipo cuando su voz no está siendo escuchada.",
+            "j": "El rol de defensor protege la autonomía y la dignidad del paciente: una decisión tomada sin información no es una decisión libre."
+          },
+          {
+            "c": "Delegar solo las actividades que corresponden a la formación de quien las recibe, y supervisar que se realicen correctamente.",
+            "j": "La delegación responsable protege al paciente y a quien delega: quien asigna la tarea mantiene la responsabilidad de verificar que se hizo bien."
+          }
+        ],
+        "ejemplos": "Una enfermera de urgencias recibe a un adulto mayor con fractura de cadera. Lo valora, controla su dolor y prepara su ingreso: rol asistencial. Después enseña a su hija cómo ayudarlo a moverse sin lastimarlo: rol docente. Al coordinar con traumatología, radiología y el servicio de hospitalización, está ejerciendo el rol gestor, y al pedir que se explique al paciente, con palabras sencillas, qué cirugía le harán, está defendiéndolo.\n\nEn un centro de salud, una enfermera nota que muchas madres no llevan a sus hijos a vacunar. En lugar de culparlas, investiga las razones: distancia, horarios y miedo a los efectos. Organiza jornadas de vacunación en horarios accesibles, enseña a las madres qué esperar después de la vacuna y gestiona con el municipio el transporte. Está ejerciendo a la vez los roles docente, investigador, gestor y defensor.\n\nUna enfermera recién egresada delega la toma de signos vitales en una auxiliar, pero se queda a supervisar las primeras mediciones y revisa los valores antes de registrarlos. Está delegando con responsabilidad: asigna una actividad adecuada a la formación de su colega y mantiene la supervisión de los resultados.",
+        "termino": [
+          {
+            "t": "Rol asistencial",
+            "d": "Cuidado directo de personas, familias y comunidades: valorar, diagnosticar, planificar, ejecutar y evaluar el cuidado."
+          },
+          {
+            "t": "Rol docente",
+            "d": "Enseñanza del paciente, la familia, la comunidad, los colegas y los estudiantes, para el autocuidado y la formación profesional."
+          },
+          {
+            "t": "Rol investigador",
+            "d": "Búsqueda sistemática de conocimiento para mejorar el cuidado, desde usar la evidencia hasta participar en estudios."
+          },
+          {
+            "t": "Rol gestor",
+            "d": "Coordinación de personas, recursos y servicios para que el cuidado se dé de forma organizada y segura."
+          },
+          {
+            "t": "Defensor del paciente",
+            "d": "Rol de abogacía: proteger los derechos, los intereses y la voz del paciente dentro del sistema de salud."
+          },
+          {
+            "t": "Delegación",
+            "d": "Asignación de una actividad a otra persona, manteniendo la responsabilidad de supervisar que se realice correctamente."
+          }
+        ],
+        "caso": {
+          "titulo": "La firma que nadie explicó",
+          "texto": "La señora Rosa, de 70 años, va a ser intervenida de cataratas. En la sala de espera, una enfermera le acerca un documento y le dice: «firme aquí, es el consentimiento para la cirugía». La señora Rosa no sabe leer bien, no le han explicado en qué consiste la operación ni cuáles son sus riesgos, y su hija no está presente. La enfermera de quirófano, Carmen, observa la escena. ¿Qué rol profesional debe ejercer Carmen en este momento y por qué? ¿Qué debería hacer concretamente antes de que la señora Rosa firme? ¿Qué responsabilidad profesional está en juego si nadie interviene?"
+        },
+        "resumen": "La enfermería ejerce cinco roles: asistencial, el cuidado directo; docente, la enseñanza al paciente, la familia y la comunidad; investigador, la búsqueda y el uso de la evidencia; gestor, la coordinación de personas y recursos; y defensor del paciente, la protección de sus derechos y su voz. Estos roles se apoyan en responsabilidades comunes: mantener la competencia, actualizarse siempre, trabajar en equipo, delegar con prudencia y supervisión, y rendir cuentas de las propias acciones. La NOM-019-SSA3-2013 organiza la práctica según la formación y la competencia del personal, y el Código de Ética del CIE orienta la práctica en todos los roles. En un mismo día, la enfermera ejerce varios roles a la vez, y ejercerlos bien es lo que hace de la enfermería una profesión.",
+        "biblio": [
+          {
+            "ref": "Secretaría de Salud. NORMA Oficial Mexicana NOM-019-SSA3-2013, Para la práctica de enfermería en el Sistema Nacional de Salud. Diario Oficial de la Federación, 2 de septiembre de 2013. Consultado el 11 de diciembre de 2026.",
+            "url": "https://dof.gob.mx/nota_detalle.php?codigo=5312523&fecha=02/09/2013"
+          },
+          {
+            "ref": "Consejo Internacional de Enfermeras (CIE). Nursing definitions. Ginebra: CIE. Consultado el 11 de diciembre de 2026.",
+            "url": "https://www.icn.ch/nursing-policy/nursing-definitions"
+          },
+          {
+            "ref": "Consejo Internacional de Enfermeras (CIE). Código de ética del CIE para las enfermeras. Edición revisada 2021. Ginebra: CIE; 2021. Consultado el 11 de diciembre de 2026.",
+            "url": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses"
+          },
+          {
+            "ref": "Potter PA, Perry AG, Stockert PA, Hall AM. Fundamentos de enfermería. Elsevier."
+          }
+        ],
+        "cards": [
+          {
+            "front": "¿Cuáles son los cinco roles de la enfermería?",
+            "back": "Asistencial, docente, investigador, gestor y defensor del paciente."
+          },
+          {
+            "front": "¿En qué consiste el rol asistencial?",
+            "back": "En el cuidado directo: valorar, diagnosticar, planificar, ejecutar y evaluar el cuidado de personas, familias y comunidades."
+          },
+          {
+            "front": "¿En qué consiste el rol docente?",
+            "back": "En enseñar al paciente y a su familia para el autocuidado, y en formar a estudiantes y colegas."
+          },
+          {
+            "front": "¿Qué es el rol investigador en enfermería?",
+            "back": "Preguntar, leer y aplicar la evidencia, y participar en estudios para mejorar el cuidado."
+          },
+          {
+            "front": "¿En qué consiste el rol gestor?",
+            "back": "En coordinar personas, recursos y servicios para que el cuidado se dé de forma organizada y segura."
+          },
+          {
+            "front": "¿Qué hace la enfermera como defensora del paciente?",
+            "back": "Protege sus derechos, sus intereses y su voz dentro del sistema de salud."
+          },
+          {
+            "front": "¿Qué es la delegación responsable?",
+            "back": "Asignar solo actividades acordes a la formación de quien las recibe, manteniendo la supervisión y la responsabilidad."
+          },
+          {
+            "front": "¿Qué norma mexicana organiza la práctica de enfermería según la formación y la competencia?",
+            "back": "La NOM-019-SSA3-2013, Para la práctica de enfermería en el Sistema Nacional de Salud."
+          }
+        ],
+        "quiz": [
+          {
+            "type": "mc",
+            "q": "Una enfermera enseña a un paciente con diabetes cómo aplicarse la insulina y comprueba con el teach-back que lo aprendió. ¿Qué rol está ejerciendo principalmente?",
+            "opts": [
+              "El rol gestor",
+              "El rol docente",
+              "El rol investigador",
+              "El rol de defensora del paciente"
+            ],
+            "a": 1,
+            "why": "Enseñar al paciente para el autocuidado es el rol docente, y comprobar la comprensión con el teach-back es parte de esa enseñanza.",
+            "ex": "Si además buscara la guía más actualizada sobre insulina, estaría ejerciendo también el rol investigador.",
+            "extra": {
+              "q": "¿Qué rol ejerce la enfermera que coordina turnos, asigna pacientes y gestiona el material del servicio?",
+              "opts": [
+                "El rol asistencial",
+                "El rol docente",
+                "El rol gestor",
+                "El rol investigador"
+              ],
+              "a": 2,
+              "why": "Coordinar personas, recursos y servicios para que el cuidado funcione es el rol gestor."
+            }
+          },
+          {
+            "type": "mc",
+            "q": "Una enfermera nota que un paciente no comprendió el consentimiento que le piden firmar y pide al médico que se lo explique de nuevo. ¿Qué rol ejerce?",
+            "opts": [
+              "El rol investigador",
+              "El rol de defensora del paciente",
+              "El rol gestor",
+              "Ninguno, eso es tarea del médico"
+            ],
+            "a": 1,
+            "why": "Proteger el derecho del paciente a decidir con información es el rol de defensor del paciente, también llamado de abogacía.",
+            "ex": "La enfermera no decide por el paciente: se asegura de que su voz y su autonomía se respeten.",
+            "extra": {
+              "q": "¿Qué documento del CIE sitúa la defensa de los derechos y la dignidad de las personas como responsabilidad central?",
+              "opts": [
+                "La NOM-019-SSA3-2013",
+                "El Código de Ética del CIE para las enfermeras, revisado en 2021",
+                "La NOM-004-SSA3-2012",
+                "El modelo de Donabedian"
+              ],
+              "a": 1,
+              "why": "El Código de Ética del CIE, revisado en 2021, orienta la práctica ética en todos los roles, incluida la defensa del paciente."
+            }
+          },
+          {
+            "type": "mc",
+            "q": "¿Cuál es una delegación responsable?",
+            "opts": [
+              "Delegar una actividad compleja en alguien sin la formación necesaria",
+              "Delegar la toma de signos vitales en personal capacitado y supervisar los resultados",
+              "Delegar todo el cuidado y no revisar nada",
+              "No delegar nunca, aunque el servicio esté sobrecargado"
+            ],
+            "a": 1,
+            "why": "Delegar con responsabilidad es asignar solo lo que corresponde a la formación de quien recibe la tarea y mantener la supervisión.",
+            "ex": "La enfermera que delega sigue siendo responsable de verificar que la actividad se hizo bien.",
+            "extra": {
+              "q": "¿Qué responsabilidad profesional exige reconocer los propios límites y pedir ayuda cuando algo los supera?",
+              "opts": [
+                "La rendición de cuentas",
+                "La competencia profesional",
+                "La gestión de recursos",
+                "La investigación"
+              ],
+              "a": 1,
+              "why": "Ser competente incluye mantener los conocimientos y habilidades que el trabajo exige y reconocer cuándo se necesita ayuda."
+            }
+          },
+          {
+            "type": "tf",
+            "q": "El rol investigador significa que todas las enfermeras deben dirigir grandes estudios científicos y publicar artículos.",
+            "a": false,
+            "why": "El rol investigador incluye tener actitud de pregunta, leer y aplicar la evidencia y participar en estudios; no todas deben dirigirlos.",
+            "ex": "Buscar la guía actualizada para responder una duda de cuidado ya es ejercer el rol investigador.",
+            "extra": {
+              "q": "¿Qué es la práctica basada en la evidencia?",
+              "opts": [
+                "Hacer las cosas como siempre se han hecho",
+                "Aplicar en la práctica lo que los estudios y guías confiables muestran que funciona",
+                "Investigar sin leer lo que otros ya estudiaron",
+                "Delegar la lectura de guías en otros profesionales"
+              ],
+              "a": 1,
+              "why": "La práctica basada en la evidencia es usar la mejor evidencia disponible para decidir el cuidado."
+            }
+          },
+          {
+            "type": "write",
+            "q": "Escribe el nombre del rol de enfermería que consiste en proteger los derechos, los intereses y la voz del paciente dentro del sistema de salud.",
+            "accepted": [
+              "defensor del paciente",
+              "defensora del paciente",
+              "defensa del paciente",
+              "abogacia",
+              "abogacia del paciente",
+              "rol defensor del paciente",
+              "rol de defensor del paciente"
+            ],
+            "keywords": [
+              "defensor",
+              "paciente",
+              "derechos",
+              "voz",
+              "abogacia",
+              "proteger"
+            ],
+            "correct": "El rol de defensor del paciente, también llamado de abogacía: proteger los derechos, los intereses y la voz del paciente dentro del sistema de salud.",
+            "why": "La enfermera, que es quien más tiempo pasa con el paciente, detecta cuando sus derechos o su voz no se respetan y actúa para protegerlos.",
+            "ex": "Pedir que se explique de nuevo un consentimiento antes de la firma es ejercer el rol de defensor del paciente.",
+            "extra": {
+              "q": "¿Qué rol consiste en el cuidado directo de personas, familias y comunidades?",
+              "opts": [
+                "El rol asistencial",
+                "El rol docente",
+                "El rol gestor",
+                "El rol investigador"
+              ],
+              "a": 0,
+              "why": "El rol asistencial es valorar, diagnosticar, planificar, ejecutar y evaluar el cuidado directo."
+            }
+          },
+          {
+            "type": "match",
+            "q": "Relaciona cada rol con su función principal.",
+            "pairs": [
+              {
+                "l": "Asistencial",
+                "r": "Cuidado directo: valorar, diagnosticar, planificar, ejecutar y evaluar"
+              },
+              {
+                "l": "Docente",
+                "r": "Enseñar al paciente, la familia y la comunidad para el autocuidado"
+              },
+              {
+                "l": "Investigador",
+                "r": "Buscar y aplicar la evidencia para mejorar el cuidado"
+              },
+              {
+                "l": "Gestor",
+                "r": "Coordinar personas, recursos y servicios para organizar el cuidado"
+              }
+            ],
+            "why": "Cada rol tiene una función distinta, pero en un mismo día la enfermera ejerce varios de ellos.",
+            "ex": "Enseñar insulina es docente; coordinar el alta con farmacia y trabajo social es gestor; ambas cosas pueden ocurrir en el mismo turno.",
+            "extra": {
+              "q": "¿Qué rol se ejerce al reorganizar las actividades del turno porque una compañera se ausentó?",
+              "opts": [
+                "El rol gestor",
+                "El rol docente",
+                "El rol investigador",
+                "El rol asistencial"
+              ],
+              "a": 0,
+              "why": "Reorganizar el trabajo y coordinar al equipo es gestión, aunque la finalidad sea que el cuidado asistencial no se interrumpa."
+            }
+          },
+          {
+            "type": "case",
+            "caso": "Carmen es enfermera en un servicio de cirugía. Un día, el médico indica un medicamento a un paciente alérgico a ese fármaco, según consta en el expediente. Carmen lo detecta al revisar la indicación, no administra el medicamento y avisa al médico, que cambia la indicación. Después, Carmen registra lo ocurrido y lo comenta con la jefa del servicio para revisar por qué no se vio la alergia.",
+            "q": "¿Qué roles y responsabilidades está ejerciendo Carmen?",
+            "opts": [
+              "Solo el rol asistencial, porque no administró el medicamento",
+              "El rol asistencial al revisar, el rol de defensora al proteger al paciente y la responsabilidad de rendir cuentas al registrar y comunicar",
+              "Solo el rol gestor, porque habló con la jefa",
+              "Ninguno: debió administrar lo indicado sin cuestionarlo"
+            ],
+            "a": 1,
+            "why": "Carmen cuida al revisar la indicación, defiende al paciente al evitar un daño por alergia, y rinde cuentas al registrar y comunicar para que el equipo aprenda.",
+            "ex": "Detectar un error antes de que cause daño y comunicarlo es una de las formas más valiosas de ejercer la profesión.",
+            "extra": {
+              "q": "¿Qué debería hacer Carmen si el médico insistiera en mantener la indicación pese a la alergia?",
+              "opts": [
+                "Administrarlo de todas formas",
+                "No decir nada y registrar que lo administró",
+                "Comunicar su preocupación por los canales adecuados y no administrar un medicamento que puede dañar al paciente",
+                "Delegar la administración en otra persona"
+              ],
+              "a": 2,
+              "why": "La enfermera es responsable de no ejecutar una indicación que puede dañar al paciente y debe comunicarlo por los canales establecidos."
+            }
+          }
+        ]
       }
     ]
   },

@@ -424,9 +424,18 @@ function renderLeccionEnfermeria(el, id) {
   var html = botonVolver('subject', 'Volver a ' + asig.title, asig.id) +
     '<span class="etiqueta">' + esc(asig.title) + '</span>' +
     '<h2>' + esc(t.title) + '</h2>';
+  html += seccion('Introducción', t.intro);
+  var objetivos = Array.isArray(t.objetivos) ? t.objetivos : [];
+  if (objetivos.length) {
+    html += '<h3>Objetivos de aprendizaje</h3><ul>';
+    objetivos.forEach(function (o) { html += '<li>' + esc(o || '') + '</li>'; });
+    html += '</ul>';
+  }
+  html += seccion('Conocimientos previos', t.previos);
   html += seccion('Definición', t.def);
   html += seccion('Explicación completa', t.expl);
   if (t.fisio !== null && t.fisio !== undefined) { html += seccion('Fisiología / fundamento', t.fisio); }
+  html += seccion('Aplicación en Enfermería', t.aplicacion);
   if (t.manif !== null && t.manif !== undefined) { html += seccion('Manifestaciones clínicas', t.manif); }
   html += seccion('Valoración', t.valor);
   var cuidados = Array.isArray(t.cuidados) ? t.cuidados : [];
@@ -439,7 +448,31 @@ function renderLeccionEnfermeria(el, id) {
     html += '</ul>';
   }
   html += seccion('Complicaciones', t.compl);
+  var terminos = Array.isArray(t.termino) ? t.termino : [];
+  if (terminos.length) {
+    html += '<h3>Terminología</h3><ul>';
+    terminos.forEach(function (x) {
+      html += '<li><strong>' + esc(x.t || '') + ':</strong> ' + esc(x.d || '') + '</li>';
+    });
+    html += '</ul>';
+  }
+  if (t.caso && (t.caso.titulo || t.caso.texto)) {
+    html += '<h3>Caso clínico ficticio</h3>';
+    if (t.caso.titulo) { html += '<p><strong>' + esc(t.caso.titulo) + '</strong></p>'; }
+    if (t.caso.texto) { html += '<p>' + esc(t.caso.texto) + '</p>'; }
+  }
   html += seccion('Ejemplos clínicos', t.ejemplos);
+  html += seccion('Resumen', t.resumen);
+  var biblio = Array.isArray(t.biblio) ? t.biblio : [];
+  if (biblio.length) {
+    html += '<h3>Bibliografía y fuentes</h3><ul>';
+    biblio.forEach(function (b) {
+      html += '<li>' + esc(b.ref || '');
+      if (b.url) { html += '<br><a href="' + escAttr(b.url) + '" target="_blank" rel="noopener">' + esc(b.url) + '</a>'; }
+      html += '</li>';
+    });
+    html += '</ul>';
+  }
   var tieneQuiz = Array.isArray(t.quiz) && t.quiz.length > 0;
   var tieneCards = Array.isArray(t.cards) && t.cards.length > 0;
   html += '<div class="tarjeta"><h3>Practica este tema</h3>';
@@ -610,7 +643,7 @@ function renderLevel(id) {
     html += '<div class="tarjeta" onclick="go(\'lesson\',\'english:' + escAttr(l.id) + '\')"><strong>' + esc(l.title) + hecho + '</strong></div>';
   });
   var nNivel = preguntasExamenables((niv.lessons || []).map(function (l) { return { id: l.id, title: l.title, quiz: l.quiz || [] }; })).length;
-  html += '<div class="tarjeta"><button type="button" onclick="iniciarExamenNivel(\'' + escAttr(niv.id) + '\')">📝 Examen de este nivel (' + nNivel + ' preguntas)</button></div>';
+  html += '<div class="tarjeta"><button type="button" onclick="iniciarExamenNivel(\'' + escAttr(niv.id) + '\')">📝 Examen de este nivel (' + Math.min(nNivel, 10) + ' preguntas)</button></div>';
   el.innerHTML = html;
 }
 function renderMedical() {
@@ -1110,7 +1143,7 @@ function renderExams() {
   if (!NURSING.length) { html += contenidoVacio('Las asignaturas'); }
   NURSING.forEach(function (a) {
     var nAsig = preguntasExamenables(a.topics || []).length;
-    html += '<button type="button" onclick="iniciarExamenAsignatura(\'' + escAttr(a.id) + '\')">' + esc(a.title) + ' (' + nAsig + ' preguntas)</button>';
+    html += '<button type="button" onclick="iniciarExamenAsignatura(\'' + escAttr(a.id) + '\')">' + esc(a.title) + ' (' + Math.min(nAsig, 10) + ' preguntas)</button>';
   });
   html += '</div>';
   html += '<div class="tarjeta"><h3>Simulacro general</h3><p>10 preguntas aleatorias de toda Enfermería.</p>' +
@@ -1121,7 +1154,7 @@ function renderExams() {
   if (!LEVELS.length) { html += '<p class="pequeno">Contenido en preparación.</p>'; }
   LEVELS.forEach(function (v) {
     var nNiv = preguntasExamenables((v.lessons || []).map(function (l) { return { id: l.id, title: l.title, quiz: l.quiz || [] }; })).length;
-    html += '<button type="button" class="secundario" onclick="iniciarExamenNivel(\'' + escAttr(v.id) + '\')">' + esc(v.title) + ' (' + nNiv + ' preguntas)</button>';
+    html += '<button type="button" class="secundario" onclick="iniciarExamenNivel(\'' + escAttr(v.id) + '\')">' + esc(v.title) + ' (' + Math.min(nNiv, 10) + ' preguntas)</button>';
   });
   html += '</div>';
   if (progreso.exams.length) {

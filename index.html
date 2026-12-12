@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#ec4899">
-<meta name="description" content="Enfermería + English versión 4.0 Fase 1: lecciones, cuestionarios con Yoe, tarjetas, exámenes de 10 preguntas y progreso, sin internet.">
+<meta name="description" content="Enfermería + English versión 4.0 Fase 2 Entrega 1: lecciones, cuestionarios con Yoe, tarjetas, exámenes de 10 preguntas y progreso, sin internet.">
 <title>Enfermería + English 4.0</title>
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="icon" href="./icon.svg" type="image/svg+xml">
@@ -12,9 +12,10 @@
 </head>
 <body>
 <div class="app">
+  <div id="aviso-offline" role="alert" style="display:none;background:#fce7f3;border:1px solid #ec4899;color:#9d174d;border-radius:12px;padding:10px 14px;margin:10px 12px 0;font-size:0.95rem;">⚠️ La instalación sin internet no quedó completa; revisa tu conexión y vuelve a abrir la aplicación.</div>
   <header class="topo">
     <h1>Enfermería + English 💗</h1>
-    <p>Versión 4.0 Fase 1 · Estudia sin internet, a tu ritmo</p>
+    <p>Versión 4.0 Fase 2 · Entrega 1</p>
   </header>
   <main>
     <section class="screen activa" id="screen-home"></section>
@@ -47,13 +48,49 @@
 <script src="./data-ingles.js"></script>
 <script src="./app.js"></script>
 <script>
+/* Registro del service worker con aviso visible si falla.
+   La instalación sin internet no debe fallar en silencio (I4):
+   si el registro falla, si el service worker no responde o si la
+   precarga quedó incompleta, se muestra el aviso de arriba. */
+function mostrarAvisoOffline() {
+  var aviso = document.getElementById('aviso-offline');
+  if (aviso) { aviso.style.display = 'block'; }
+}
+function preguntarEstadoCache(destino) {
+  return new Promise(function (resolver) {
+    var contestado = false;
+    function terminar(resultado) {
+      if (!contestado) { contestado = true; resolver(resultado); }
+    }
+    try {
+      if (!destino || !destino.postMessage) { terminar(null); return; }
+      var canal = new MessageChannel();
+      canal.port1.onmessage = function (evento) { terminar(evento.data); };
+      destino.postMessage({ type: 'estado-cache' }, [canal.port2]);
+      setTimeout(function () { terminar(null); }, 5000);
+    } catch (e) { terminar(null); }
+  });
+}
 try {
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', function () {
-      navigator.serviceWorker.register('./sw.js').catch(function () {});
+      navigator.serviceWorker.register('./sw.js').then(function (registro) {
+        return navigator.serviceWorker.ready.then(function () { return registro; });
+      }).then(function (registro) {
+        var destino = (registro && registro.active) || navigator.serviceWorker.controller;
+        return preguntarEstadoCache(destino);
+      }).then(function (estado) {
+        if (!estado || !estado.completo) { mostrarAvisoOffline(); }
+      }).catch(function () {
+        mostrarAvisoOffline();
+      });
     });
+  } else {
+    mostrarAvisoOffline();
   }
-} catch (e) {}
+} catch (e) {
+  mostrarAvisoOffline();
+}
 </script>
 </body>
 </html>

@@ -300,7 +300,7 @@ function mostrarPantalla(nombre) {
   pantallaActual = nombre;
   window.scrollTo(0, 0);
 }
-function go(pantalla, param) {
+function go(pantalla, param, sinHistorial) {
   if (PANTALLAS.indexOf(pantalla) < 0) { pantalla = 'home'; }
   parametroActual = (param === undefined || param === null) ? null : String(param);
   if (pantalla === 'home') { renderHome(); }
@@ -320,8 +320,28 @@ function go(pantalla, param) {
   else if (pantalla === 'stats') { renderStats(); }
   else if (pantalla === 'progress') { renderProgress(); }
   mostrarPantalla(pantalla);
+  /* Cada pantalla deja una entrada en el historial, así el botón
+     "atrás" de Android vuelve a la pantalla anterior en vez de cerrar
+     la aplicación (M7). Las navegaciones que vienen del propio botón
+     "atrás" (sinHistorial) no agregan otra entrada. */
+  if (!sinHistorial) { empujarHistorial(pantalla); }
 }
 window.go = go;
+
+/* ---------- botón "atrás" de Android (M7) ---------- */
+function empujarHistorial(pantalla) {
+  try {
+    if (window.history && window.history.pushState) {
+      window.history.pushState({ pantalla: pantalla, param: parametroActual }, '');
+    }
+  } catch (e) {}
+}
+window.addEventListener('popstate', function (event) {
+  var estado = (event && event.state) || null;
+  var destino = (estado && estado.pantalla) ? estado.pantalla : 'home';
+  var param = (estado && estado.param) ? estado.param : null;
+  go(destino, param, true);
+});
 
 /* ---------- pantalla principal ---------- */
 function renderHome() {
@@ -1544,4 +1564,11 @@ window.borrarProgreso = borrarProgreso;
 migrarV1();
 renderHome();
 mostrarPantalla('home');
+/* La primera entrada del historial es la pantalla inicial, para que el
+   botón "atrás" de Android vuelva a ella antes de salir (M7). */
+try {
+  if (window.history && window.history.replaceState) {
+    window.history.replaceState({ pantalla: 'inicio' }, '');
+  }
+} catch (e) {}
 })();
